@@ -4,54 +4,79 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Page Not Found (404) | CityCare Clinic (Demo)</title>
-<meta name="description" content="Ye page nahi mila. CityCare Clinic demo website ke home page par wapis jayein aur doctors, services aur appointment booking dekhein.">
+<meta name="description" content="This page could not be found. Return to the CityCare Clinic demo home page to view our doctors, services and appointment booking.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<meta name="theme-color" content="#0b6b6b">
+<meta name="theme-color" content="#1b6b4f">
+<script>(function(){try{var t=localStorage.getItem('citycare_theme_v1');if(t!=='dark'&&t!=='light')t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
 <style>
-:root{--teal:#0b6b6b;--teal2:#0ea5a4;--deep:#053032;--coral:#ff6b5e;--coral-dark:#b91f14;--amber:#ffd166;--ink:#14313a;--muted:#3f5a63;--bg:#f2f9f9}
+:root{--green:#1b6b4f;--green2:#2e8563;--deep:#14181a;--red:#c65a4a;--red-dark:#8c2a20;--sand:#e3cd9f;--ink:#171a18;--muted:#565f5a;--bg:#f7f5f0}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;min-height:100vh;display:flex;flex-direction:column}
-a:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+a:focus-visible{outline:3px solid var(--sand);outline-offset:2px;border-radius:6px}
 .wrap{width:min(880px,92%);margin-inline:auto}
-.demo-bar{background:linear-gradient(90deg,#ffe9e6,#fff3d6);color:#8a2a20;text-align:center;font-size:.83rem;font-weight:700;padding:.5rem 1rem}
-header{background:rgba(255,255,255,.96);box-shadow:0 6px 28px rgba(7,80,80,.10)}
+.demo-bar{background:linear-gradient(90deg,#f4e7de,#f8efdc);color:#7a352a;text-align:center;font-size:.83rem;font-weight:700;padding:.5rem 1rem}
+header{background:rgba(255,255,255,.96);box-shadow:0 6px 28px rgba(23,28,25,.10)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0;flex-wrap:wrap}
-.logo{display:flex;align-items:center;gap:.7rem;font-weight:800;color:var(--teal);font-size:1.12rem;text-decoration:none;line-height:1.15}
+.logo{display:flex;align-items:center;gap:.7rem;font-weight:800;color:var(--green);font-size:1.12rem;text-decoration:none;line-height:1.15}
 .logo img{width:46px;height:46px;border-radius:14px}
-.logo small{display:block;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-dark)}
-.hero{flex:1;display:grid;place-items:center;text-align:center;color:#fff;padding:4.5rem 0;background:radial-gradient(800px 460px at 90% -10%,rgba(255,107,94,.55),transparent 60%),radial-gradient(700px 420px at -10% 115%,rgba(45,212,191,.55),transparent 55%),linear-gradient(135deg,#04383b,var(--teal) 60%,#0b8382)}
+.logo small{display:block;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red-dark)}
+.hero{flex:1;display:grid;place-items:center;text-align:center;color:#fff;padding:4.5rem 0;background:radial-gradient(800px 460px at 90% -10%,rgba(198,90,74,.26),transparent 60%),radial-gradient(700px 420px at -10% 115%,rgba(159,196,174,.3),transparent 55%),linear-gradient(135deg,#14181a,var(--green) 60%,#247354)}
 .eyebrow{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);padding:.32rem .9rem;border-radius:999px;font-size:.76rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
 .code{font-family:Georgia,"Times New Roman",serif;font-size:clamp(5.5rem,18vw,10rem);line-height:1;margin:1rem 0 .4rem;text-shadow:0 10px 34px rgba(0,0,0,.3)}
-.code .zero{color:var(--amber)}
+.code .zero{color:var(--sand)}
 h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.7rem,4.5vw,2.5rem);margin-bottom:.6rem}
-.hero p{color:#e2f2f2;max-width:34rem;margin:0 auto 2rem}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(160deg,#d93625,var(--coral-dark));color:#fff;font-weight:800;padding:.9rem 1.9rem;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px rgba(185,31,20,.4);font-size:1.02rem}
+.hero p{color:#e9ece7;max-width:34rem;margin:0 auto 2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:linear-gradient(160deg,#a93226,var(--red-dark));color:#fff;font-weight:800;padding:.9rem 1.9rem;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px rgba(140,42,32,.4);font-size:1.02rem}
 .btn:hover{transform:translateY(-3px)}
 .btn.ghost{background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.85);box-shadow:none}
 .cta{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
-footer{background:linear-gradient(180deg,#064e4e,var(--deep));color:#c4dddd;padding:1.8rem 0;text-align:center}
+footer{background:linear-gradient(180deg,#14402f,var(--deep));color:#c7d2c6;padding:1.8rem 0;text-align:center}
 footer nav{display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap;margin-bottom:.8rem}
 footer a{color:#fff;font-weight:700}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* theme + focus + breadcrumb layer */
+:root{--focus:#a93226;--surface:#fff;--gutter:clamp(18px,4vw,22px)}
+html{color-scheme:light}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 6px rgba(217,195,154,.55)}
+h1{font-size:clamp(2rem,5vw,3rem)}h2{font-size:clamp(1.3rem,2.5vw + .8rem,1.45rem)}
+.crumbs{font-size:.88rem;font-weight:700;color:#c2d4c4;margin-bottom:.4rem}
+.crumbs a{color:#fff}
+#themeToggle{flex:none;width:48px;height:48px;border-radius:13px;border:1px solid var(--line,#334239);background:var(--surface);color:var(--green);display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px rgba(23,28,25,.12)}
+#themeToggle .ic-sun{display:none}
+[data-theme="dark"] #themeToggle .ic-sun{display:block}
+[data-theme="dark"] #themeToggle .ic-moon{display:none}
+.nav-actions{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
+[data-theme="dark"]{color-scheme:dark;--ink:#f2f5f0;--muted:#c3cec4;--bg:#0e1512;--line:#334239;--surface:#18211c;--focus:#ffb09d;--green:#8fd0ae;--red-dark:#ff9a86;--sand:#d9c39a}
+[data-theme="dark"] body{background:#0e1512}
+[data-theme="dark"] header{background:rgba(14,21,18,.95)}
+[data-theme="dark"] .logo{color:#fff}
+[data-theme="dark"] .demo-bar{background:linear-gradient(90deg,#3a1a14,#33270f);color:#f3ddd2}
+[data-theme="dark"] .card{background:#18211c}
+[data-theme="dark"] .note{background:#33270f;border-color:#6b551f;color:#ecd9ae}
+@media(max-width:560px){.wrap{width:calc(100% - 36px)}}
+[data-theme="dark"] .btn.ghost{color:#fff}
 </style>
 </head>
 <body>
-<div class="demo-bar">Demo Website — Sample content. Sample naam, doctors, fees aur numbers sirf demo ke liye hain.</div>
+<div class="demo-bar">Demo Website — Sample content. The sample names, doctors, fees and numbers are for demonstration only.</div>
 <header>
   <div class="wrap nav">
     <a class="logo" href="index.html" aria-label="CityCare Clinic — Home"><img src="favicon.svg" alt="CityCare Clinic logo"><span>CityCare Clinic<small>Care · Cure · Comfort</small></span></a>
+    <button id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="ic-moon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg><svg class="ic-sun" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"/></svg></button>
   </div>
 </header>
 
 <main class="hero">
   <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Page Not Found</span></nav>
     <span class="eyebrow">CityCare Clinic</span>
     <p class="code" aria-hidden="true">4<span class="zero">0</span>4</p>
-    <h1>Ye page nahi mila</h1>
-    <p>Shayad link purana hai ya address ghalat likha gaya hai. Fikar na karein — home page se doctors, services aur appointment booking sab mil jayega.</p>
+    <h1>This Page Could Not Be Found</h1>
+    <p>The link may be out of date, or the address may have been typed incorrectly. Do not worry — you will find our doctors, services and appointment booking on the home page.</p>
     <div class="cta">
-      <a class="btn" href="index.html">Home par wapis</a>
-      <a class="btn ghost" href="index.html#contact">Appointment Book Karein</a>
+      <a class="btn" href="index.html">Back to Home</a>
+      <a class="btn ghost" href="index.html#contact">Book an Appointment</a>
     </div>
   </div>
 </main>
@@ -66,5 +91,6 @@ footer a{color:#fff;font-weight:700}
     <p>© 2026 CityCare Clinic (Demo — sample content) · Demo website by Muhammad Ali — Web Developer</p>
   </div>
 </footer>
+<script>(function(){var b=document.getElementById('themeToggle');function apply(t){document.documentElement.setAttribute('data-theme',t);b.setAttribute('aria-pressed',String(t==='dark'));b.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode');}apply(document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light');b.addEventListener('click',function(){var n=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';apply(n);try{localStorage.setItem('citycare_theme_v1',n);}catch(e){}});})();</script>
 </body>
 </html>

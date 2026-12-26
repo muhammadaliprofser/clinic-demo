@@ -4,25 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CityCare Clinic | Doctors, Services &amp; Appointments — Demo Website</title>
-<meta name="description" content="CityCare Clinic (demo) — general medicine, dental, child specialist, skin &amp; hair aur laboratory services. Online appointment book karein, sample fees aur doctors dekhein.">
+<meta name="description" content="CityCare Clinic (demo) — general medicine, dental care, child specialists, skin &amp; hair and laboratory services. Book an appointment online and view sample fees and doctors.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://muhammadaliprofser.github.io/clinic-demo/">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CityCare Clinic">
 <meta property="og:title" content="CityCare Clinic | Doctors, Services &amp; Appointments">
-<meta property="og:description" content="Apni sehat ka khayal, ek hi jagah. Online appointment book karein — demo website, sample content.">
+<meta property="og:description" content="Complete family healthcare under one roof. Book your appointment online — demo website, sample content.">
 <meta property="og:url" content="https://muhammadaliprofser.github.io/clinic-demo/">
 <meta property="og:image" content="https://muhammadaliprofser.github.io/clinic-demo/og-image.svg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CityCare Clinic | Doctors, Services &amp; Appointments">
-<meta name="twitter:description" content="Apni sehat ka khayal, ek hi jagah. Online appointment book karein — demo website, sample content.">
+<meta name="twitter:description" content="Complete family healthcare under one roof. Book your appointment online — demo website, sample content.">
 <meta name="twitter:image" content="https://muhammadaliprofser.github.io/clinic-demo/og-image.svg">
-<meta name="theme-color" content="#064e4a">
+<meta name="theme-color" content="#14402f">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
-<!-- Analytics placeholder (demo): asal client ka GA4 Measurement ID milne par yahan gtag.js snippet lagayein, sirf cookie consent "Accept" ke baad load ho. Demo mein koi jhoota ID nahi. -->
+<!-- Analytics placeholder (demo): add the gtag.js snippet here once the real client GA4 Measurement ID is available, and load it only after cookie consent is accepted. No fake ID is used in this demo. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
@@ -30,214 +30,215 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"MedicalClinic","name":"CityCare Clinic (Demo)","url":"https://muhammadaliprofser.github.io/clinic-demo/","telephone":"+92-300-1234567","medicalSpecialty":["GeneralPractice","Dentistry","Pediatrics","Dermatology"],"openingHours":"Mo-Sa 09:00-23:00","address":{"@type":"PostalAddress","addressLocality":"Lahore","addressCountry":"PK"}}
 </script>
+<script>(function(){try{var t=localStorage.getItem('citycare_theme_v1');if(t!=='dark'&&t!=='light')t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
 <style>
-:root{--ink:#0d2b29;--muted:#43635f;--teal:#0a6b66;--teal2:#0e9594;--deep:#053f3c;--deep2:#032e2c;--coral:#ff6b5e;--coral-d:#d63c2e;--amber:#ffb454;--cream:#f4faf7;--mint:#e3f4ee;--line:#d7e9e2;
---sh1:0 2px 4px rgba(6,60,56,.06),0 10px 24px -10px rgba(6,60,56,.18);--sh2:0 4px 8px rgba(6,60,56,.07),0 22px 44px -16px rgba(6,60,56,.28);--sh3:0 10px 20px rgba(3,46,44,.16),0 44px 80px -24px rgba(3,46,44,.42);
+:root{--ink:#171a18;--muted:#565f5a;--green:#1b6b4f;--green2:#2e8563;--deep:#14402f;--deep2:#14181a;--red:#c65a4a;--red-d:#a93226;--sand:#d9c39a;--cream:#f7f5f0;--mint:#e7ede8;--line:#dde2dc;
+--sh1:0 2px 4px rgba(23,28,25,.06),0 10px 24px -10px rgba(23,28,25,.18);--sh2:0 4px 8px rgba(23,28,25,.07),0 22px 44px -16px rgba(23,28,25,.28);--sh3:0 10px 20px rgba(18,24,20,.16),0 44px 80px -24px rgba(18,24,20,.42);
 --r:20px;--ease:cubic-bezier(.22,1,.36,1)}
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:96px}
-body{font-family:'Figtree',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
-img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
-.wrap{max-width:1220px;margin:0 auto;padding:0 22px}section{scroll-margin-top:96px}
+html{scroll-behavior:smooth;scroll-padding-top:96px;overflow-x:clip}
+body{font-family:'Figtree',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:clip;max-width:100%}
+img{display:block;max-width:100%}.hero-photo img,.card .ph img,.dept-card img,.photo-stack img,.g-item img,.page-hero img.bg,.cta-band img,#lbImg{filter:saturate(.9) contrast(1.02) brightness(1.01) sepia(.07)}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sand);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1220px;margin:0 auto;padding:0 22px}section{scroll-margin-top:96px}
 h1,h2{font-family:'Fraunces',serif;line-height:1.08;letter-spacing:-.01em}
-.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);background:#fff;border:1px solid var(--line);padding:.42rem .9rem;border-radius:999px;box-shadow:var(--sh1)}
-.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--coral)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--green-text);background:#fff;border:1px solid var(--line);padding:.42rem .9rem;border-radius:999px;box-shadow:var(--sh1)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red)}
 .sec-head{max-width:680px;margin:0 auto 2.6rem;text-align:center}
 .sec-head h2{font-size:clamp(1.9rem,4vw,2.7rem);margin:.9rem 0 .6rem}
 .sec-head p{color:var(--muted);font-size:1.05rem}.block{padding:5.2rem 0}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-weight:800;font-size:1rem;color:#fff;background:linear-gradient(180deg,#ff8577,var(--coral-d));border:0;border-radius:14px;padding:.95rem 1.7rem;min-height:52px;box-shadow:0 6px 0 #a82a1f,0 18px 30px -12px rgba(214,60,46,.55),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 #a82a1f,0 24px 36px -12px rgba(214,60,46,.6),inset 0 1px 0 rgba(255,255,255,.45)}
-.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #a82a1f,0 10px 18px -10px rgba(214,60,46,.55)}
-.btn.teal{background:linear-gradient(180deg,#14b8b2,var(--teal));box-shadow:0 6px 0 #04403d,0 18px 30px -12px rgba(10,107,102,.55),inset 0 1px 0 rgba(255,255,255,.4)}
-.btn.teal:hover{box-shadow:0 8px 0 #04403d,0 24px 36px -12px rgba(10,107,102,.6),inset 0 1px 0 rgba(255,255,255,.4)}
-.btn.teal:active{box-shadow:0 2px 0 #04403d,0 10px 18px -10px rgba(10,107,102,.5)}
-.btn.ghost{background:rgba(255,255,255,.92);color:var(--deep);box-shadow:0 6px 0 #bcd8cf,0 18px 30px -14px rgba(6,60,56,.4),inset 0 1px 0 #fff}
-.btn.ghost:active{box-shadow:0 2px 0 #bcd8cf}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font-weight:800;font-size:1rem;color:#fff;background:linear-gradient(180deg,#b03a2c,var(--red-d));border:0;border-radius:14px;padding:.95rem 1.7rem;min-height:52px;box-shadow:0 6px 0 #7e271c,0 18px 30px -12px rgba(169,50,38,.55),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .18s var(--ease),box-shadow .18s var(--ease)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 0 #7e271c,0 24px 36px -12px rgba(169,50,38,.6),inset 0 1px 0 rgba(255,255,255,.45)}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #7e271c,0 10px 18px -10px rgba(169,50,38,.55)}
+.btn.green{background:linear-gradient(180deg,#247354,var(--green));box-shadow:0 6px 0 #0f3d2b,0 18px 30px -12px rgba(27,107,79,.55),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn.green:hover{box-shadow:0 8px 0 #0f3d2b,0 24px 36px -12px rgba(27,107,79,.6),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn.green:active{box-shadow:0 2px 0 #0f3d2b,0 10px 18px -10px rgba(27,107,79,.5)}
+.btn.ghost{background:rgba(255,255,255,.92);color:var(--deep);box-shadow:0 6px 0 #bccabe,0 18px 30px -14px rgba(23,28,25,.4),inset 0 1px 0 #fff}
+.btn.ghost:active{box-shadow:0 2px 0 #bccabe}
 .btn.small{padding:.65rem 1.15rem;min-height:44px;font-size:.92rem;border-radius:11px}
-.topbar{background:linear-gradient(90deg,var(--deep2),var(--deep) 55%,#0a5a54);color:#dff3ec;font-size:.86rem;font-weight:600}
+.topbar{background:linear-gradient(90deg,var(--deep2),var(--deep) 55%,#17573f);color:#e2e9e0;font-size:.86rem;font-weight:600}
 .topbar .wrap{display:flex;gap:1.4rem;align-items:center;justify-content:space-between;padding-top:.5rem;padding-bottom:.5rem;flex-wrap:wrap}
 .topbar a{color:#fff;font-weight:800}.topbar .tb-left{display:flex;gap:1.3rem;flex-wrap:wrap}
 .badge{display:inline-flex;align-items:center;gap:.45rem;font-weight:800;font-size:.8rem;padding:.28rem .75rem;border-radius:999px;background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)}
-.badge .dot{width:9px;height:9px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:pulse 1.8s infinite}
-.badge.closed .dot{background:#ffb454;animation:none}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
-header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(215,233,226,.9);box-shadow:0 10px 30px -18px rgba(6,60,56,.35)}
-.nav{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0;position:relative}
-.logo{display:flex;align-items:center;gap:.7rem;font-weight:900;font-size:1.28rem;color:var(--deep);line-height:1.05}
+.badge .dot{width:9px;height:9px;border-radius:50%;background:#6fa287;box-shadow:0 0 0 0 rgba(111,162,135,.7);animation:pulse 1.8s infinite}
+.badge.closed .dot{background:#d9c39a;animation:none}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(111,162,135,0)}100%{box-shadow:0 0 0 0 rgba(111,162,135,0)}}
+header{position:sticky;top:0;z-index:60;background:rgba(253,252,248,.9);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(221,226,220,.9);box-shadow:0 10px 30px -18px rgba(23,28,25,.35)}
+.nav{display:flex;align-items:center;gap:1.2rem;padding:.75rem 22px;position:relative}
+.logo{display:flex;align-items:center;gap:.7rem;font-weight:900;font-size:1.28rem;color:#171a18;line-height:1.05}
 .logo img{width:46px;height:46px;border-radius:13px;box-shadow:var(--sh1)}
-.logo small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--coral-d)}
+.logo small{display:block;font-size:.66rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red-d)}
 #menu{display:flex;gap:.25rem;margin-left:auto;align-items:center}
 #menu a{font-weight:700;color:var(--muted);padding:.6rem .85rem;border-radius:11px;transition:.2s}
 #menu a:hover{color:var(--deep);background:var(--mint)}
-#menu a.active{color:#fff;background:linear-gradient(180deg,#12a39c,var(--teal));box-shadow:0 4px 0 #04403d,0 12px 20px -10px rgba(10,107,102,.6)}
+#menu a.active{color:#fff;background:linear-gradient(180deg,#247354,var(--green));box-shadow:0 4px 0 #0f3d2b,0 12px 20px -10px rgba(27,107,79,.6)}
 .nav-cta{margin-left:.6rem}
 #burger{display:none;margin-left:auto;width:48px;height:48px;border-radius:13px;border:1px solid var(--line);background:#fff;font-size:1.35rem;color:var(--deep);box-shadow:var(--sh1)}
 .page{display:none}.page.active{display:block;animation:pageIn .55s var(--ease)}
 @keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-.hero{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 88% -10%,rgba(20,184,178,.5),transparent 60%),radial-gradient(760px 500px at -12% 110%,rgba(255,107,94,.34),transparent 60%),radial-gradient(560px 380px at 45% 115%,rgba(255,180,84,.3),transparent 60%),linear-gradient(155deg,#eaf7f1,#d9f0e6 45%,#cdeadd)}
-.hero::before{content:"";position:absolute;inset:-40%;background:radial-gradient(420px 300px at 30% 30%,rgba(14,149,148,.28),transparent 65%),radial-gradient(380px 280px at 72% 62%,rgba(255,107,94,.22),transparent 65%);animation:mesh 16s ease-in-out infinite alternate;pointer-events:none}
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 88% -10%,rgba(159,196,174,.32),transparent 60%),radial-gradient(760px 500px at -12% 110%,rgba(198,90,74,.2),transparent 60%),radial-gradient(560px 380px at 45% 115%,rgba(217,195,154,.2),transparent 60%),linear-gradient(155deg,#f4f1e9,#e8ede6 45%,#dbe3da)}
+.hero::before{content:"";position:absolute;inset:-40%;background:radial-gradient(420px 300px at 30% 30%,rgba(46,133,99,.15),transparent 65%),radial-gradient(380px 280px at 72% 62%,rgba(198,90,74,.12),transparent 65%);animation:mesh 16s ease-in-out infinite alternate;pointer-events:none}
 @keyframes mesh{from{transform:translate(-3%,-2%)}to{transform:translate(3%,3%) rotate(4deg)}}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:3rem;align-items:center;padding:4.2rem 0 5.6rem}
-.hero h1{font-size:clamp(2.6rem,5.6vw,4.35rem);color:var(--deep2);margin:1.1rem 0 1rem}
-.hero h1 em{font-style:normal;color:var(--coral-d);position:relative;white-space:nowrap;z-index:0}
-.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;background:rgba(255,180,84,.55);border-radius:99px;z-index:-1}
-.hero .lead{font-size:1.16rem;color:#2c4f4a;max-width:34rem}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:3rem;align-items:center;padding:4.2rem 22px 5.6rem}.hero-grid>*{min-width:0}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.35rem);color:var(--deep2);margin:1.1rem 0 1rem;overflow-wrap:break-word}
+.hero h1 em{font-style:normal;color:var(--red-d);position:relative;white-space:nowrap;z-index:0}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;background:rgba(217,195,154,.55);border-radius:99px;z-index:-1}
+.hero .lead{font-size:1.16rem;color:#3d4742;max-width:34rem}
 .hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;margin:1.9rem 0 1.6rem}
 .trust{display:flex;gap:1.5rem;flex-wrap:wrap;font-weight:700;color:var(--deep);font-size:.94rem}
 .trust span{display:inline-flex;gap:.45rem;align-items:center}
-.hero-visual{position:relative;perspective:1200px}
-.hero-photo{position:relative;border-radius:210px 210px 28px 28px;overflow:hidden;box-shadow:var(--sh3);border:6px solid #fff;aspect-ratio:4/4.7;background:linear-gradient(160deg,#0e9594,#053f3c);transform-style:preserve-3d;will-change:transform}
+.hero-visual{position:relative;perspective:1200px;width:100%;max-width:100%;min-width:0}
+.hero-photo{position:relative;border-radius:210px 210px 28px 28px;overflow:hidden;box-shadow:var(--sh3);border:6px solid #fff;aspect-ratio:4/4.7;background:linear-gradient(160deg,#2e8563,#14402f);transform-style:preserve-3d;will-change:transform}
 .hero-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);will-change:transform}
-.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 55%,rgba(3,46,44,.42))}
-.hero-ring{position:absolute;top:-26px;right:-14px;width:190px;height:190px;border-radius:50%;border:26px solid rgba(255,180,84,.5);z-index:-1}
-.glass{position:absolute;background:rgba(255,255,255,.84);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);border:1px solid rgba(255,255,255,.9);border-radius:18px;box-shadow:var(--sh2);padding:.95rem 1.1rem}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(200deg,transparent 60%,rgba(18,24,20,.3))}
+.hero-ring{position:absolute;top:-26px;right:6px;width:190px;height:190px;border-radius:50%;border:26px solid rgba(217,195,154,.5);z-index:-1}
+.glass{position:absolute;background:rgba(253,252,248,.88);backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);border:1px solid rgba(255,255,255,.9);border-radius:18px;box-shadow:var(--sh2);padding:.95rem 1.1rem}
 .glass b{color:var(--deep)}.glass small{color:var(--muted);font-weight:600}
-.g-timings{left:-3.4rem;bottom:5.2rem;animation:floaty 5.5s ease-in-out infinite}
+.g-timings{left:-1.2rem;bottom:5.2rem;animation:floaty 5.5s ease-in-out infinite}
 .g-timings .row{display:flex;justify-content:space-between;gap:1.4rem;font-size:.9rem;font-weight:700;color:var(--deep)}
-.g-timings .row span:last-child{color:var(--teal)}
-.g-appt{right:-1.6rem;top:3.2rem;display:flex;gap:.8rem;align-items:center;animation:floaty 6.5s ease-in-out .8s infinite}
+.g-timings .row span:last-child{color:var(--green-text)}
+.g-appt{right:.8rem;top:3.2rem;display:flex;gap:.8rem;align-items:center;animation:floaty 6.5s ease-in-out .8s infinite}
 .g-appt img{width:52px;height:52px;border-radius:14px;object-fit:cover}
-.g-rating{right:-.6rem;bottom:1.1rem;animation:floaty 6s ease-in-out .4s infinite}
-.stars{color:#f59e0b;letter-spacing:.12em}
+.g-rating{right:.8rem;bottom:1.1rem;animation:floaty 6s ease-in-out .4s infinite}
+.stars{color:#c8a24a;letter-spacing:.12em}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
-.open-pill{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:900;color:#067647;background:#dcfae6;border:1px solid #a6f4c5;padding:.2rem .65rem;border-radius:999px}
-.open-pill.closed{color:#b54708;background:#fffaeb;border-color:#fedf89}
+.open-pill{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:900;color:#1f6b4a;background:#e4efe4;border:1px solid #bfd8c2;padding:.2rem .65rem;border-radius:999px}
+.open-pill.closed{color:#7d4f22;background:#faf2df;border-color:#e6d3a3}
 .stats{position:relative;z-index:3;margin-top:-3.2rem}
-.stats-card{display:grid;grid-template-columns:repeat(4,1fr);background:linear-gradient(160deg,#0b6b66,var(--deep) 60%,var(--deep2));color:#fff;border-radius:24px;box-shadow:var(--sh3);padding:1.9rem 1rem;overflow:hidden;position:relative}
-.stats-card::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 90% 0%,rgba(255,180,84,.35),transparent 60%);pointer-events:none}
+.stats-card{display:grid;grid-template-columns:repeat(4,1fr);background:linear-gradient(160deg,#1b6b4f,var(--deep) 60%,var(--deep2));color:#fff;border-radius:24px;box-shadow:var(--sh3);padding:1.9rem 1rem;overflow:hidden;position:relative}
+.stats-card::after{content:"";position:absolute;inset:0;background:radial-gradient(420px 200px at 90% 0%,rgba(217,195,154,.35),transparent 60%);pointer-events:none}
 .stat{text-align:center;padding:.2rem .6rem;position:relative;z-index:1}
 .stat+.stat{border-left:1px solid rgba(255,255,255,.18)}
 .stat b{display:block;font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:900;line-height:1}
-.stat span{font-size:.88rem;font-weight:700;color:#bfe6da}
-.grid{display:grid;gap:1.5rem}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
+.stat span{font-size:.88rem;font-weight:700;color:#dce8dc}
+.grid{display:grid;gap:1.5rem}.grid>*,.split>*{min-width:0}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g2{grid-template-columns:repeat(2,1fr)}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh1);overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
 .card:hover{transform:translateY(-8px);box-shadow:var(--sh2)}
-.card .ph{position:relative;overflow:hidden;aspect-ratio:16/10;background:linear-gradient(150deg,#12a39c,#053f3c)}
+.card .ph{position:relative;overflow:hidden;aspect-ratio:16/10;background:linear-gradient(150deg,#2e8563,#14402f)}
 .card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
 .card:hover .ph img{transform:scale(1.09)}
-.card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(3,46,44,.45))}
+.card .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(18,24,20,.45))}
 .fee-chip{position:absolute;z-index:2;right:14px;bottom:14px;background:rgba(255,255,255,.95);color:var(--deep);font-weight:900;padding:.42rem .8rem;border-radius:11px;box-shadow:var(--sh1);font-size:.95rem}
-.dept-chip{position:absolute;z-index:2;left:14px;top:14px;background:rgba(5,63,60,.85);color:#fff;font-weight:800;font-size:.76rem;padding:.34rem .7rem;border-radius:999px}
+.dept-chip{position:absolute;z-index:2;left:14px;top:14px;background:rgba(20,64,47,.85);color:#fff;font-weight:800;font-size:.76rem;padding:.34rem .7rem;border-radius:999px}
 .card .bd{padding:1.35rem 1.4rem 1.5rem}.card h3{font-size:1.22rem;color:var(--deep);line-height:1.25}
 .card p{color:var(--muted);font-size:.97rem;margin:.45rem 0 1rem}
 .card .foot{display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.meta{font-size:.88rem;font-weight:700;color:var(--teal)}
-.dept-card{position:relative;border-radius:24px;overflow:hidden;min-height:300px;box-shadow:var(--sh2);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(160deg,#0e9594,#053f3c);transition:transform .4s var(--ease)}
+.meta{font-size:.88rem;font-weight:700;color:var(--green-text)}
+.dept-card{position:relative;border-radius:24px;overflow:hidden;min-height:300px;box-shadow:var(--sh2);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(160deg,#2e8563,#14402f);transition:transform .4s var(--ease)}
 .dept-card:hover{transform:translateY(-8px) rotate(-.4deg)}
 .dept-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .dept-card:hover img{transform:scale(1.1)}
-.dept-card::after{content:"";position:absolute;inset:0;background:linear-gradient(185deg,rgba(3,46,44,.05) 35%,rgba(3,46,44,.88))}
+.dept-card::after{content:"";position:absolute;inset:0;background:linear-gradient(185deg,rgba(18,24,20,.05) 35%,rgba(18,24,20,.88))}
 .dept-card .in{position:relative;z-index:2;padding:1.5rem}
 .dept-card h3{font-size:1.45rem;font-family:'Fraunces',serif}
-.dept-card p{color:#d7f0e6;font-size:.94rem;margin:.3rem 0 .8rem}
-.dept-card .go{font-weight:900;color:var(--amber)}
+.dept-card p{color:#e0e8df;font-size:.94rem;margin:.3rem 0 .8rem}
+.dept-card .go{font-weight:900;color:var(--sand)}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:3.2rem;align-items:center}
 .photo-stack{position:relative}
-.photo-stack .main{border-radius:28px;box-shadow:var(--sh3);aspect-ratio:4/3.4;object-fit:cover;width:100%;border:6px solid #fff;background:linear-gradient(150deg,#12a39c,#053f3c)}
-.photo-stack .mini{position:absolute;right:-1.2rem;bottom:-1.6rem;width:46%;border-radius:20px;border:5px solid #fff;box-shadow:var(--sh2);aspect-ratio:4/3;object-fit:cover}
-.photo-stack .exp{position:absolute;left:-1rem;top:1.4rem;background:linear-gradient(160deg,#ff8577,var(--coral-d));color:#fff;border-radius:18px;padding:.9rem 1.15rem;box-shadow:0 8px 0 #a82a1f,var(--sh2);text-align:center;animation:floaty 6s ease-in-out infinite}
+.photo-stack .main{border-radius:28px;box-shadow:var(--sh3);aspect-ratio:4/3.4;object-fit:cover;width:100%;border:6px solid #fff;background:linear-gradient(150deg,#2e8563,#14402f)}
+.photo-stack .mini{position:absolute;right:-.5rem;bottom:-1.6rem;width:46%;border-radius:20px;border:5px solid #fff;box-shadow:var(--sh2);aspect-ratio:4/3;object-fit:cover}
+.photo-stack .exp{position:absolute;left:-.5rem;top:1.4rem;background:linear-gradient(160deg,#b03a2c,var(--red-d));color:#fff;border-radius:18px;padding:.9rem 1.15rem;box-shadow:0 8px 0 #7e271c,var(--sh2);text-align:center;animation:floaty 6s ease-in-out infinite}
 .photo-stack .exp b{display:block;font-size:1.7rem;line-height:1}
 .photo-stack .exp span{font-size:.78rem;font-weight:800;letter-spacing:.06em}
 .checks{list-style:none;display:grid;gap:1rem;margin:1.4rem 0 1.9rem}
 .checks li{display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1rem 1.15rem;box-shadow:var(--sh1);transition:transform .3s var(--ease)}
 .checks li:hover{transform:translateX(6px)}
-.checks .ic{flex:none;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#fff;background:linear-gradient(160deg,#14b8b2,var(--teal));box-shadow:0 4px 0 #04403d}
+.checks .ic{flex:none;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;color:#fff;background:linear-gradient(160deg,#247354,var(--green));box-shadow:0 4px 0 #0f3d2b}
 .checks b{color:var(--deep)}.checks p{color:var(--muted);font-size:.94rem}
-.page-hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(120deg,var(--deep2),var(--deep) 55%,#0b6b66)}
+.page-hero{position:relative;overflow:hidden;color:#fff;background:linear-gradient(120deg,var(--deep2),var(--deep) 55%,#1b6b4f)}
 .page-hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34}
-.page-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(3,46,44,.92) 30%,rgba(3,46,44,.35))}
+.page-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(18,24,20,.92) 30%,rgba(18,24,20,.35))}
 .page-hero .wrap{position:relative;z-index:2;padding:4.4rem 22px 4.8rem}
 .page-hero h1{font-size:clamp(2.2rem,5vw,3.4rem);margin:.9rem 0 .7rem}
-.page-hero p{color:#cdeadd;max-width:38rem;font-size:1.08rem}
-.crumbs{font-size:.88rem;font-weight:700;color:#9fd8c8}.crumbs a{color:#fff}
+.page-hero p{color:#dbe3da;max-width:38rem;font-size:1.08rem}
+.crumbs{font-size:.88rem;font-weight:700;color:#c2d4c4}.crumbs a{color:#fff}
 .toolbar{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:1rem;box-shadow:var(--sh1);margin-bottom:1.4rem}
 .toolbar input[type=search],.toolbar select{flex:1;min-width:170px}
 .chips{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem}
-.chip{border:1.5px solid var(--line);background:#fff;color:var(--deep);font-weight:800;padding:.55rem 1.05rem;border-radius:999px;min-height:44px;box-shadow:0 3px 0 #cfe4da;transition:.2s}
+.chip{border:1.5px solid var(--line);background:#fff;color:var(--deep);font-weight:800;padding:.55rem 1.05rem;border-radius:999px;min-height:44px;box-shadow:0 3px 0 #d0d9cf;transition:.2s}
 .chip:hover{transform:translateY(-2px)}
-.chip.on{background:linear-gradient(180deg,#14b8b2,var(--teal));color:#fff;border-color:transparent;box-shadow:0 4px 0 #04403d}
-input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:#fbfefd;border:1.5px solid var(--line);border-radius:13px;padding:.82rem 1rem;min-height:52px;transition:border-color .2s,box-shadow .2s}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--teal2);box-shadow:0 0 0 4px rgba(14,149,148,.18)}
+.chip.on{background:linear-gradient(180deg,#247354,var(--green));color:#fff;border-color:transparent;box-shadow:0 4px 0 #0f3d2b}
+input,select,textarea{width:100%;font:inherit;font-size:1rem;color:var(--ink);background:#fdfcfa;border:1.5px solid var(--line);border-radius:13px;padding:.82rem 1rem;min-height:52px;transition:border-color .2s,box-shadow .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--green2);box-shadow:0 0 0 4px rgba(46,133,99,.18)}
 label{display:block;font-weight:800;color:var(--deep);margin:.95rem 0 .4rem;font-size:.94rem}
 .hp{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0}
 .panel{background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--sh2);padding:2rem;position:relative}
 .panel h3{font-size:1.4rem;color:var(--deep);font-family:'Fraunces',serif}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
 .slot-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:.55rem;margin-top:.5rem}
-.slot{border:1.5px solid var(--line);background:#fff;border-radius:11px;padding:.62rem .3rem;font-weight:800;color:var(--deep);min-height:46px;box-shadow:0 3px 0 #cfe4da;transition:.18s}
-.slot:hover:not(:disabled){transform:translateY(-2px);border-color:var(--teal2)}
-.slot.sel{background:linear-gradient(180deg,#14b8b2,var(--teal));color:#fff;border-color:transparent;box-shadow:0 4px 0 #04403d}
-.slot:disabled{background:#eef3f1;color:#9db4ae;text-decoration:line-through;cursor:not-allowed;box-shadow:none}
+.slot{border:1.5px solid var(--line);background:#fff;border-radius:11px;padding:.62rem .3rem;font-weight:800;color:var(--deep);min-height:46px;box-shadow:0 3px 0 #d0d9cf;transition:.18s}
+.slot:hover:not(:disabled){transform:translateY(-2px);border-color:var(--green2)}
+.slot.sel{background:linear-gradient(180deg,#247354,var(--green));color:#fff;border-color:transparent;box-shadow:0 4px 0 #0f3d2b}
+.slot:disabled{background:#eef0ec;color:#5f6f63;text-decoration:line-through;cursor:not-allowed;box-shadow:none}
 .slot-legend{display:flex;gap:1.2rem;font-size:.85rem;font-weight:700;color:var(--muted);flex-wrap:wrap}
-.form-error{display:none;background:#fef3f2;border:1px solid #fecdca;color:#b42318;font-weight:700;border-radius:12px;padding:.8rem 1rem;margin-top:1rem}
+.form-error{display:none;background:#faf0ec;border:1px solid #eac6bc;color:#9c3226;font-weight:700;border-radius:12px;padding:.8rem 1rem;margin-top:1rem}
 .form-error.show{display:block}
-.success{display:none;background:#ecfdf3;border:1px solid #a6f4c5;color:#067647;font-weight:700;border-radius:12px;padding:.85rem 1rem;margin-top:1rem}
+.success{display:none;background:#ecf3ec;border:1px solid #bfd8c2;color:#1f6b4a;font-weight:700;border-radius:12px;padding:.85rem 1rem;margin-top:1rem}
 .success.show{display:block}
 .appt{display:flex;justify-content:space-between;gap:1rem;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem;margin-bottom:.8rem}
 .appt b{color:var(--deep)}.appt small{color:var(--muted);font-weight:600;display:block}
-.cancel{background:#fff;border:1.5px solid #fecdca;color:#b42318;font-weight:800;border-radius:11px;padding:.55rem 1rem;min-height:44px;box-shadow:0 3px 0 #fecdca}
+.cancel{background:#fff;border:1.5px solid #eac6bc;color:#9c3226;font-weight:800;border-radius:11px;padding:.55rem 1rem;min-height:44px;box-shadow:0 3px 0 #eac6bc}
 .cancel:active{transform:translateY(2px);box-shadow:none}
 .empty{text-align:center;color:var(--muted);font-weight:600;padding:2rem 1rem;background:#fff;border:1.5px dashed var(--line);border-radius:18px}
 .doc .ph{aspect-ratio:4/3.1}.doc .fee-chip{bottom:auto;top:14px;right:14px}
-.doc .qual{color:var(--teal);font-weight:800;font-size:.9rem}
+.doc .qual{color:var(--green-text);font-weight:800;font-size:.9rem}
 .doc .times{display:flex;gap:.5rem;flex-wrap:wrap;margin:.7rem 0 1.1rem}
 .doc .times span{background:var(--mint);color:var(--deep);font-weight:700;font-size:.83rem;padding:.3rem .7rem;border-radius:999px}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
-.g-item{position:relative;border:0;padding:0;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(150deg,#12a39c,#053f3c);box-shadow:var(--sh1);transition:transform .4s var(--ease),box-shadow .4s}
+.g-item{position:relative;border:0;padding:0;border-radius:22px;overflow:hidden;aspect-ratio:4/3;background:linear-gradient(150deg,#2e8563,#14402f);box-shadow:var(--sh1);transition:transform .4s var(--ease),box-shadow .4s}
 .g-item:hover{transform:translateY(-7px) rotate(-.5deg);box-shadow:var(--sh2)}
 .g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .g-item:hover img{transform:scale(1.1)}
-.g-item span{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1.1rem .95rem;text-align:left;color:#fff;font-weight:900;background:linear-gradient(180deg,transparent,rgba(3,46,44,.85))}
-.testi{position:relative;background:linear-gradient(155deg,#0b6b66,var(--deep) 60%,var(--deep2));color:#fff;border-radius:30px;padding:3.2rem clamp(1.4rem,5vw,4rem);box-shadow:var(--sh3);overflow:hidden;text-align:center}
+.g-item span{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1.1rem .95rem;text-align:left;color:#fff;font-weight:900;background:linear-gradient(180deg,transparent,rgba(18,24,20,.85))}
+.testi{position:relative;background:linear-gradient(155deg,#1b6b4f,var(--deep) 60%,var(--deep2));color:#fff;border-radius:30px;padding:3.2rem clamp(1.4rem,5vw,4rem);box-shadow:var(--sh3);overflow:hidden;text-align:center}
 .testi::before{content:"\201C";position:absolute;top:-2.6rem;left:1.2rem;font-family:'Fraunces',serif;font-size:11rem;color:rgba(255,255,255,.14)}
 .testi blockquote{font-family:'Fraunces',serif;font-size:clamp(1.3rem,2.8vw,1.8rem);line-height:1.45;max-width:46rem;margin:1rem auto}
-.testi .who{font-weight:800;color:var(--amber)}
+.testi .who{font-weight:800;color:#ecd9ae}
 .testi-nav{display:flex;gap:.7rem;justify-content:center;align-items:center;margin-top:1.6rem}
 .t-btn{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.14);color:#fff;font-size:1.2rem;transition:.2s}
 .t-btn:hover{background:rgba(255,255,255,.3);transform:translateY(-2px)}
 .t-dot{width:11px;height:11px;border-radius:99px;border:0;background:rgba(255,255,255,.4);padding:0;transition:.25s}
-.t-dot.on{width:30px;background:var(--amber)}
+.t-dot.on{width:30px;background:var(--sand)}
 .faq-item{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh1);margin-bottom:.9rem;overflow:hidden}
 .faq-q{width:100%;display:flex;justify-content:space-between;gap:1rem;align-items:center;text-align:left;background:none;border:0;padding:1.2rem 1.4rem;font-weight:800;color:var(--deep);font-size:1.05rem;min-height:56px}
-.faq-q .plus{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;color:#fff;background:linear-gradient(160deg,#ff8577,var(--coral-d));box-shadow:0 3px 0 #a82a1f;transition:transform .35s var(--ease);font-size:1.2rem}
+.faq-q .plus{flex:none;width:36px;height:36px;border-radius:11px;display:grid;place-items:center;color:#fff;background:linear-gradient(160deg,#b03a2c,var(--red-d));box-shadow:0 3px 0 #7e271c;transition:transform .35s var(--ease);font-size:1.2rem}
 .faq-item.open .plus{transform:rotate(45deg)}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
 .faq-a p{padding:0 1.4rem 1.3rem;color:var(--muted)}
-.emergency{display:flex;gap:1.4rem;align-items:center;justify-content:space-between;flex-wrap:wrap;color:#fff;border-radius:26px;padding:2rem clamp(1.3rem,4vw,2.6rem);background:linear-gradient(120deg,#b42318,#d63c2e 55%,#ff6b5e);box-shadow:0 10px 0 #7a271a,var(--sh2)}
+.emergency{display:flex;gap:1.4rem;align-items:center;justify-content:space-between;flex-wrap:wrap;color:#fff;border-radius:26px;padding:2rem clamp(1.3rem,4vw,2.6rem);background:linear-gradient(120deg,#8c2a20,#9c3226 55%,#a93226);box-shadow:0 10px 0 #6e241b,var(--sh2)}
 .emergency h3{font-family:'Fraunces',serif;font-size:clamp(1.4rem,3vw,2rem)}
-.emergency p{color:#ffe4e0;font-weight:600}
+.emergency p{color:#f3ddd2;font-weight:600}
 .cta-band{position:relative;border-radius:32px;overflow:hidden;color:#fff;box-shadow:var(--sh3);background:var(--deep)}
 .cta-band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4}
-.cta-band::after{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(3,46,44,.94) 35%,rgba(3,46,44,.3))}
+.cta-band::after{content:"";position:absolute;inset:0;background:linear-gradient(95deg,rgba(18,24,20,.94) 35%,rgba(18,24,20,.3))}
 .cta-band .in{position:relative;z-index:2;padding:3.4rem clamp(1.4rem,5vw,3.6rem);max-width:38rem}
 .cta-band h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:.7rem}
-.cta-band p{color:#cdeadd;margin-bottom:1.6rem}
-footer{background:linear-gradient(180deg,var(--deep),var(--deep2));color:#cdeadd}
-.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.4rem;padding:4rem 0 2.6rem}
+.cta-band p{color:#dbe3da;margin-bottom:1.6rem}
+footer{background:linear-gradient(180deg,var(--deep),var(--deep2));color:#dbe3da}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2.4rem;padding:4rem 22px 2.6rem}
 footer h4{color:#fff;font-size:1.05rem;margin-bottom:1rem}
 footer a{display:block;padding:.32rem 0;font-weight:600}
-footer a:hover{color:var(--amber)}
+footer a:hover{color:var(--sand)}
 .foot-logo{display:flex;gap:.7rem;align-items:center;color:#fff;font-weight:900;font-size:1.3rem;margin-bottom:.9rem}
 .foot-logo img{width:44px;height:44px;border-radius:12px}
 .nl{display:flex;gap:.6rem;margin-top:.8rem}
 .nl input{flex:1;min-width:0;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.25);color:#fff}
-.nl input::placeholder{color:#9fd8c8}
+.nl input::placeholder{color:#a9c2ae}
 .copy{border-top:1px solid rgba(255,255,255,.16);padding:1.3rem 0 6.5rem;display:flex;gap:1rem;justify-content:space-between;flex-wrap:wrap;font-size:.9rem;font-weight:600}
 .copy a{display:inline;color:#fff}
 .floaters{position:fixed;right:18px;bottom:18px;z-index:70;display:flex;flex-direction:column;gap:.7rem}
 .fab{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 6px 0 rgba(0,0,0,.25),var(--sh2);transition:transform .2s var(--ease)}
 .fab:hover{transform:translateY(-3px) scale(1.05)}
-.fab.wa{background:linear-gradient(160deg,#2ee06f,#128c4a)}
-.fab.call{background:linear-gradient(160deg,#ff8577,var(--coral-d))}
-#toTop{position:fixed;left:18px;bottom:18px;z-index:70;width:52px;height:52px;border-radius:16px;border:0;color:#fff;font-size:1.25rem;background:linear-gradient(160deg,#14b8b2,var(--teal));box-shadow:0 5px 0 #04403d,var(--sh2);opacity:0;pointer-events:none;transform:translateY(14px);transition:.35s var(--ease)}
+.fab.wa{background:linear-gradient(160deg,#2e8563,#1b6b4f)}
+.fab.call{background:linear-gradient(160deg,#b03a2c,var(--red-d))}
+#toTop{position:fixed;left:18px;bottom:18px;z-index:70;width:52px;height:52px;border-radius:16px;border:0;color:#fff;font-size:1.25rem;background:linear-gradient(160deg,#247354,var(--green));box-shadow:0 5px 0 #0f3d2b,var(--sh2);opacity:0;pointer-events:none;transform:translateY(14px);transition:.35s var(--ease)}
 #toTop.show{opacity:1;pointer-events:auto;transform:none}
 .mobile-cta{display:none}
-#cookieBanner{position:fixed;left:50%;bottom:18px;transform:translate(-50%,150%);z-index:90;width:min(680px,calc(100% - 28px));background:rgba(255,255,255,.95);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh3);padding:1.2rem 1.4rem;transition:transform .55s var(--ease)}
-#cookieBanner.show{transform:translate(-50%,0)}
-#cookieBanner p{color:var(--muted);font-size:.94rem}
-#cookieBanner .acts{display:flex;gap:.7rem;margin-top:.9rem;flex-wrap:wrap}
-#lightbox{position:fixed;inset:0;z-index:100;background:rgba(3,30,28,.92);display:none;place-items:center;padding:20px}
+#cookieBanner{position:fixed;left:16px;bottom:16px;transform:translateY(150%);z-index:90;width:min(340px,calc(100% - 24px));background:rgba(253,252,248,.97);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh3);padding:.9rem 1rem;transition:transform .55s var(--ease)}
+#cookieBanner.show{transform:translateY(0)}
+#cookieBanner p{color:var(--muted);font-size:.86rem;line-height:1.45}
+#cookieBanner .acts{display:flex;gap:.6rem;margin-top:.65rem;flex-wrap:wrap}#cookieBanner .btn.small{padding:.5rem .95rem;min-height:40px;font-size:.88rem}
+#lightbox{position:fixed;inset:0;z-index:100;background:rgba(12,14,13,.92);display:none;place-items:center;padding:20px}
 #lightbox.open{display:grid}
 #lightbox figure{max-width:920px;width:100%;text-align:center}
 #lbImg{width:100%;max-height:76vh;object-fit:cover;border-radius:22px;border:5px solid #fff;box-shadow:var(--sh3)}
@@ -248,171 +249,445 @@ footer a:hover{color:var(--amber)}
 .reveal{opacity:0;transform:translateY(30px)}
 .reveal.in{opacity:1;transform:none;transition:opacity .8s var(--ease),transform .8s var(--ease)}
 @media(max-width:1020px){.hero-grid{grid-template-columns:1fr;gap:3.4rem;padding-top:3rem}.hero-visual{max-width:520px;margin:0 auto;width:100%}.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:860px){#menu{position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh3);padding:.8rem;display:none;z-index:61}#menu.open{display:flex}#menu a{padding:.85rem 1rem}.nav-cta{display:none}#burger{display:grid;place-items:center}.stats-card{grid-template-columns:repeat(2,1fr);gap:1.4rem .5rem}.stat:nth-child(3){border-left:0}.g-timings{left:-.4rem}.g-appt{right:-.2rem}.g-rating{right:.2rem}.topbar .addr{display:none}.mobile-cta{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;position:fixed;left:12px;right:12px;bottom:12px;z-index:65}.mobile-cta a{min-height:54px}.floaters{bottom:86px}#toTop{bottom:86px}.copy{padding-bottom:8.5rem}}
-@media(max-width:560px){.g3,.g4,.g2,.gallery-grid,.row{grid-template-columns:1fr}.block{padding:3.6rem 0}.hero-photo{aspect-ratio:4/4.2;border-radius:150px 150px 24px 24px}.glass{padding:.75rem .9rem}.g-timings{bottom:6.4rem}.foot-grid{grid-template-columns:1fr}.panel{padding:1.4rem}.photo-stack .mini{right:0}.photo-stack .exp{left:0}}
+@media(max-width:860px){#menu{position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh3);padding:.8rem;display:none;z-index:61}#menu.open{display:flex}#menu a{padding:.85rem 1rem}.nav-cta{display:none}#burger{display:grid;place-items:center}.stats-card{grid-template-columns:repeat(2,1fr);gap:1.4rem .5rem}.stat:nth-child(3){border-left:0}.g-timings{left:.6rem}.g-appt{right:.6rem}.g-rating{right:.6rem}.topbar .addr{display:none}.mobile-cta{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;position:fixed;left:12px;right:12px;bottom:12px;z-index:65}.mobile-cta a{min-height:54px}.floaters{bottom:86px}#toTop{bottom:86px}.copy{padding-bottom:8.5rem}}
+@media(max-width:560px){.wrap{padding:0 18px}.hero-grid{padding:3rem 18px 4.8rem}.hero h1 em{white-space:normal}.nav{padding:.75rem 18px}.page-hero .wrap{padding:3.4rem 18px 3.8rem}.foot-grid{padding:3rem 18px 2rem}#cookieBanner{left:12px;bottom:86px;width:min(320px,calc(100% - 24px))}.g3,.g4,.g2,.gallery-grid,.row{grid-template-columns:1fr}.block{padding:3.6rem 0}.hero-photo{aspect-ratio:4/4.2;border-radius:150px 150px 24px 24px}.glass{padding:.75rem .9rem}.g-timings{bottom:6.4rem}.foot-grid{grid-template-columns:1fr}.panel{padding:1.4rem}.photo-stack .mini{right:0}.photo-stack .exp{left:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}.g-timings,.g-appt,.g-rating,.photo-stack .exp{animation:none}}
+
+/* ===== Design system layer: tokens, themes, mega menu, bento, skeleton, snap =====
+   Breakpoints (defined once, used everywhere):
+   laptop <=1020px · tablet <=860px · mobile <=560px · small mobile <=380px */
+:root{--gutter:clamp(18px,3.5vw,22px);--gap:clamp(1rem,2.5vw,1.5rem);--space-sec:clamp(3.4rem,7vw,5.2rem);
+--fs-body:clamp(1rem,.35vw + .95rem,1.06rem);--fs-lead:clamp(1.05rem,1vw + .9rem,1.18rem);
+--fs-h1:clamp(2.35rem,5.6vw,4.35rem);--fs-h2:clamp(1.85rem,4vw,2.7rem);--fs-h3:clamp(1.12rem,1.4vw + .9rem,1.32rem);
+--surface:#ffffff;--surface2:#fdfcfa;--header-bg:rgba(253,252,248,.92);--focus:#a93226;--green-text:#1b6b4f;--red-text:#a93226;--heading:#14402f}
+html{color-scheme:light}
+body{font-size:var(--fs-body)}
+.wrap{padding-inline:var(--gutter)}
+.block{padding:var(--space-sec) 0}
+.band-white{background:var(--surface);border-block:1px solid var(--line)}
+.grid{gap:var(--gap)}
+h3{font-size:var(--fs-h3);line-height:1.25}
+.sec-head h2{font-size:var(--fs-h2)}
+.card h3{font-size:var(--fs-h3)}
+.hero h1{font-size:var(--fs-h1)}
+.hero .lead{font-size:var(--fs-lead)}
+/* above-the-fold hero: headline, photo and CTA in the first screen */
+.hero-grid{min-height:calc(100svh - 150px);padding:clamp(2rem,5vh,3.6rem) var(--gutter) clamp(3.4rem,7vh,5rem)}
+.hero-photo{max-height:min(68svh,640px)}
+.page-hero .wrap,.foot-grid{padding-inline:var(--gutter)}
+/* focus rings: clearly visible in both themes (WCAG non-text contrast) */
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 6px rgba(217,195,154,.55)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--focus);outline-offset:1px;border-color:var(--green2);box-shadow:0 0 0 5px rgba(46,133,99,.22)}
+/* ghost buttons: true transparent secondary */
+.btn.ghost{background:transparent;color:var(--heading);border:2px solid var(--green);box-shadow:none}
+.btn.ghost:hover{background:rgba(27,107,79,.08);box-shadow:none}
+.btn.ghost:active{transform:translateY(2px);box-shadow:none}
+.emergency .btn.ghost,.cta-band .btn.ghost{color:#fff;border-color:#fff}
+.emergency .btn.ghost:hover,.cta-band .btn.ghost:hover{background:rgba(255,255,255,.16)}
+/* scroll progress (scroll-driven) */
+#scrollProgress{position:fixed;top:0;left:0;height:4px;width:0;z-index:95;background:linear-gradient(90deg,var(--green),var(--red-d));pointer-events:none}
+/* theme toggle */
+#themeToggle{flex:none;width:48px;height:48px;border-radius:13px;border:1px solid var(--line);background:var(--surface);color:var(--heading);display:grid;place-items:center;box-shadow:var(--sh1);transition:transform .2s var(--ease)}
+#themeToggle:hover{transform:translateY(-2px)}
+#themeToggle .ic-sun{display:none}
+[data-theme="dark"] #themeToggle .ic-sun{display:block}
+[data-theme="dark"] #themeToggle .ic-moon{display:none}
+/* mega menu */
+.mega-wrap{display:inline-flex}
+#megaBtn{font:inherit;font-weight:700;color:var(--muted);background:none;border:0;padding:.6rem .85rem;border-radius:11px;min-height:44px;transition:.2s}
+#megaBtn:hover,#megaBtn[aria-expanded="true"]{color:var(--heading);background:var(--mint)}
+.mega{position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,10px);width:min(940px,calc(100vw - 32px));display:grid;grid-template-columns:1fr 1.15fr 1fr 1.05fr;gap:1.6rem;background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh3);padding:1.7rem;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s var(--ease),transform .25s var(--ease),visibility .25s;z-index:62;text-align:left}
+.mega.open{opacity:1;visibility:visible;pointer-events:auto;transform:translate(-50%,0)}
+.mega-col{display:flex;flex-direction:column;gap:.15rem}
+.mega-col b{font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:var(--red-text);margin-bottom:.55rem}
+#menu .mega-col a{padding:.5rem .65rem;font-size:.97rem}
+.mega-feature{display:flex;flex-direction:column;gap:.55rem;align-items:flex-start;background:linear-gradient(160deg,#1b6b4f,var(--deep) 65%,var(--deep2));color:#fff;border-radius:16px;padding:1.15rem}
+.mega-feature b{font-family:'Fraunces',serif;font-size:1.15rem}
+.mega-feature small{color:#dce8dc;font-weight:600;line-height:1.5}
+#menu .mega-feature a.btn{color:#fff;padding:.65rem 1.15rem}
+/* bento grid */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(168px,auto);gap:var(--gap)}
+.bento-tile{position:relative;border-radius:22px;overflow:hidden;background:var(--surface2);border:1px solid var(--line);box-shadow:var(--sh1);display:flex;align-items:flex-end;min-height:168px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.bento-tile:hover{transform:translateY(-6px);box-shadow:var(--sh2)}
+.bento-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.12) translateY(var(--py,0px))}
+.bento-tile.bento-img::after{content:"";position:absolute;inset:0;background:linear-gradient(185deg,rgba(18,24,20,.05) 30%,rgba(18,24,20,.9))}
+.bento-big{grid-column:span 2;grid-row:span 2}
+.bento-in{position:relative;z-index:2;display:flex;flex-direction:column;gap:.35rem;padding:1.3rem;color:var(--ink)}
+.bento-tile.bento-img .bento-in{color:#fff}
+.bento-in b{font-family:'Fraunces',serif;font-size:clamp(1.15rem,1.6vw + .8rem,1.5rem);line-height:1.2}
+.bento-in small{font-weight:600;color:var(--muted);font-size:.94rem;line-height:1.5}
+.bento-tile.bento-img .bento-in small{color:#e6ede4}
+.bento-ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;color:#fff;background:linear-gradient(160deg,#247354,var(--green));box-shadow:0 4px 0 #0f3d2b;margin-bottom:.4rem}
+.bento-go{font-weight:900;color:var(--green-text);margin-top:.3rem}
+.bento-tile.bento-img .bento-go{color:var(--sand)}
+.bento-green{background:linear-gradient(155deg,#1b6b4f,var(--deep) 70%);border-color:transparent}
+.bento-black{background:linear-gradient(155deg,#232a27,var(--deep2) 70%);border-color:transparent}
+.bento-red{background:linear-gradient(155deg,#9c3226,#8c2a20 75%);border-color:transparent}
+.bento-green .bento-in,.bento-black .bento-in,.bento-red .bento-in{color:#fff}
+.bento-green .bento-in small,.bento-black .bento-in small{color:#dce8dc}
+.bento-red .bento-in small{color:#f7e3da}
+.bento-green .bento-go,.bento-black .bento-go{color:#ecd9ae}
+.bento-red .bento-go{color:#fff;text-decoration:underline}
+.bento-green .bento-ic,.bento-black .bento-ic,.bento-red .bento-ic{background:rgba(255,255,255,.16);box-shadow:none;border:1px solid rgba(255,255,255,.35)}
+/* skeleton loading */
+.skel-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;box-shadow:var(--sh1)}
+.skel{position:relative;overflow:hidden;background:var(--mint)}
+.skel::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.65) 50%,transparent 80%);animation:shimmer 1.25s infinite}
+@keyframes shimmer{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.skel-ph{aspect-ratio:16/10}
+.skel-bd{padding:1.35rem 1.4rem 1.5rem;display:grid;gap:.7rem}
+.skel-line{height:14px;border-radius:7px}
+.skel-line.w60{width:60%}.skel-line.w85{width:85%}.skel-line.w40{width:40%;height:34px;border-radius:11px}
+.skel-label{grid-column:1/-1;text-align:center;font-weight:800;color:var(--muted)}
+/* empty states */
+.empty{display:flex;flex-direction:column;align-items:center;gap:.55rem;padding:2.4rem 1.4rem;background:var(--surface);border:1.5px dashed var(--line);border-radius:20px;text-align:center}
+.empty h3{color:var(--heading)}
+.empty p{color:var(--muted);max-width:26rem}
+.empty-ic{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:var(--green-text);background:var(--mint);border:1px solid var(--line)}
+/* loading state on submit */
+.spinner{display:inline-block;width:18px;height:18px;border-radius:50%;border:3px solid rgba(255,255,255,.45);border-top-color:#fff;animation:spin .7s linear infinite;vertical-align:-3px}
+@keyframes spin{to{transform:rotate(360deg)}}
+button[aria-busy="true"]{opacity:.85;cursor:wait}
+/* featured booking panel (main feature, biggest) */
+.featured-panel{border-top:6px solid var(--red-d);box-shadow:var(--sh3);padding:clamp(1.5rem,3vw,2.3rem)}
+.featured-panel h3{font-size:clamp(1.45rem,2vw + 1rem,1.8rem)}
+.fee-chip{font-size:1rem;padding:.5rem .9rem}
+/* scroll-driven reveal variants + stagger */
+.reveal[data-reveal="left"]{transform:translateX(-36px)}
+.reveal[data-reveal="right"]{transform:translateX(36px)}
+.reveal[data-reveal="zoom"]{transform:scale(.94)}
+.reveal.in{transform:none}
+.grid>.reveal:nth-child(3n+2){transition-delay:.08s}
+.grid>.reveal:nth-child(3n){transition-delay:.16s}
+.bento>.reveal:nth-child(2){transition-delay:.07s}.bento>.reveal:nth-child(3){transition-delay:.14s}
+.bento>.reveal:nth-child(4){transition-delay:.21s}.bento>.reveal:nth-child(5){transition-delay:.28s}.bento>.reveal:nth-child(6){transition-delay:.35s}
+/* parallax targets */
+.page-hero img.bg{transform:scale(1.15) translateY(var(--py,0px))}
+.cta-band img{transform:scale(1.15) translateY(var(--py,0px))}
+header.scrolled{box-shadow:0 16px 38px -18px rgba(18,24,20,.5)}
+.ic-line{color:var(--green-text);flex:none}
+/* ===== Dark theme: same Black+Green+Red identity, AA contrast ===== */
+[data-theme="dark"]{color-scheme:dark;--ink:#f2f5f0;--muted:#c3cec4;--cream:#0e1512;--mint:#1d2b23;--line:#334239;
+--surface:#18211c;--surface2:#141d18;--header-bg:rgba(14,21,18,.93);--focus:#ffb09d;--green-text:#8fd0ae;--red-text:#ff9a86;--heading:#f2f5f0;
+--sh1:0 2px 4px rgba(0,0,0,.4),0 10px 24px -10px rgba(0,0,0,.55);--sh2:0 4px 8px rgba(0,0,0,.45),0 22px 44px -16px rgba(0,0,0,.65);--sh3:0 10px 20px rgba(0,0,0,.5),0 44px 80px -24px rgba(0,0,0,.75)}
+[data-theme="dark"] header{background:var(--header-bg);border-bottom-color:var(--line)}
+[data-theme="dark"] .logo{color:#fff}
+[data-theme="dark"] .logo small{color:#ff9a86}
+[data-theme="dark"] #menu a:hover,[data-theme="dark"] #megaBtn:hover,[data-theme="dark"] #megaBtn[aria-expanded="true"]{color:#fff}
+[data-theme="dark"] .hero{background:radial-gradient(900px 520px at 88% -10%,rgba(46,133,99,.35),transparent 60%),radial-gradient(760px 500px at -12% 110%,rgba(169,50,38,.32),transparent 60%),linear-gradient(155deg,#14181a,#0e2a20 55%,#0b1712)}
+[data-theme="dark"] .hero h1{color:#fff}
+[data-theme="dark"] .hero h1 em{color:#ff9a86}
+[data-theme="dark"] .hero .lead{color:#d7e0d8}
+[data-theme="dark"] .eyebrow{background:var(--surface);color:#8fd0ae}
+[data-theme="dark"] .trust{color:#e6ede4}
+[data-theme="dark"] .glass{background:rgba(20,29,24,.9);border-color:var(--line);color:#f2f5f0}
+[data-theme="dark"] .glass b{color:#fff}
+[data-theme="dark"] .g-timings .row{color:#e6ede4}
+[data-theme="dark"] .g-timings .row span:last-child{color:#8fd0ae}
+[data-theme="dark"] .card,[data-theme="dark"] .panel,[data-theme="dark"] .toolbar,[data-theme="dark"] .faq-item,[data-theme="dark"] .checks li{background:var(--surface)}
+[data-theme="dark"] .card h3,[data-theme="dark"] .panel h3,[data-theme="dark"] .faq-q,[data-theme="dark"] label,[data-theme="dark"] .checks b,[data-theme="dark"] .appt b{color:#f2f5f0}
+[data-theme="dark"] .chip,[data-theme="dark"] .slot,[data-theme="dark"] .cancel,[data-theme="dark"] #burger{background:var(--surface);color:#f2f5f0;box-shadow:0 3px 0 rgba(0,0,0,.45)}
+[data-theme="dark"] .chip.on,[data-theme="dark"] .slot.sel{color:#fff}
+[data-theme="dark"] .slot:disabled{background:#101713;color:#8a9a8e}
+[data-theme="dark"] input,[data-theme="dark"] select,[data-theme="dark"] textarea{background:#101713;color:#f2f5f0}
+[data-theme="dark"] input::placeholder,[data-theme="dark"] textarea::placeholder{color:#9db3a2}
+[data-theme="dark"] .meta,[data-theme="dark"] .doc .qual{color:#8fd0ae}
+[data-theme="dark"] .doc .times span{color:#dce8dc}
+[data-theme="dark"] .fee-chip{background:rgba(14,21,18,.94);color:#fff}
+[data-theme="dark"] .btn.ghost{color:#f2f5f0;border-color:#8fd0ae}
+[data-theme="dark"] .btn.ghost:hover{background:rgba(143,208,174,.14)}
+[data-theme="dark"] .emergency .btn.ghost,[data-theme="dark"] .cta-band .btn.ghost{color:#fff;border-color:#fff}
+[data-theme="dark"] #cookieBanner{background:rgba(20,29,24,.97)}
+[data-theme="dark"] #cookieBanner b{color:#fff!important}
+[data-theme="dark"] .success{background:#14301f;border-color:#2e5c40;color:#a9dcbc}
+[data-theme="dark"] .form-error{background:#3a1a14;border-color:#7e3a2c;color:#ffb09d}
+[data-theme="dark"] .open-pill{background:#14301f;border-color:#2e5c40;color:#a9dcbc}
+[data-theme="dark"] .open-pill.closed{background:#33270f;border-color:#6b551f;color:#ecd9ae}
+[data-theme="dark"] .skel::after{background:linear-gradient(100deg,transparent 20%,rgba(255,255,255,.14) 50%,transparent 80%)}
+[data-theme="dark"] .hero-photo,[data-theme="dark"] .photo-stack .main,[data-theme="dark"] .photo-stack .mini{border-color:#24332a}
+/* ===== Responsive breakpoints ===== */
+@media(max-width:1020px){/* laptop / small laptop */
+.bento{grid-template-columns:repeat(2,1fr)}.bento-big{grid-column:span 2}
+.hero-grid{min-height:0}.hero-photo{max-height:none}
+.mega{grid-template-columns:1fr 1fr}}
+@media(max-width:860px){/* tablet */
+#menu{background:var(--surface)}
+.mega-wrap{display:block}
+#megaBtn{width:100%;text-align:left;padding:.85rem 1rem}
+.mega{position:static;transform:none;width:100%;grid-template-columns:1fr 1fr;gap:1rem;padding:1rem;box-shadow:none;border-radius:16px;display:none;opacity:1;visibility:visible;pointer-events:auto}
+.mega.open{display:grid;transform:none}
+#themeToggle{margin-left:auto}
+#burger{margin-left:0}
+/* scroll-snap rails: departments + gallery cards */
+#deptGrid,.gallery-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;padding:.4rem .2rem 1.1rem;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+#deptGrid>.dept-card,.gallery-grid>.g-item{flex:0 0 min(78%,340px);scroll-snap-align:start}
+#deptGrid>.skel-card,.gallery-grid>.skel-card{flex:0 0 min(78%,340px);scroll-snap-align:start}}
+@media(max-width:560px){/* mobile */
+:root{--gutter:18px}
+.hero-grid{padding-top:1.6rem}
+.hero-photo{aspect-ratio:4/3.4}
+.hero-ctas .btn{flex:1 1 100%}
+.bento{grid-template-columns:1fr}.bento-big{grid-column:span 1;grid-row:span 1;min-height:260px}
+.mega{grid-template-columns:1fr;max-height:52svh;overflow-y:auto}
+#themeToggle{width:44px;height:44px}}
+@media(max-width:380px){/* small mobile */
+.logo{font-size:1.05rem}.logo img{width:40px;height:40px}
+.trust{gap:.7rem;font-size:.88rem}
+.topbar{font-size:.8rem}}
+@media(min-width:1440px){.wrap{max-width:1300px}}
+
+@media(max-width:1120px){#menu a,#megaBtn{padding:.55rem .55rem;font-size:.95rem}.nav{gap:.7rem}}
+@media(max-width:860px){.skel-label{flex:0 0 auto;align-self:center;max-width:130px}}
+@media(prefers-reduced-motion:reduce){
+.skel::after{animation:none}.spinner{animation-duration:1.6s}
+.reveal[data-reveal]{transform:none}
+.page-hero img.bg,.cta-band img,.bento-tile img{transform:scale(1.15)}}
+
+/* ===== UI features layer: swipe/drag rails, fan-out, avatars, legends, toasts, custom checkbox, drag-drop ===== */
+.legend-row{display:flex;gap:.6rem 1.4rem;flex-wrap:wrap;align-items:center;font-size:.86rem;font-weight:700;color:var(--muted)}
+.legend-row .lg{display:inline-flex;gap:.45rem;align-items:center}
+.legend-row .dot{width:11px;height:11px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35)}
+.dot-green{background:#2e8563}.dot-red{background:#a93226}.dot-black{background:#14181a}.dot-sand{background:#d9c39a}
+.stats-legend{justify-content:center;margin-top:.9rem}
+.rail-hint{justify-content:center;margin-top:.2rem;text-align:center}
+.svc-legend{margin:-.4rem 0 1.2rem}
+/* gallery is a swipe / drag-scroll rail at every width */
+.gallery-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1.1rem;padding:.4rem .2rem 1.1rem;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.gallery-grid>.g-item{flex:0 0 min(78%,360px);scroll-snap-align:start}
+.gallery-grid>.skel-card{flex:0 0 min(78%,360px);scroll-snap-align:start}
+.drag-scroll{cursor:grab;scrollbar-color:#2e8563 transparent}
+.drag-scroll.dragging{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.drag-scroll.dragging *{pointer-events:none}
+.g-item img,.dept-card img{-webkit-user-drag:none;user-select:none}
+/* fan-out mini cards inside department cards */
+.dept-card .fan{position:absolute;top:16px;left:16px;z-index:3;width:118px;height:44px;pointer-events:none}
+.dept-card .fan i{position:absolute;left:0;top:0;font-style:normal;font-size:.72rem;font-weight:900;letter-spacing:.02em;color:#fff;background:rgba(20,64,47,.92);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:.32rem .7rem;box-shadow:var(--sh1);transform-origin:8px 50%;transition:transform .5s var(--ease),background .3s;white-space:nowrap}
+.dept-card .fan i:nth-child(2){background:rgba(20,24,26,.92)}
+.dept-card .fan i:nth-child(3){background:rgba(169,50,38,.94)}
+.dept-card:hover .fan i:nth-child(1),.dept-card:focus-visible .fan i:nth-child(1){transform:rotate(-13deg) translate(2px,-12px)}
+.dept-card:hover .fan i:nth-child(2),.dept-card:focus-visible .fan i:nth-child(2){transform:rotate(0deg) translate(46px,0)}
+.dept-card:hover .fan i:nth-child(3),.dept-card:focus-visible .fan i:nth-child(3){transform:rotate(13deg) translate(2px,14px)}
+@media(hover:none){.dept-card .fan i:nth-child(1){transform:rotate(-10deg) translate(0,-9px)}.dept-card .fan i:nth-child(2){transform:translate(40px,0)}.dept-card .fan i:nth-child(3){transform:rotate(10deg) translate(0,11px)}}
+@media(min-width:861px){#deptGrid:hover .dept-card:nth-child(1){transform:rotate(-1.6deg) translateY(-4px)}#deptGrid:hover .dept-card:nth-child(2){transform:rotate(-.5deg) translateY(-8px)}#deptGrid:hover .dept-card:nth-child(3){transform:rotate(.5deg) translateY(-8px)}#deptGrid:hover .dept-card:nth-child(4){transform:rotate(1.6deg) translateY(-4px)}#deptGrid .dept-card:hover{transform:translateY(-12px) scale(1.02);z-index:2}}
+/* avatars */
+.avatar{display:grid;place-items:center;border-radius:50%;color:#fff;font-weight:900;background:linear-gradient(150deg,#2e8563,#14402f);border:3px solid #fff;box-shadow:var(--sh2);flex:none}
+.doc .avatar{position:absolute;z-index:3;left:14px;bottom:14px;width:56px;height:56px;font-size:1.05rem}
+.doc:nth-child(3n+2) .avatar{background:linear-gradient(150deg,#b03a2c,#7e271c)}
+.doc:nth-child(3n) .avatar{background:linear-gradient(150deg,#2b3236,#14181a)}
+.testi .avatar{width:64px;height:64px;font-size:1.25rem;margin:0 auto;background:linear-gradient(150deg,#b03a2c,#7e271c);border-color:rgba(255,255,255,.75)}
+.testi{touch-action:pan-y}
+#lightbox{touch-action:pan-y}
+/* custom checkbox */
+.check{display:flex;gap:.75rem;align-items:flex-start;margin:1.15rem 0 .2rem;cursor:pointer;font-weight:700;color:var(--ink);font-size:.95rem;line-height:1.45}
+.check input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.check .box{flex:none;width:28px;height:28px;border-radius:9px;border:2px solid var(--line);background:#fdfcfa;display:grid;place-items:center;transition:.25s var(--ease);box-shadow:0 3px 0 #d0d9cf;margin-top:1px}
+.check .box svg{width:16px;height:16px;stroke:#fff;stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:22;stroke-dashoffset:22;transition:stroke-dashoffset .3s var(--ease)}
+.check input:checked+.box{background:linear-gradient(160deg,#247354,#1b6b4f);border-color:transparent;box-shadow:0 3px 0 #0f3d2b;transform:rotate(-4deg) scale(1.05)}
+.check input:checked+.box svg{stroke-dashoffset:0}
+.check input:focus-visible+.box{outline:3px solid var(--sand);outline-offset:2px}
+.check:hover .box{border-color:#2e8563;transform:translateY(-1px)}
+.check small{display:block;color:var(--muted);font-weight:600}
+/* toast stack */
+#toastStack{position:fixed;right:16px;bottom:16px;z-index:120;display:flex;flex-direction:column;gap:.65rem;width:min(360px,calc(100vw - 32px));pointer-events:none}
+.toast{pointer-events:auto;display:flex;gap:.75rem;align-items:flex-start;background:linear-gradient(150deg,#1b6b4f,#14402f 70%,#14181a);color:#fff;border:1px solid rgba(255,255,255,.28);border-left:6px solid #d9c39a;border-radius:16px;padding:.9rem 1rem;box-shadow:var(--sh3);font-weight:700;font-size:.93rem;line-height:1.45;animation:toastIn .45s var(--ease)}
+.toast.red{background:linear-gradient(150deg,#b03a2c,#7e271c 75%,#14181a);border-left-color:#fff}
+.toast.black{background:linear-gradient(150deg,#2b3236,#14181a)}
+.toast .t-ic{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);font-weight:900}
+.toast .t-x{margin-left:auto;flex:none;border:0;background:rgba(255,255,255,.16);color:#fff;width:30px;height:30px;border-radius:9px;font-weight:900}
+.toast.out{opacity:0;transform:translateX(24px);transition:.35s var(--ease)}
+@keyframes toastIn{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+@media(max-width:860px){#toastStack{bottom:92px;right:12px}}
+/* drag and drop appointments */
+.appt[draggable="true"]{cursor:grab}
+.appt.dragging{opacity:.45;border-style:dashed}
+.appt.drag-over{border-color:#2e8563;box-shadow:0 0 0 3px rgba(46,133,99,.22)}
+.drag-handle{flex:none;align-self:center;color:var(--muted);font-size:1.25rem;line-height:1;padding:.4rem .15rem;cursor:grab;user-select:none}
+.appt .appt-main{flex:1;min-width:0}
+.dnd-hint{font-size:.85rem;color:var(--muted);font-weight:700;margin:-.4rem 0 .9rem}
+[data-theme="dark"] .check{color:#f2f5f0}
+[data-theme="dark"] .check .box{background:#101713;border-color:#334239;box-shadow:0 3px 0 rgba(0,0,0,.45)}
+[data-theme="dark"] .appt{background:#101713}
+@media(prefers-reduced-motion:reduce){.toast{animation:none}.dept-card .fan i{transition:none}}
 </style>
 </head>
 <body>
+<div id="scrollProgress" aria-hidden="true"></div>
 <div class="topbar"><div class="wrap">
 <div class="tb-left"><span class="addr">Main Boulevard, Johar Town, Lahore (Sample Address)</span><span>Mon–Sat: 9 AM – 11 PM · Sun: 10 AM – 2 PM</span></div>
 <div style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap"><span class="badge" id="openBadge"><span class="dot"></span><span id="openText">Checking timings…</span></span><a href="tel:+923001234567">Call: 0300-1234567 (Sample)</a></div>
 </div></div>
 <header><div class="wrap nav">
 <a class="logo" href="#home" aria-label="CityCare Clinic home"><img src="favicon.svg" alt="CityCare Clinic logo" width="46" height="46"><span>CityCare Clinic<small>Care · Trust · Health</small></span></a>
-<button id="burger" type="button" aria-label="Menu kholein" aria-expanded="false" aria-controls="menu">☰</button>
-<nav id="menu" aria-label="Main menu"><a href="#home" data-page="home">Home</a><a href="#about" data-page="about">About</a><a href="#services" data-page="services">Services</a><a href="#doctors" data-page="doctors">Doctors</a><a href="#gallery" data-page="gallery">Gallery</a><a href="#contact" data-page="contact">Contact</a></nav>
+<nav id="menu" aria-label="Main menu"><a href="#home" data-page="home">Home</a><a href="#about" data-page="about">About</a><span class="mega-wrap"><button id="megaBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="megaMenu">Explore <span aria-hidden="true">▾</span></button><span class="mega" id="megaMenu" role="menu" aria-label="Explore CityCare Clinic">
+<span class="mega-col"><b>Departments</b><a href="#services" data-dept-link="General Medicine" role="menuitem">General Medicine</a><a href="#services" data-dept-link="Dental" role="menuitem">Dental</a><a href="#services" data-dept-link="Child Specialist" role="menuitem">Child Specialist</a><a href="#services" data-dept-link="Skin &amp; Hair" role="menuitem">Skin &amp; Hair</a><a href="#services" data-dept-link="Laboratory" role="menuitem">Laboratory</a></span>
+<span class="mega-col"><b>Popular Services</b><a href="#services" data-dept-link="General Medicine" role="menuitem">General Checkup</a><a href="#services" data-dept-link="Dental" role="menuitem">Dental Checkup &amp; Cleaning</a><a href="#services" data-dept-link="Child Specialist" role="menuitem">Child Vaccination</a><a href="#services" data-dept-link="Laboratory" role="menuitem">Full Body Checkup Package</a><a href="#services" role="menuitem">All Services &amp; Fees →</a></span>
+<span class="mega-col"><b>Doctors &amp; Visit</b><a href="#doctors" role="menuitem">Our Doctors</a><a href="#gallery" role="menuitem">Clinic Gallery</a><a href="#about" role="menuitem">About the Clinic</a><a href="tel:+923001234567" role="menuitem">Call 0300-1234567 (Sample)</a></span>
+<span class="mega-feature"><b>Open 7 Days</b><small>Mon–Sat 9 AM – 11 PM<br>Sunday 10 AM – 2 PM (sample)</small><a class="btn small" href="#contact" role="menuitem">Book Appointment</a></span>
+</span></span><a href="#services" data-page="services">Services</a><a href="#doctors" data-page="doctors">Doctors</a><a href="#gallery" data-page="gallery">Gallery</a><a href="#contact" data-page="contact">Contact</a></nav>
+<button id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="ic-moon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"/></svg><svg class="ic-sun" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M19.4 4.6l-1.8 1.8M6.4 17.6l-1.8 1.8"/></svg></button>
 <a class="btn small nav-cta" href="#contact">Book Appointment</a>
+<button id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
 </div></header>
 <main>
 <div class="page" id="page-home">
 <section class="hero" id="heroBanner"><div class="wrap hero-grid">
 <div>
 <span class="eyebrow">Demo Website · Sample Content</span>
-<h1>Apni sehat ka khayal, <em>ek hi jagah</em> — bina intezar ke.</h1>
-<p class="lead">General medicine, dental, child specialist, skin &amp; hair aur laboratory — tajurba-kaar doctors, saaf fees aur online appointment. Slot book karein, waqt par aayein, ilaj karwayein.</p>
-<div class="hero-ctas"><a class="btn" href="#contact">Appointment Book Karein →</a><a class="btn ghost" href="#services">Services &amp; Fees Dekhein</a></div>
+<h1>Your family’s health, <em>under one roof</em> — without the wait.</h1>
+<p class="lead">General medicine, dental care, child specialists, skin &amp; hair and laboratory services — experienced doctors, clear fees and easy online appointments. Book your slot, arrive on time, and get the care you need.</p>
+<div class="hero-ctas"><a class="btn" href="#contact">Book an Appointment →</a><a class="btn ghost" href="#services">View Services &amp; Fees</a></div>
 <div class="trust">
-<span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#0a6b66"/><path d="m8 12.5 2.6 2.6L16 9.5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg> Walk-ins Welcome</span>
-<span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#0a6b66"/><path d="m8 12.5 2.6 2.6L16 9.5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg> Easypaisa / JazzCash</span>
-<span><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#0a6b66"/><path d="m8 12.5 2.6 2.6L16 9.5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg> Same-Day Lab Reports</span>
+<span><svg class="ic-line" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.4 2.4L15.5 9.5"/></svg> Walk-ins Welcome</span>
+<span><svg class="ic-line" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.4 2.4L15.5 9.5"/></svg> Easypaisa / JazzCash</span>
+<span><svg class="ic-line" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.4 2.4L15.5 9.5"/></svg> Same-Day Lab Reports</span>
 </div></div>
 <div class="hero-visual" id="heroVisual">
 <div class="hero-ring" aria-hidden="true"></div>
 <div class="hero-photo" id="heroPhoto"><img id="heroImg" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=75" alt="Doctor smiling in a modern clinic (sample photo)" loading="eager" fetchpriority="high" width="800" height="940" onerror="this.style.display='none'"></div>
-<div class="glass g-appt" data-depth="18"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=70" alt="Doctor portrait (sample photo)" loading="lazy" width="52" height="52" onerror="this.style.display='none'"><div><b>Next Slot Available</b><br><small>Aaj hi appointment milegi (sample)</small></div></div>
+<div class="glass g-appt" data-depth="18"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=200&q=70" alt="Doctor portrait (sample photo)" loading="lazy" width="52" height="52" onerror="this.style.display='none'"><div><b>Next Slot Available</b><br><small>Appointments available today (sample)</small></div></div>
 <div class="glass g-timings" data-depth="12"><div style="display:flex;justify-content:space-between;gap:1rem;align-items:center;margin-bottom:.45rem"><b>Clinic Timings</b><span class="open-pill" id="heroOpenPill">…</span></div><div class="row" style="display:flex"><span>Mon – Sat</span><span>9 AM – 11 PM</span></div><div class="row" style="display:flex"><span>Sunday</span><span>10 AM – 2 PM</span></div></div>
-<div class="glass g-rating" data-depth="22"><div class="stars" aria-hidden="true">★★★★★</div><b>4.9 / 5</b> <small>· 850+ mareez (sample)</small></div>
+<div class="glass g-rating" data-depth="22"><div class="stars" aria-hidden="true">★★★★★</div><b>4.9 / 5</b> <small>· 850+ patients (sample)</small></div>
 </div></div></section>
 <div class="wrap stats"><div class="stats-card reveal">
-<div class="stat"><b><span data-count="12">0</span>+</b><span>Saal ka tajurba (sample)</span></div>
-<div class="stat"><b><span data-count="25">0</span>k+</b><span>Khush mareez (sample)</span></div>
+<div class="stat"><b><span data-count="12">0</span>+</b><span>Years of experience (sample)</span></div>
+<div class="stat"><b><span data-count="25">0</span>k+</b><span>Happy patients (sample)</span></div>
 <div class="stat"><b><span data-count="6">0</span></b><span>Specialist doctors</span></div>
-<div class="stat"><b><span data-count="5">0</span></b><span>Departments, ek chhat</span></div>
-</div></div>
+<div class="stat"><b><span data-count="5">0</span></b><span>Departments, one roof</span></div>
+</div><p class="legend-row stats-legend" aria-label="What these numbers mean"><span class="lg"><span class="dot dot-green"></span>Experience &amp; doctors</span><span class="lg"><span class="dot dot-red"></span>Patients cared for</span><span class="lg"><span class="dot dot-black"></span>Departments under one roof</span><span class="lg">Sample figures for this demo</span></p></div>
 <section class="block"><div class="wrap">
-<div class="sec-head reveal"><span class="eyebrow">Our Departments</span><h2>Complete Care Under One Roof</h2><p>Har department ke specialist doctor aur saaf sample fees — card par click karein, seedha us department ki services khul jayengi.</p></div>
-<div class="grid g4" id="deptGrid"></div>
+<div class="sec-head reveal"><span class="eyebrow">Our Departments</span><h2>Complete Care Under One Roof</h2><p>Specialist doctors and clear sample fees in every department — click a card to go straight to that department’s services.</p></div>
+<div class="grid g4" id="deptGrid"></div><p class="legend-row rail-hint"><span class="lg"><span class="dot dot-green"></span>Hover or tap a card — its labels fan out</span><span class="lg"><span class="dot dot-red"></span>On mobile, swipe or drag the cards sideways</span></p>
 </div></section>
-<section class="block" style="background:#fff;border-block:1px solid var(--line)"><div class="wrap">
-<div class="sec-head reveal"><span class="eyebrow">Popular Services</span><h2>Sab se zyada li janay wali services</h2><p>Fees pehle se saaf — koi hidden charges nahi (sample fees).</p></div>
+<section class="block band-white"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Popular Services</span><h2>Our Most Booked Services</h2><p>Clear fees upfront — no hidden charges (sample fees).</p></div>
 <div class="grid g3" id="homeServices"></div>
-<p style="text-align:center;margin-top:2.4rem"><a class="btn teal" href="#services">Tamam Services &amp; Fees →</a></p>
+<p style="text-align:center;margin-top:2.4rem"><a class="btn green" href="#services">View All Services &amp; Fees →</a></p>
 </div></section>
+<section class="block band-white"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">At a Glance</span><h2>Everything You Need, One Clinic</h2><p>Booking, fees, reports and timings — the essentials, without searching around.</p></div>
+<div class="bento">
+<a class="bento-tile bento-big bento-img reveal" href="#contact"><img data-parallax="0.06" src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=1000&q=75" alt="Doctor examining a patient with care (sample photo)" loading="lazy" onerror="this.style.display='none'"><span class="bento-in"><span class="bento-ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M9 16l2 2 4-4"/></svg></span><b>Book Online in a Minute</b><small>Pick your doctor and time slot — arrive on time, skip the queue.</small><span class="bento-go">Book an Appointment →</span></span></a>
+<a class="bento-tile bento-green reveal" href="#services"><span class="bento-in"><span class="bento-ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8c0-1.7 3.1-3 7-3s7 1.3 7 3-3.1 3-7 3-7 1.3-7 3 3.1 3 7 3 7-1.3 7-3"/></svg></span><b>Clear Fees, Upfront</b><small>Every service fee listed before you visit (sample fees).</small><span class="bento-go">View Services &amp; Fees →</span></span></a>
+<a class="bento-tile bento-img reveal" href="#services" data-dept-link="Laboratory"><img data-parallax="0.06" src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=800&q=75" alt="Laboratory scientist at work (sample photo)" loading="lazy" onerror="this.style.display='none'"><span class="bento-in"><span class="bento-ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3h4M10 3v6l-5.5 9A2.4 2.4 0 0 0 6.6 21h10.8a2.4 2.4 0 0 0 2.1-3L14 9V3M8 15h8"/></svg></span><b>Same-Day Lab Reports</b><small>Most reports ready the same day, sent on WhatsApp (sample).</small><span class="bento-go">Lab Services →</span></span></a>
+<a class="bento-tile reveal" href="#doctors"><span class="bento-in"><span class="bento-ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1.2-3.4 3.7-5 6.5-5s5.3 1.6 6.5 5M16 5.2a3.5 3.5 0 0 1 0 5.9M17.8 15.3c1.8.7 3 2.2 3.7 4.7"/></svg></span><b>Care for the Whole Family</b><small>Children to grandparents — five departments, one roof.</small><span class="bento-go">Meet Our Doctors →</span></span></a>
+<a class="bento-tile bento-black reveal" href="#gallery"><span class="bento-in"><span class="bento-ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span><b>Open 7 Days</b><small>Mon–Sat 9 AM – 11 PM · Sun 10 AM – 2 PM (sample).</small><span class="bento-go">See Inside the Clinic →</span></span></a>
+<a class="bento-tile bento-red reveal" href="tel:+923001234567"><span class="bento-in"><span class="bento-ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span><b>Emergency? Call Now</b><small>Do not wait for a form — call and we will guide you (sample number).</small><span class="bento-go">Call 0300-1234567 →</span></span></a>
+</div></div></section>
 <section class="block"><div class="wrap split">
 <div class="photo-stack reveal">
 <img class="main" src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=1000&q=75" alt="Doctor examining a patient with care (sample photo)" loading="lazy" width="800" height="680" onerror="this.style.display='none'">
 <img class="mini" src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=600&q=70" alt="Modern clinic interior (sample photo)" loading="lazy" width="400" height="300" onerror="this.style.display='none'">
-<div class="exp"><b>12+</b><span>SAAL KA<br>TAJURBA</span></div>
+<div class="exp"><b>12+</b><span>YEARS OF<br>EXPERIENCE</span></div>
 </div>
 <div class="reveal">
 <span class="eyebrow">Why CityCare?</span>
-<h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin:.9rem 0 .6rem">Ilaj jo bharosay ke saath mile</h2>
-<p style="color:var(--muted)">Hum ghair-zaroori tests aur dawaaiyon par yakeen nahi rakhte. Pehle poori baat sunte hain, phir wohi ilaj likhte hain jo waqai zaroori ho.</p>
+<h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin:.9rem 0 .6rem">Treatment You Can Trust</h2>
+<p style="color:var(--muted)">We do not believe in unnecessary tests or medicines. We listen to you first, then prescribe only the treatment you genuinely need.</p>
 <ul class="checks">
-<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M5 8c0-1.7 3.1-3 7-3s7 1.3 7 3-3.1 3-7 3-7 1.3-7 3 3.1 3 7 3 7-1.3 7-3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Saaf fees, pehle se</b><p>Har service ki fee website par likhi hai — bill mein surprise nahi.</p></div></li>
-<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2"/><path d="M12 7v5l3.5 2" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Online slot, kam intezar</b><p>Appointment walon ko waqt par dekha jata hai taake aapka din zaya na ho.</p></div></li>
-<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9C1 8.5 3 5 6.5 5c2 0 3.5 1.1 5.5 3 2-1.9 3.5-3 5.5-3C21 5 23 8.5 21.5 12c-2 4.4-9.5 9-9.5 9Z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></span><div><b>Family care ek jagah</b><p>Bachon se buzurgon tak — poori family ka ilaj ek hi clinic mein.</p></div></li>
+<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v18M5 8c0-1.7 3.1-3 7-3s7 1.3 7 3-3.1 3-7 3-7 1.3-7 3 3.1 3 7 3 7-1.3 7-3" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Clear fees, upfront</b><p>Every service fee is listed on this website — no surprises on your bill.</p></div></li>
+<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#fff" stroke-width="2"/><path d="M12 7v5l3.5 2" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><div><b>Online slots, less waiting</b><p>Patients with appointments are seen on time, so your day is never wasted.</p></div></li>
+<li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9C1 8.5 3 5 6.5 5c2 0 3.5 1.1 5.5 3 2-1.9 3.5-3 5.5-3C21 5 23 8.5 21.5 12c-2 4.4-9.5 9-9.5 9Z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg></span><div><b>Family care in one place</b><p>From children to grandparents — complete care for the whole family at one clinic.</p></div></li>
 </ul>
-<a class="btn" href="#doctors">Doctors se Milein →</a>
+<a class="btn" href="#doctors">Meet Our Doctors →</a>
 </div></div></section>
 <section class="block" style="padding-top:1rem"><div class="wrap">
-<div class="sec-head reveal"><span class="eyebrow">Patient Stories</span><h2>Mareez kya kehte hain</h2><p>Sample testimonials — asal website par asal mareezon ke reviews aayenge.</p></div>
-<div class="testi reveal"><div class="stars" aria-hidden="true">★★★★★</div><blockquote id="tQuote"></blockquote><p class="who" id="tWho"></p>
-<div class="testi-nav"><button class="t-btn" id="tPrev" type="button" aria-label="Pichla testimonial">←</button><span id="tDots" style="display:flex;gap:.45rem"></span><button class="t-btn" id="tNext" type="button" aria-label="Agla testimonial">→</button></div>
+<div class="sec-head reveal"><span class="eyebrow">Patient Stories</span><h2>What Our Patients Say</h2><p>Sample testimonials — real patient reviews will appear on the live website.</p></div>
+<div class="testi reveal" id="testiBox"><div class="avatar" id="tAvatar" aria-hidden="true">AR</div><div class="stars" aria-hidden="true">★★★★★</div><blockquote id="tQuote"></blockquote><p class="who" id="tWho"></p>
+<div class="testi-nav"><button class="t-btn" id="tPrev" type="button" aria-label="Previous testimonial">←</button><span id="tDots" style="display:flex;gap:.45rem"></span><button class="t-btn" id="tNext" type="button" aria-label="Next testimonial">→</button></div>
 </div></div></section>
 <section class="block" style="padding-top:1rem"><div class="wrap" style="max-width:860px">
-<div class="sec-head reveal"><span class="eyebrow">FAQ</span><h2>Aksar poochay janay walay sawal</h2></div>
+<div class="sec-head reveal"><span class="eyebrow">FAQ</span><h2>Frequently Asked Questions</h2></div>
 <div id="faqList"></div>
-<div class="emergency reveal" style="margin-top:2.6rem"><div><h3>Emergency hai?</h3><p>Foran call karein — hum rehnumai kar denge. (Sample number)</p></div><a class="btn ghost" href="tel:+923001234567">Call 0300-1234567</a></div>
+<div class="emergency reveal" style="margin-top:2.6rem"><div><h3>Is it an emergency?</h3><p>Call us right away — we will guide you. (Sample number)</p></div><a class="btn ghost" href="tel:+923001234567">Call 0300-1234567</a></div>
 </div></section>
 </div>
 <!-- ABOUT -->
 <div class="page" id="page-about">
-<section class="page-hero"><img class="bg" src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
-<p class="crumbs"><a href="#home">Home</a> / About</p><h1>Hamari Kahani</h1>
-<p>Ek choti si clinic se mohallay ka bharosa — sample story, asal clinic ki kahani yahan aayegi.</p></div></section>
+<section class="page-hero"><img class="bg" data-parallax="0.10" src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">About</span></nav><h1>Our Story</h1>
+<p>From a small clinic to the neighbourhood’s trusted name — sample story; the real clinic’s story will appear here.</p></div></section>
 <section class="block"><div class="wrap split">
 <div class="photo-stack reveal">
 <img class="main" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=75" alt="Doctor reviewing a patient report on tablet (sample photo)" loading="lazy" width="800" height="680" onerror="this.style.display='none'">
 <img class="mini" src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=600&q=70" alt="Doctor on a video consultation (sample photo)" loading="lazy" width="400" height="300" onerror="this.style.display='none'">
-<div class="exp"><b>25k+</b><span>MAREEZ<br>(SAMPLE)</span></div>
+<div class="exp"><b>25k+</b><span>PATIENTS<br>(SAMPLE)</span></div>
 </div>
 <div class="reveal">
 <span class="eyebrow">About CityCare</span>
-<h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin:.9rem 0 .8rem">Ek choti si clinic se mohallay ka bharosa</h2>
-<p style="color:var(--muted);margin-bottom:1rem">CityCare Clinic (sample) is soch se shuru hui ke acha ilaj mehnga hona zaroori nahi. Aaj general medicine, dental, child specialist, skin &amp; hair aur laboratory — paanch departments ek hi chhat ke neeche hain, taake poori family ko idhar udhar na bhatakna paray.</p>
-<p style="color:var(--muted);margin-bottom:1.6rem">Har mareez ko poora waqt, saaf fees aur samajh aanay wali zuban mein rehnumai — yehi hamari pehchan hai (sample).</p>
+<h2 style="font-size:clamp(1.9rem,4vw,2.7rem);margin:.9rem 0 .8rem">From a small clinic to a name the neighbourhood trusts</h2>
+<p style="color:var(--muted);margin-bottom:1rem">CityCare Clinic (sample) began with a simple belief: good treatment should not have to be expensive. Today, general medicine, dental care, child specialists, skin &amp; hair and laboratory services — five departments under one roof, so your whole family never has to run from place to place.</p>
+<p style="color:var(--muted);margin-bottom:1.6rem">Every patient gets our full attention, clear fees and guidance in plain, easy-to-understand language — that is what we are known for (sample).</p>
 <div class="grid g2" style="gap:1rem;margin-bottom:1.8rem">
-<div class="card"><div class="bd"><h3>Hamara Mission</h3><p>Har ghar tak imandar, sasta aur mayari ilaj pohanchana.</p></div></div>
-<div class="card"><div class="bd"><h3>Hamari Values</h3><p>Imandari, saaf fees, aur mareez ki izzat — har visit mein.</p></div></div>
+<div class="card"><div class="bd"><h3>Our Mission</h3><p>To bring honest, affordable and quality healthcare to every home.</p></div></div>
+<div class="card"><div class="bd"><h3>Our Values</h3><p>Honesty, clear fees and respect for every patient — at every visit.</p></div></div>
 </div>
-<a class="btn" href="#contact">Visit Book Karein →</a>
+<a class="btn" href="#contact">Book Your Visit →</a>
 </div></div></section>
-<section class="block" style="background:#fff;border-block:1px solid var(--line)"><div class="wrap">
-<div class="sec-head reveal"><span class="eyebrow">Clinic Timings</span><h2>Hum kis cheez par kharay hain</h2><p>Saaf timings, saaf fees, saaf baat — koi chhupa charge nahi (sample).</p></div>
+<section class="block band-white"><div class="wrap">
+<div class="sec-head reveal"><span class="eyebrow">Clinic Timings</span><h2>What We Stand For</h2><p>Clear timings, clear fees, straight answers — no hidden charges (sample).</p></div>
 <div class="grid g3">
-<div class="card reveal"><div class="bd"><h3>Mon – Sat</h3><p style="font-size:1.5rem;font-weight:900;color:var(--teal)">9 AM – 11 PM</p><p>Tamam departments, laboratory samait.</p></div></div>
-<div class="card reveal"><div class="bd"><h3>Sunday</h3><p style="font-size:1.5rem;font-weight:900;color:var(--teal)">10 AM – 2 PM</p><p>General checkup aur emergency rehnumai.</p></div></div>
-<div class="card reveal"><div class="bd"><h3>Payment</h3><p style="font-size:1.5rem;font-weight:900;color:var(--teal)">Cash · Easypaisa · JazzCash</p><p>Jo tareeqa aapko asaan lagay (sample).</p></div></div>
+<div class="card reveal"><div class="bd"><h3>Mon – Sat</h3><p style="font-size:1.5rem;font-weight:900;color:var(--green-text)">9 AM – 11 PM</p><p>All departments, including the laboratory.</p></div></div>
+<div class="card reveal"><div class="bd"><h3>Sunday</h3><p style="font-size:1.5rem;font-weight:900;color:var(--green-text)">10 AM – 2 PM</p><p>General checkups and emergency guidance.</p></div></div>
+<div class="card reveal"><div class="bd"><h3>Payment</h3><p style="font-size:1.5rem;font-weight:900;color:var(--green-text)">Cash · Easypaisa · JazzCash</p><p>Pay whichever way suits you best (sample).</p></div></div>
 </div></div></section>
 <section class="block"><div class="wrap"><div class="cta-band reveal">
-<img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1400&q=70" alt="" loading="lazy" onerror="this.style.display='none'">
-<div class="in"><h2>Pehli visit par hi farq mehsoos karein</h2><p>Online slot book karein aur bina lambi line ke doctor se milein. (Demo — booking isi device par save hoti hai.)</p><a class="btn" href="#contact">Appointment Book Karein →</a></div>
+<img data-parallax="0.08" src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=1400&q=70" alt="" loading="lazy" onerror="this.style.display='none'">
+<div class="in"><h2>Feel the Difference From Your Very First Visit</h2><p>Book your slot online and see the doctor without standing in a long queue. (Demo — your booking is saved on this device.)</p><a class="btn" href="#contact">Book an Appointment →</a></div>
 </div></div></section>
 </div>
 
 <!-- SERVICES -->
 <div class="page" id="page-services">
-<section class="page-hero"><img class="bg" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
-<p class="crumbs"><a href="#home">Home</a> / Services</p><h1>Services &amp; Fees</h1>
-<p>Search karein, department filter karein, fee ke hisaab se sort karein — tamam fees sample hain, asal clinic ki fees yahan aayengi.</p></div></section>
+<section class="page-hero"><img class="bg" data-parallax="0.10" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Services</span></nav><h1>Services &amp; Fees</h1>
+<p>Search, filter by department and sort by fee — all fees shown are sample fees; the real clinic’s fees will appear here.</p></div></section>
 <section class="block"><div class="wrap">
 <div class="toolbar">
-<input type="search" id="svcSearch" placeholder="Service search karein… (e.g. dental, sugar, vaccination)" aria-label="Search services">
+<input type="search" id="svcSearch" placeholder="Search services… (e.g. dental, diabetes, vaccination)" aria-label="Search services">
 <select id="svcDept" aria-label="Department filter"></select>
-<select id="svcSort" aria-label="Sort services"><option value="pop">Sort: Popular pehle</option><option value="low">Fee: Kam se zyada</option><option value="high">Fee: Zyada se kam</option><option value="name">Naam: A–Z</option></select>
-<button class="btn teal small" id="svcReset" type="button">Reset</button>
+<select id="svcSort" aria-label="Sort services"><option value="pop">Sort: Most popular first</option><option value="low">Fee: Low to high</option><option value="high">Fee: High to low</option><option value="name">Name: A–Z</option></select>
+<button class="btn green small" id="svcReset" type="button">Reset</button>
 </div>
 <div class="chips" id="svcChips" aria-label="Filter by department"></div>
-<p class="meta" id="svcCount" role="status" style="margin-bottom:1.2rem"></p>
+<p class="meta" id="svcCount" role="status" style="margin-bottom:.7rem"></p><p class="legend-row svc-legend"><span class="lg"><span class="dot dot-green"></span>Green label = department</span><span class="lg"><span class="dot dot-sand"></span>Fee label = sample fee, shown upfront</span><span class="lg"><span class="dot dot-red"></span>Book Now selects that department’s doctor</span></p>
 <div class="grid g3" id="svcGrid"></div>
-<div class="empty" id="svcEmpty" style="display:none">Koi service nahi mili. Search badal kar dekhein ya <button type="button" id="svcEmptyReset" style="background:none;border:0;color:var(--teal);font-weight:900;text-decoration:underline">tamam services dekhein</button>.</div>
+<div class="empty" id="svcEmpty" style="display:none"><span class="empty-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8M8.5 11h5"/></svg></span><h3>No services found</h3><p>Try a different search, or browse the full list.</p><button class="btn ghost small" type="button" id="svcEmptyReset">View All Services</button></div>
 </div></section>
 </div>
 
 <!-- DOCTORS -->
 <div class="page" id="page-doctors">
-<section class="page-hero"><img class="bg" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
-<p class="crumbs"><a href="#home">Home</a> / Doctors</p><h1>Experienced &amp; Caring Team</h1>
-<p>Sample doctor profiles — asal naam, photos aur qualifications yahan aayengi. “Book” dabate hi booking form mein doctor select ho jayega.</p></div></section>
+<section class="page-hero"><img class="bg" data-parallax="0.10" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Doctors</span></nav><h1>Experienced &amp; Caring Team</h1>
+<p>Sample doctor profiles — real names, photos and qualifications will appear here. Tap “Book” and the doctor is selected for you in the booking form.</p></div></section>
 <section class="block"><div class="wrap">
 <div class="chips" id="docChips" aria-label="Filter doctors by department" style="justify-content:center"></div>
 <div class="grid g3" id="doctorGrid"></div>
-<div class="emergency reveal" style="margin-top:2.8rem"><div><h3>Samajh nahi aa raha kis doctor ko dikhayein?</h3><p>Call ya WhatsApp karein — hum sahi department ki rehnumai kar denge. (Sample number)</p></div><a class="btn ghost" href="tel:+923001234567">Call 0300-1234567</a></div>
+<div class="empty" id="docEmpty" style="display:none"><span class="empty-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><h3>No doctors in this department yet</h3><p>Please choose another department, or call us and we will guide you.</p><a class="btn ghost small" href="tel:+923001234567">Call 0300-1234567</a></div>
+<div class="emergency reveal" style="margin-top:2.8rem"><div><h3>Not sure which doctor to see?</h3><p>Call or WhatsApp us — we will guide you to the right department. (Sample number)</p></div><a class="btn ghost" href="tel:+923001234567">Call 0300-1234567</a></div>
 </div></section>
 </div>
 
 <!-- GALLERY -->
 <div class="page" id="page-gallery">
-<section class="page-hero"><img class="bg" src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
-<p class="crumbs"><a href="#home">Home</a> / Gallery</p><h1>Clinic ki Jhalak</h1>
-<p>Sample photos — kisi bhi photo par click karein, bari photo khul jayegi. Asal clinic ki photos yahan aayengi.</p></div></section>
+<section class="page-hero"><img class="bg" data-parallax="0.10" src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Gallery</span></nav><h1>A Look Inside the Clinic</h1>
+<p>Sample photos — click any photo to view it larger. Photos of the real clinic will appear here.</p></div></section>
 <section class="block"><div class="wrap">
-<div class="gallery-grid" id="galleryGrid"></div>
-<p style="text-align:center;margin-top:2.4rem"><a class="btn" href="#contact">Visit Book Karein →</a></p>
+<p class="legend-row rail-hint" style="margin-bottom:.8rem"><span class="lg"><span class="dot dot-green"></span>Swipe on mobile or drag with the mouse</span><span class="lg"><span class="dot dot-red"></span>Click a photo to view it larger, then swipe through photos</span></p><div class="gallery-grid" id="galleryGrid"></div>
+<p style="text-align:center;margin-top:2.4rem"><a class="btn" href="#contact">Book Your Visit →</a></p>
 </div></section>
 </div>
 
 <!-- CONTACT / BOOKING -->
 <div class="page" id="page-contact">
-<section class="page-hero"><img class="bg" src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
-<p class="crumbs"><a href="#home">Home</a> / Contact &amp; Booking</p><h1>Appointment Book Karein</h1>
-<p>Department aur doctor choose karein, date aur khaali time slot select karein — booking isi device par save ho jayegi (demo).</p></div></section>
+<section class="page-hero"><img class="bg" data-parallax="0.10" src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=1600&q=70" alt="" loading="lazy" onerror="this.style.display='none'"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="#home">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Contact &amp; Booking</span></nav><h1>Book an Appointment</h1>
+<p>Choose a department and doctor, then pick a date and an available time slot — your booking will be saved on this device (demo).</p></div></section>
 <section class="block"><div class="wrap split" style="align-items:start">
-<form class="panel" id="bookingForm" novalidate>
+<form class="panel featured-panel" id="bookingForm" novalidate>
 <h3>Appointment Booking</h3>
-<p style="color:var(--muted);font-size:.94rem">Demo form — asal website par booking seedha clinic ko jayegi.</p>
+<p style="color:var(--muted);font-size:.94rem">Demo form — on the live website, your booking goes straight to the clinic.</p>
 <input class="hp" type="text" name="website_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <p class="form-error" id="bkError" role="alert"></p>
 <label for="bkName">Patient Name *</label>
@@ -425,47 +700,49 @@ footer a:hover{color:var(--amber)}
 </div>
 <label for="bkDate">Appointment Date *</label>
 <input id="bkDate" type="date" required>
-<label id="slotLabel">Time Slot Choose Karein *</label>
-<div class="slot-legend"><span>● Khaali slot</span><span>● Booked / guzra hua waqt (disabled)</span></div>
+<label id="slotLabel">Choose a Time Slot *</label>
+<div class="slot-legend"><span>● Available slot</span><span>● Booked / past time (disabled)</span></div>
 <div class="slot-grid" id="slotGrid" role="group" aria-labelledby="slotLabel"></div>
-<label for="bkNote">Apna masla / note (optional)</label>
-<textarea id="bkNote" rows="3" placeholder="Briefly apni takleef likhein" maxlength="300"></textarea>
-<button class="btn" type="submit" style="width:100%;margin-top:1.3rem">Appointment Confirm Karein</button>
+<label for="bkNote">Your concern / note (optional)</label>
+<textarea id="bkNote" rows="3" placeholder="Briefly describe your concern" maxlength="300"></textarea>
+<label class="check" for="bkReminder"><input type="checkbox" id="bkReminder" checked><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span>Remind me on WhatsApp before my appointment<small>We will send one friendly reminder — no spam. (Demo)</small></span></label>
+<button class="btn" type="submit" style="width:100%;margin-top:1.3rem">Confirm Appointment</button>
 <p class="success" id="bkSuccess" role="status"></p>
 </form>
 <div>
 <div class="panel" style="margin-bottom:1.4rem">
-<h3>Meri Appointments</h3>
-<p style="color:var(--muted);font-size:.92rem;margin-bottom:1rem">Is device par save ki gayi demo bookings. Cancel karne se woh slot dobara khaali ho jayega.</p>
-<div id="myAppts"></div>
-<p class="empty" id="noAppts">Abhi koi appointment nahi. Form bhar kar pehli booking karein.</p>
+<h3>My Appointments</h3>
+<p style="color:var(--muted);font-size:.92rem;margin-bottom:1rem">Demo bookings saved on this device. Cancelling a booking frees that slot again.</p>
+<p class="dnd-hint">Drag an appointment up or down to reorder your list. Cancel frees that slot again.</p><div id="myAppts"></div>
+<div class="empty" id="noAppts"><span class="empty-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>No appointments yet</h3><p>Your booked slots will appear here. Complete the form to make your first booking.</p><a class="btn ghost small" href="#contact" onclick="document.getElementById('bookingForm').scrollIntoView({behavior:'smooth'})">Book an Appointment</a></div>
 </div>
 <div class="panel" style="margin-bottom:1.4rem">
-<h3>Clinic se Rabta</h3>
+<h3>Contact the Clinic</h3>
 <p style="margin-top:.8rem"><b>Address:</b> Main Boulevard, Johar Town, Lahore (Sample)</p>
-<p><b>Phone / WhatsApp:</b> <a href="tel:+923001234567" style="color:var(--teal);font-weight:800">0300-1234567</a> (Sample)</p>
+<p><b>Phone / WhatsApp:</b> <a href="tel:+923001234567" style="color:var(--green-text);font-weight:800">0300-1234567</a> (Sample)</p>
 <p><b>Timings:</b> Mon–Sat 9 AM – 11 PM · Sun 10 AM – 2 PM</p>
 <div style="display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.2rem">
-<a class="btn teal small" href="https://wa.me/923001234567?text=Assalamualaikum%2C%20mujhe%20CityCare%20Clinic%20mein%20appointment%20chahiye." target="_blank" rel="noopener">WhatsApp Karein</a>
-<a class="btn small" href="tel:+923001234567">Call Karein</a>
+<a class="btn green small" href="https://wa.me/923001234567?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20CityCare%20Clinic." target="_blank" rel="noopener">Chat on WhatsApp</a>
+<a class="btn small" href="tel:+923001234567">Call Now</a>
 </div></div>
 <form class="panel" id="contactForm" novalidate>
-<h3>Message Bhejein</h3>
+<h3>Send a Message</h3>
 <input class="hp" type="text" name="website_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <p class="form-error" id="cError" role="alert"></p>
-<label for="cName">Aapka Naam *</label>
+<label for="cName">Your Name *</label>
 <input id="cName" type="text" placeholder="Full name" autocomplete="name" required minlength="3" maxlength="60">
 <label for="cPhone">Mobile Number *</label>
 <input id="cPhone" type="tel" inputmode="tel" placeholder="03XX-XXXXXXX" autocomplete="tel" required pattern="(\+92|0)3[0-9]{2}-?[0-9]{7}" maxlength="15">
 <label for="cSubject">Subject *</label>
-<select id="cSubject" required><option value="">Choose karein…</option><option>Appointment ki maloomat</option><option>Fees ki maloomat</option><option>Lab report</option><option>Shikayat / mashwara</option><option>Doosra sawal</option></select>
+<select id="cSubject" required><option value="">Please choose…</option><option>Appointment information</option><option>Fee information</option><option>Lab report</option><option>Complaint / suggestion</option><option>Another question</option></select>
 <label for="cMsg">Message *</label>
-<textarea id="cMsg" rows="4" placeholder="Apna sawal likhein" required minlength="5" maxlength="600"></textarea>
-<button class="btn teal" type="submit" style="width:100%;margin-top:1.2rem">Message Bhejein</button>
+<textarea id="cMsg" rows="4" placeholder="Write your question" required minlength="5" maxlength="600"></textarea>
+<label class="check" for="cConsent"><input type="checkbox" id="cConsent"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span>I agree that the clinic may contact me about this message<small>Your details are only used to reply to you. (Demo)</small></span></label>
+<button class="btn green" type="submit" style="width:100%;margin-top:1.2rem">Send a Message</button>
 <p class="success" id="cSuccess" role="status"></p>
 </form>
 </div></div>
-<div class="wrap"><div class="emergency reveal" style="margin-top:2.8rem"><div><h3>Emergency hai?</h3><p>Form ka intezar na karein — foran call karein. (Sample number)</p></div><a class="btn ghost" href="tel:+923001234567">Call 0300-1234567</a></div></div>
+<div class="wrap"><div class="emergency reveal" style="margin-top:2.8rem"><div><h3>Is it an emergency?</h3><p>Do not wait for the form — call us right away. (Sample number)</p></div><a class="btn ghost" href="tel:+923001234567">Call 0300-1234567</a></div></div>
 </section>
 </div>
 </main>
@@ -474,7 +751,7 @@ footer a:hover{color:var(--amber)}
 <div class="foot-grid">
 <div>
 <div class="foot-logo"><img src="favicon.svg" alt="CityCare Clinic logo" width="44" height="44">CityCare Clinic</div>
-<p>Demo website — tamam naam, doctors, fees, timings aur number sample hain. Asal clinic ki maloomat yahan aayegi.</p>
+<p>Demo website — all names, doctors, fees, timings and numbers are sample content. The real clinic’s details will appear here.</p>
 <p style="margin-top:.9rem"><b style="color:#fff">Timings:</b> Mon–Sat 9 AM – 11 PM · Sun 10 AM – 2 PM</p>
 </div>
 <div><h4>Quick Links</h4>
@@ -488,7 +765,7 @@ footer a:hover{color:var(--amber)}
 <a href="#services" data-dept-link="Laboratory">Laboratory</a>
 </div>
 <div><h4>Health Tips (Newsletter)</h4>
-<p>Mahine mein ek sehat tip — demo form, koi spam nahi.</p>
+<p>One health tip a month — demo form, no spam.</p>
 <form class="nl" id="nlForm" novalidate>
 <input class="hp" type="text" name="website_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <input id="nlEmail" type="email" placeholder="Email address" aria-label="Email address" required maxlength="80">
@@ -505,62 +782,63 @@ footer a:hover{color:var(--amber)}
 </div></footer>
 
 <div class="floaters">
-<a class="fab wa" href="https://wa.me/923001234567?text=Assalamualaikum%2C%20mujhe%20CityCare%20Clinic%20mein%20appointment%20chahiye." target="_blank" rel="noopener" aria-label="WhatsApp par message karein (sample number)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
-<a class="fab call" href="tel:+923001234567" aria-label="Clinic ko call karein (sample number)"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></a>
+<a class="fab wa" href="https://wa.me/923001234567?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20CityCare%20Clinic." target="_blank" rel="noopener" aria-label="Message us on WhatsApp (sample number)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+<a class="fab call" href="tel:+923001234567" aria-label="Call the clinic (sample number)"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></a>
 </div>
-<button id="toTop" type="button" aria-label="Upar jayein">↑</button>
-<div class="mobile-cta"><a class="btn" href="#contact">Book Appointment</a><a class="btn teal" href="tel:+923001234567">Call Karein</a></div>
+<button id="toTop" type="button" aria-label="Back to top">↑</button>
+<div class="mobile-cta"><a class="btn" href="#contact">Book Appointment</a><a class="btn green" href="tel:+923001234567">Call Now</a></div>
 
 <div id="cookieBanner" role="dialog" aria-label="Cookie consent">
-<p><b style="color:var(--deep)">Cookies:</b> Ye demo website sirf aapki appointment aur cookie choice isi device par save karti hai. Tafseel <a href="privacy.html" style="color:var(--teal);font-weight:800;text-decoration:underline">Privacy Policy</a> mein hai.</p>
+<p><b style="color:var(--deep)">Cookies:</b> This demo website only saves your appointments and cookie choice on this device. See our <a href="privacy.html" style="color:var(--green-text);font-weight:800;text-decoration:underline">Privacy Policy</a> for details.</p>
 <div class="acts"><button class="btn small" id="cookieAccept" type="button">Accept</button><button class="btn ghost small" id="cookieDecline" type="button">Decline</button></div>
 </div>
 
-<div id="lightbox" role="dialog" aria-modal="true" aria-label="Bari photo">
-<button id="lbClose" type="button" aria-label="Band karein">✕</button>
-<button class="lb-btn" id="lbPrev" type="button" aria-label="Pichli photo">←</button>
+<div id="toastStack" aria-live="polite" aria-label="Notifications"></div>
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged photo">
+<button id="lbClose" type="button" aria-label="Close">✕</button>
+<button class="lb-btn" id="lbPrev" type="button" aria-label="Previous photo">←</button>
 <figure><img id="lbImg" src="" alt=""><figcaption id="lbCap"></figcaption></figure>
-<button class="lb-btn" id="lbNext" type="button" aria-label="Agli photo">→</button>
+<button class="lb-btn" id="lbNext" type="button" aria-label="Next photo">→</button>
 </div>
 <script>
 'use strict';
 var U=function(id,w){return 'https://images.unsplash.com/photo-'+id+'?auto=format&fit=crop&w='+(w||800)+'&q=75';};
 var DEPTS=[
-{name:'General Medicine',desc:'Fever, BP, sugar aur roz-marra ki bemariyon ka mukammal ilaj.',img:'1579684385127-1ef15d508118',alt:'Doctor checking a patient (sample photo)'},
-{name:'Dental',desc:'Cleaning, root canal aur painless dental care specialist ke haathon.',img:'1629909613654-28e377c37b09',alt:'Modern dental clinic chair (sample photo)'},
-{name:'Child Specialist',desc:'Vaccination, newborn care aur bachon ki growth ki rehnumai.',img:'1632053002928-1919605ee6f7',alt:'Child specialist examining a baby (sample photo)'},
-{name:'Skin & Hair',desc:'Acne, allergy aur hair fall ka mehfooz aur munasib ilaj.',img:'1616394584738-fc6e612e71b9',alt:'Skin treatment in a clinic (sample photo)'},
-{name:'Laboratory',desc:'Blood tests aur health packages, report usi din WhatsApp par.',img:'1579154204601-01588f351e67',alt:'Laboratory scientist with microscope (sample photo)'}];
+{name:'General Medicine',desc:'Complete care for fever, blood pressure, diabetes and everyday illnesses.',img:'1579684385127-1ef15d508118',alt:'Doctor checking a patient (sample photo)'},
+{name:'Dental',desc:'Cleaning, root canals and gentle, painless dental care by specialists.',img:'1629909613654-28e377c37b09',alt:'Modern dental clinic chair (sample photo)'},
+{name:'Child Specialist',desc:'Vaccination, newborn care and expert guidance on your child’s growth.',img:'1632053002928-1919605ee6f7',alt:'Child specialist examining a baby (sample photo)'},
+{name:'Skin & Hair',desc:'Safe, effective treatment for acne, allergies and hair fall.',img:'1616394584738-fc6e612e71b9',alt:'Skin treatment in a clinic (sample photo)'},
+{name:'Laboratory',desc:'Blood tests and health packages, with reports on WhatsApp the same day.',img:'1579154204601-01588f351e67',alt:'Laboratory scientist with microscope (sample photo)'}];
 var DOCTORS=[
-{id:'d1',name:'Dr. A. Khan (Sample)',dept:'General Medicine',qual:'MBBS, FCPS — 12 saal tajurba (sample)',focus:'Family medicine, BP aur diabetes care',days:'Mon–Sat',time:'9 AM – 2 PM',fee:800,img:'1612349317150-e413f6a5b16d',alt:'Male doctor portrait (sample photo)'},
+{id:'d1',name:'Dr. A. Khan (Sample)',dept:'General Medicine',qual:'MBBS, FCPS — 12 years of experience (sample)',focus:'Family medicine, blood pressure and diabetes care',days:'Mon–Sat',time:'9 AM – 2 PM',fee:800,img:'1612349317150-e413f6a5b16d',alt:'Male doctor portrait (sample photo)'},
 {id:'d2',name:'Dr. S. Raza (Sample)',dept:'Dental',qual:'BDS — dental surgeon (sample)',focus:'Root canal, crowns, painless extraction',days:'Mon/Wed/Fri',time:'5 PM – 9 PM',fee:1000,img:'1622253692010-333f2da6031d',alt:'Dentist portrait (sample photo)'},
 {id:'d3',name:'Dr. F. Malik (Sample)',dept:'Child Specialist',qual:'MBBS, DCH (sample)',focus:'Vaccination, newborn care, child nutrition',days:'Mon–Sat',time:'4 PM – 8 PM',fee:1200,img:'1559839734-2b71ea197ec2',alt:'Female doctor portrait (sample photo)'},
-{id:'d4',name:'Dr. H. Tariq (Sample)',dept:'Skin & Hair',qual:'MBBS, DDV (sample)',focus:'Acne, allergy aur hair fall treatment',days:'Tue/Thu/Sat',time:'6 PM – 9 PM',fee:1500,img:'1594824476967-48c8b964273f',alt:'Skin specialist portrait (sample photo)'},
-{id:'d5',name:'Dr. M. Iqbal (Sample)',dept:'General Medicine',qual:'MBBS — 8 saal tajurba (sample)',focus:'Fever, stomach aur seasonal bemariyan',days:'Mon–Sat',time:'2 PM – 10 PM',fee:800,img:'1537368910025-700350fe46c7',alt:'Doctor with patient (sample photo)'},
+{id:'d4',name:'Dr. H. Tariq (Sample)',dept:'Skin & Hair',qual:'MBBS, DDV (sample)',focus:'Acne, allergy and hair fall treatment',days:'Tue/Thu/Sat',time:'6 PM – 9 PM',fee:1500,img:'1594824476967-48c8b964273f',alt:'Skin specialist portrait (sample photo)'},
+{id:'d5',name:'Dr. M. Iqbal (Sample)',dept:'General Medicine',qual:'MBBS — 8 years of experience (sample)',focus:'Fever, stomach problems and seasonal illnesses',days:'Mon–Sat',time:'2 PM – 10 PM',fee:800,img:'1537368910025-700350fe46c7',alt:'Doctor with patient (sample photo)'},
 {id:'d6',name:'Dr. N. Aslam (Sample)',dept:'Laboratory',qual:'MLT, Lab In-charge (sample)',focus:'Blood tests, screening, health packages',days:'Mon–Sat',time:'9 AM – 11 PM',fee:500,img:'1576091160399-112ba8d25d1d',alt:'Lab specialist reviewing report (sample photo)'}];
 var SERVICES=[
-{name:'General Checkup',dept:'General Medicine',desc:'Fever, flu, BP, sugar aur stomach ka mukammal checkup imandar mashwaray ke saath.',fee:800,img:'1579684385127-1ef15d508118',alt:'Doctor checking patient blood pressure (sample photo)'},
-{name:'Diabetes & BP Care',dept:'General Medicine',desc:'Sugar/BP ki regular monitoring, dawaai adjustment aur diet plan.',fee:1000,img:'1666214280557-f1b5022eb634',alt:'Doctor examining a patient (sample photo)'},
-{name:'Dental Checkup & Cleaning',dept:'Dental',desc:'Daanton ki safai, polishing aur mukammal oral checkup.',fee:1000,img:'1629909613654-28e377c37b09',alt:'Dental clinic interior (sample photo)'},
-{name:'Root Canal Treatment',dept:'Dental',desc:'Dard se nijat ke liye painless root canal, specialist dentist ke haathon.',fee:8000,img:'1606811841689-23dfddce3e95',alt:'Dentist treating a patient (sample photo)'},
-{name:'Child Vaccination',dept:'Child Specialist',desc:'Bachon ki tamam zaroori vaccinations schedule ke mutabiq.',fee:600,img:'1632053002928-1919605ee6f7',alt:'Child vaccination visit (sample photo)'},
-{name:'Newborn & Child Checkup',dept:'Child Specialist',desc:'Growth, wazan, fever aur nutrition ki mukammal rehnumai.',fee:1200,img:'1537368910025-700350fe46c7',alt:'Doctor examining a child (sample photo)'},
-{name:'Acne & Skin Treatment',dept:'Skin & Hair',desc:'Acne, allergy aur skin infections ka mehfooz aur sasta ilaj.',fee:1500,img:'1616394584738-fc6e612e71b9',alt:'Skin treatment session (sample photo)'},
-{name:'Hair Fall Treatment',dept:'Skin & Hair',desc:'Hair fall ki wajah ki tashkhees aur munasib treatment plan.',fee:1500,img:'1584515933487-779824d29309',alt:'Doctor consultation (sample photo)'},
-{name:'Blood Sugar Test (FBS/RBS)',dept:'Laboratory',desc:'Fasting/random sugar test, report usi din WhatsApp par bhi.',fee:300,img:'1579154204601-01588f351e67',alt:'Laboratory testing (sample photo)'},
-{name:'Full Body Checkup Package',dept:'Laboratory',desc:'CBC, sugar, cholesterol, LFT, RFT aur urine test ek package mein.',fee:1999,img:'1631217868264-e5b90bb7e133',alt:'Modern medical facility (sample photo)'},
-{name:'Hepatitis Screening',dept:'Laboratory',desc:'Hepatitis B & C screening test, confidential report ke saath.',fee:900,img:'1576091160399-112ba8d25d1d',alt:'Doctor reviewing lab report (sample photo)'},
-{name:'Home Sample Collection',dept:'Laboratory',desc:'5 km ke andar ghar se lab sample collection (sample service).',fee:200,img:'1551601651-2a8555f1a136',alt:'Medical team at work (sample photo)'}];
+{name:'General Checkup',dept:'General Medicine',desc:'A complete checkup for fever, flu, blood pressure, diabetes and stomach problems, with honest advice.',fee:800,img:'1579684385127-1ef15d508118',alt:'Doctor checking patient blood pressure (sample photo)'},
+{name:'Diabetes & BP Care',dept:'General Medicine',desc:'Regular diabetes and blood pressure monitoring, medication reviews and a personal diet plan.',fee:1000,img:'1666214280557-f1b5022eb634',alt:'Doctor examining a patient (sample photo)'},
+{name:'Dental Checkup & Cleaning',dept:'Dental',desc:'Professional teeth cleaning, polishing and a complete oral checkup.',fee:1000,img:'1629909613654-28e377c37b09',alt:'Dental clinic interior (sample photo)'},
+{name:'Root Canal Treatment',dept:'Dental',desc:'Gentle, painless root canal treatment by a specialist dentist to relieve your pain.',fee:8000,img:'1606811841689-23dfddce3e95',alt:'Dentist treating a patient (sample photo)'},
+{name:'Child Vaccination',dept:'Child Specialist',desc:'All essential childhood vaccinations, given on schedule.',fee:600,img:'1632053002928-1919605ee6f7',alt:'Child vaccination visit (sample photo)'},
+{name:'Newborn & Child Checkup',dept:'Child Specialist',desc:'Complete guidance on growth, weight, fever and nutrition.',fee:1200,img:'1537368910025-700350fe46c7',alt:'Doctor examining a child (sample photo)'},
+{name:'Acne & Skin Treatment',dept:'Skin & Hair',desc:'Safe, affordable treatment for acne, allergies and skin infections.',fee:1500,img:'1616394584738-fc6e612e71b9',alt:'Skin treatment session (sample photo)'},
+{name:'Hair Fall Treatment',dept:'Skin & Hair',desc:'A proper diagnosis of the cause of hair fall, with a treatment plan that suits you.',fee:1500,img:'1584515933487-779824d29309',alt:'Doctor consultation (sample photo)'},
+{name:'Blood Sugar Test (FBS/RBS)',dept:'Laboratory',desc:'Fasting or random blood sugar test, with your report on WhatsApp the same day.',fee:300,img:'1579154204601-01588f351e67',alt:'Laboratory testing (sample photo)'},
+{name:'Full Body Checkup Package',dept:'Laboratory',desc:'CBC, blood sugar, cholesterol, LFT, RFT and urine test in one complete package.',fee:1999,img:'1631217868264-e5b90bb7e133',alt:'Modern medical facility (sample photo)'},
+{name:'Hepatitis Screening',dept:'Laboratory',desc:'Hepatitis B and C screening with a fully confidential report.',fee:900,img:'1576091160399-112ba8d25d1d',alt:'Doctor reviewing lab report (sample photo)'},
+{name:'Home Sample Collection',dept:'Laboratory',desc:'Home lab sample collection within 5 km (sample service).',fee:200,img:'1551601651-2a8555f1a136',alt:'Medical team at work (sample photo)'}];
 var FAQS=[
-{q:'Appointment kaise book karoon?',a:'Isi website ke Contact page par form bharein, doctor aur time slot choose karein — ya WhatsApp button se message bhejein. Demo mein booking aapke device par save hoti hai; asal website par clinic ko foran mil jayegi.'},
-{q:'Kya walk-in mareez bhi aa sakte hain?',a:'Ji haan (sample policy) — walk-ins welcome hain, lekin online slot walon ko pehle dekha jata hai taake unka waqt zaya na ho.'},
-{q:'Fees kitni hain?',a:'Services page par tamam sample fees PKR mein likhi hain. Asal clinic ki fees wahan update ho jayengi — koi hidden charges nahi.'},
-{q:'Lab report kab milti hai?',a:'Zyada tar tests ki report usi din mil jati hai (sample) aur WhatsApp par bhi bhej di jati hai.'},
-{q:'Payment kaise kar sakte hain?',a:'Cash, Easypaisa aur JazzCash — teeno accepted hain (sample).'}];
+{q:'How do I book an appointment?',a:'Complete the form on the Contact page of this website, choose your doctor and time slot — or send us a message using the WhatsApp button. In this demo your booking is saved on your device; on the live website it reaches the clinic instantly.'},
+{q:'Can I walk in without an appointment?',a:'Yes (sample policy) — walk-ins are welcome, but patients with an online slot are seen first so their time is not wasted.'},
+{q:'What are your fees?',a:'All sample fees are listed in PKR on the Services page. The real clinic’s fees will be updated there — with no hidden charges.'},
+{q:'When will I get my lab report?',a:'Most test reports are ready the same day (sample) and are also sent to you on WhatsApp.'},
+{q:'How can I pay?',a:'Cash, Easypaisa and JazzCash are all accepted (sample).'}];
 var TESTIMONIALS=[
-{text:'Doctor sahab ne poori tawajjo se baat suni aur ghair-zaroori tests nahi likhe. Online slot ki wajah se intezar bhi nahi karna para.',who:'Ahmad R. — Johar Town (Sample)'},
-{text:'Bachi ki vaccination ke liye aaye thay, staff bohat naram aur professional tha. Clinic saaf suthri hai.',who:'Mrs. S. Fatima (Sample)'},
-{text:'Root canal bilkul painless hua aur fees pehle se saaf bata di gayi theen. Highly recommended.',who:'Bilal K. (Sample)'}];
+{text:'The doctor listened with full attention and did not prescribe any unnecessary tests. Thanks to the online slot, I did not have to wait at all.',who:'Ahmad R. — Johar Town (Sample)'},
+{text:'We came for our daughter’s vaccination and the staff were gentle and professional. The clinic is clean and well kept.',who:'Mrs. S. Fatima (Sample)'},
+{text:'My root canal was completely painless and the fee was explained clearly in advance. Highly recommended.',who:'Bilal K. (Sample)'}];
 var GALLERY=[
 {img:'1576091160399-112ba8d25d1d',cap:'Doctor Consultation',alt:'Doctor reviewing report on tablet (sample photo)'},
 {img:'1579684385127-1ef15d508118',cap:'Patient Checkup',alt:'Doctor checking patient (sample photo)'},
@@ -588,6 +866,16 @@ function loadList(k){try{var v=JSON.parse(localStorage.getItem(k)||'[]');return 
 function saveList(k,l){try{localStorage.setItem(k,JSON.stringify(l));}catch(e){}}
 function doctorById(id){for(var i=0;i<DOCTORS.length;i++)if(DOCTORS[i].id===id)return DOCTORS[i];return null;}
 function photo(src,alt,w,h){var i=document.createElement('img');i.src=src;i.alt=alt;i.loading='lazy';i.width=w;i.height=h;i.onerror=function(){i.style.display='none';};return i;}
+function initials(name){var p=String(name).replace(/^(Dr\.|Mrs\.|Mr\.)\s*/i,'').replace(/\(Sample\)/g,'').trim().split(/\s+/);return ((p[0]||'C')[0]+((p[1]||'')[0]||'')).toUpperCase();}
+function avatar(name){return el('span','avatar',initials(name));}
+function showToast(msg,kind){var stack=$('toastStack');if(!stack)return;
+while(stack.children.length>=4)stack.removeChild(stack.firstChild);
+var t=el('div','toast'+(kind?' '+kind:''));t.setAttribute('role','status');
+t.appendChild(el('span','t-ic',kind==='red'?'!':'✓'));t.appendChild(el('span',null,msg));
+var x=el('button','t-x','✕');x.type='button';x.setAttribute('aria-label','Dismiss notification');
+function dismiss(){t.classList.add('out');setTimeout(function(){if(t.parentNode)t.parentNode.removeChild(t);},360);}
+x.addEventListener('click',dismiss);t.appendChild(x);stack.appendChild(t);
+setTimeout(dismiss,5200);}
 
 /* routing */
 var PAGES=['home','about','services','doctors','gallery','contact'];
@@ -605,7 +893,7 @@ $('burger').addEventListener('click',function(){var m=$('menu');var open=m.class
 function clinicOpen(){var d=new Date(),h=d.getHours()+d.getMinutes()/60,day=d.getDay();
 if(day===0)return h>=10&&h<14;return h>=9&&h<23;}
 function refreshOpen(){var open=clinicOpen(),b=$('openBadge'),pill=$('heroOpenPill');
-$('openText').textContent=open?'Abhi Open Hai':'Abhi Closed Hai';
+$('openText').textContent=open?'Open Now':'Closed Now';
 b.classList.toggle('closed',!open);
 pill.textContent=open?'● Open Now':'● Closed';
 pill.classList.toggle('closed',!open);}
@@ -620,13 +908,13 @@ function serviceCard(s){var c=el('article','card reveal');
 var ph=el('div','ph');ph.appendChild(photo(U(s.img,800),s.alt,800,500));
 ph.appendChild(el('span','dept-chip',s.dept));ph.appendChild(el('span','fee-chip',money(s.fee)+' (sample)'));
 var bd=el('div','bd');bd.appendChild(el('h3',null,s.name));bd.appendChild(el('p',null,s.desc));
-var foot=el('div','foot');foot.appendChild(el('span','meta','Fee saaf, pehle se'));
-var b=el('button','btn small','Book Karein');b.type='button';
+var foot=el('div','foot');foot.appendChild(el('span','meta','Clear fee, upfront'));
+var b=el('button','btn small','Book Now');b.type='button';
 b.addEventListener('click',function(){var d=DOCTORS.filter(function(x){return x.dept===s.dept;})[0];if(d)bookDoctor(d.id);});
 foot.appendChild(b);bd.appendChild(foot);c.appendChild(ph);c.appendChild(bd);return c;}
 function doctorCard(d){var c=el('article','card doc reveal');
 var ph=el('div','ph');ph.appendChild(photo(U(d.img,800),d.alt,800,620));
-ph.appendChild(el('span','dept-chip',d.dept));ph.appendChild(el('span','fee-chip',money(d.fee)+' (sample)'));
+ph.appendChild(el('span','dept-chip',d.dept));ph.appendChild(el('span','fee-chip',money(d.fee)+' (sample)'));var av=avatar(d.name);av.setAttribute('aria-hidden','true');ph.appendChild(av);
 var bd=el('div','bd');bd.appendChild(el('h3',null,d.name));
 bd.appendChild(el('p','qual',d.qual));bd.appendChild(el('p',null,d.focus));
 var t=el('div','times');t.appendChild(el('span',null,d.days));t.appendChild(el('span',null,d.time));bd.appendChild(t);
@@ -634,10 +922,12 @@ var b=el('button','btn small','Book Appointment');b.type='button';
 b.addEventListener('click',function(){bookDoctor(d.id);});bd.appendChild(b);
 c.appendChild(ph);c.appendChild(bd);return c;}
 function renderDepts(){var g=$('deptGrid');g.textContent='';
-DEPTS.slice(0,4).forEach(function(d){var a=el('a','dept-card reveal');a.href='#services';a.setAttribute('aria-label',d.name+' services dekhein');
+DEPTS.slice(0,4).forEach(function(d){var a=el('a','dept-card reveal');a.href='#services';a.setAttribute('aria-label','View '+d.name+' services');
 a.appendChild(photo(U(d.img,700),d.alt,700,600));
+var fan=el('span','fan');fan.setAttribute('aria-hidden','true');
+['Doctors','Clear Fees','Book'].forEach(function(t){fan.appendChild(el('i',null,t));});a.appendChild(fan);
 var inn=el('div','in');inn.appendChild(el('h3',null,d.name));inn.appendChild(el('p',null,d.desc));
-inn.appendChild(el('span','go','Services Dekhein →'));a.appendChild(inn);
+inn.appendChild(el('span','go','View Services →'));a.appendChild(inn);
 a.addEventListener('click',function(){setSvcDept(d.name);});g.appendChild(a);});}
 function renderHomeServices(){var g=$('homeServices');g.textContent='';
 SERVICES.slice(0,6).forEach(function(s){g.appendChild(serviceCard(s));});}
@@ -647,7 +937,7 @@ var svcDept='All';
 function setSvcDept(name){svcDept=name;$('svcDept').value=name;renderSvcChips();renderServices();}
 function renderSvcChips(){var w=$('svcChips');w.textContent='';
 ['All'].concat(DEPTS.map(function(d){return d.name;})).forEach(function(name){
-var b=el('button','chip'+(name===svcDept?' on':''),name==='All'?'Tamam':name);b.type='button';
+var b=el('button','chip'+(name===svcDept?' on':''),name==='All'?'All':name);b.type='button';
 b.addEventListener('click',function(){setSvcDept(name);});w.appendChild(b);});}
 function renderServices(){var q=clean($('svcSearch').value).toLowerCase(),sort=$('svcSort').value;
 var list=SERVICES.filter(function(s){return (svcDept==='All'||s.dept===svcDept)&&(!q||(s.name+' '+s.dept+' '+s.desc).toLowerCase().indexOf(q)>=0);});
@@ -655,8 +945,8 @@ if(sort==='low')list.sort(function(a,b){return a.fee-b.fee;});
 else if(sort==='high')list.sort(function(a,b){return b.fee-a.fee;});
 else if(sort==='name')list.sort(function(a,b){return a.name.localeCompare(b.name);});
 var g=$('svcGrid');g.textContent='';list.forEach(function(s){g.appendChild(serviceCard(s));});
-$('svcEmpty').style.display=list.length?'none':'block';
-$('svcCount').textContent=list.length+' service(s) milin'+(svcDept!=='All'?' — '+svcDept:'')+' (sample fees)';
+$('svcEmpty').style.display=list.length?'none':'flex';
+$('svcCount').textContent=list.length+' service(s) found'+(svcDept!=='All'?' — '+svcDept:'')+' (sample fees)';
 observeReveals();}
 function resetServices(){$('svcSearch').value='';$('svcSort').value='pop';setSvcDept('All');}
 $('svcSearch').addEventListener('input',renderServices);
@@ -670,10 +960,12 @@ document.querySelectorAll('[data-dept-link]').forEach(function(a){a.addEventList
 var docDept='All';
 function renderDocChips(){var w=$('docChips');w.textContent='';
 ['All'].concat(DEPTS.map(function(d){return d.name;})).forEach(function(name){
-var b=el('button','chip'+(name===docDept?' on':''),name==='All'?'Tamam Doctors':name);b.type='button';
+var b=el('button','chip'+(name===docDept?' on':''),name==='All'?'All Doctors':name);b.type='button';
 b.addEventListener('click',function(){docDept=name;renderDocChips();renderDoctors();});w.appendChild(b);});}
 function renderDoctors(){var g=$('doctorGrid');g.textContent='';
-DOCTORS.filter(function(d){return docDept==='All'||d.dept===docDept;}).forEach(function(d){g.appendChild(doctorCard(d));});
+var list=DOCTORS.filter(function(d){return docDept==='All'||d.dept===docDept;});
+list.forEach(function(d){g.appendChild(doctorCard(d));});
+$('docEmpty').style.display=list.length?'none':'flex';
 observeReveals();}
 
 /* gallery + lightbox */
@@ -685,7 +977,7 @@ $('lightbox').classList.add('open');$('lbClose').focus();}
 function closeLb(){$('lightbox').classList.remove('open');}
 function renderGallery(){var g=$('galleryGrid');g.textContent='';
 GALLERY.forEach(function(item,i){var b=el('button','g-item reveal');b.type='button';
-b.setAttribute('aria-label',item.cap+' — bari photo kholein');
+b.setAttribute('aria-label',item.cap+' — view enlarged photo');
 b.appendChild(photo(U(item.img,800),item.alt,800,600));b.appendChild(el('span',null,item.cap));
 b.addEventListener('click',function(){openLb(i);});g.appendChild(b);});}
 $('lbClose').addEventListener('click',closeLb);
@@ -707,7 +999,7 @@ item.appendChild(q);item.appendChild(a);w.appendChild(item);});}
 var tIndex=0,tTimer=null;
 function showTesti(i){tIndex=(i+TESTIMONIALS.length)%TESTIMONIALS.length;
 $('tQuote').textContent='“'+TESTIMONIALS[tIndex].text+'”';
-$('tWho').textContent='— '+TESTIMONIALS[tIndex].who;
+$('tWho').textContent='— '+TESTIMONIALS[tIndex].who;var ta=$('tAvatar');if(ta)ta.textContent=initials(TESTIMONIALS[tIndex].who);
 var dots=$('tDots');dots.textContent='';
 TESTIMONIALS.forEach(function(_,j){var d=el('button','t-dot'+(j===tIndex?' on':''));d.type='button';
 d.setAttribute('aria-label','Testimonial '+(j+1));d.addEventListener('click',function(){showTesti(j);restartTesti();});dots.appendChild(d);});}
@@ -731,49 +1023,64 @@ var m=slot.match(/(\d+):(\d+)\s(AM|PM)/);var h=+m[1]%12;if(m[3]==='PM')h+=12;
 var t=new Date();t.setHours(h,+m[2],0,0);return t<=new Date();}
 function renderSlots(){var date=$('bkDate').value,doctorId=$('bkDoctor').value,g=$('slotGrid');
 g.textContent='';selectedSlot='';
-if(!date||!doctorId){g.appendChild(el('p','meta','Pehle department, doctor aur date choose karein.'));return;}
+if(!date||!doctorId){g.appendChild(el('p','meta','Please choose a department, doctor and date first.'));return;}
 var day=new Date(date+'T00:00:00').getDay();
 (day===0?SUNDAY_SLOTS:SLOT_TIMES).forEach(function(slot){
 var taken=slotTaken(date,doctorId,slot)||sampleBooked(date,doctorId,slot)||slotPast(date,slot);
 var b=el('button','slot',slot);b.type='button';b.disabled=taken;
-if(taken)b.title='Ye slot booked / guzar chuka hai';
+if(taken)b.title='This slot is booked or has already passed';
 b.addEventListener('click',function(){selectedSlot=slot;
 g.querySelectorAll('.slot').forEach(function(x){x.classList.toggle('sel',x===b);});});
 g.appendChild(b);});}
 function renderMyAppts(){var list=loadList(APPT_KEY),w=$('myAppts');w.textContent='';
-$('noAppts').style.display=list.length?'none':'block';
+$('noAppts').style.display=list.length?'none':'flex';
 list.slice().reverse().forEach(function(a){var row=el('div','appt');
-var info=el('div');info.appendChild(el('b',null,a.doctorName));
+row.draggable=true;row.dataset.apptId=a.id;row.title='Drag to reorder';
+var handle=el('span','drag-handle','⠿');handle.setAttribute('aria-hidden','true');row.appendChild(handle);
+var info=el('div','appt-main');info.appendChild(el('b',null,a.doctorName));
 info.appendChild(el('small',null,prettyDate(a.date)+' · '+a.slot+' · '+a.dept));
-info.appendChild(el('small',null,'Patient: '+a.name+' · '+a.phone));
-var c=el('button','cancel','Cancel');c.type='button';
+info.appendChild(el('small',null,'Patient: '+a.name+' · '+a.phone+(a.reminder?' · WhatsApp reminder on':'')));
+var c=el('button','cancel','Cancel');c.type='button';c.setAttribute('aria-label','Cancel appointment with '+a.doctorName+' on '+prettyDate(a.date));
 c.addEventListener('click',function(){saveList(APPT_KEY,loadList(APPT_KEY).filter(function(x){return x.id!==a.id;}));
-renderMyAppts();renderSlots();});
+renderMyAppts();renderSlots();showToast('Appointment cancelled — that slot is free again.','red');});
+row.addEventListener('dragstart',function(e){row.classList.add('dragging');if(e.dataTransfer){e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',a.id);}catch(err){}}});
+row.addEventListener('dragend',function(){row.classList.remove('dragging');
+w.querySelectorAll('.appt').forEach(function(r){r.classList.remove('drag-over');});
+var ids=Array.prototype.map.call(w.querySelectorAll('.appt'),function(r){return r.dataset.apptId;});
+var byId={};loadList(APPT_KEY).forEach(function(x){byId[x.id]=x;});
+var ordered=ids.slice().reverse().map(function(id){return byId[id];}).filter(Boolean);
+if(ordered.length)saveList(APPT_KEY,ordered);});
+row.addEventListener('dragover',function(e){e.preventDefault();var drag=w.querySelector('.appt.dragging');
+if(!drag||drag===row)return;row.classList.add('drag-over');
+var r=row.getBoundingClientRect();var after=(e.clientY-r.top)>r.height/2;
+w.insertBefore(drag,after?row.nextSibling:row);});
+row.addEventListener('dragleave',function(){row.classList.remove('drag-over');});
+row.addEventListener('drop',function(e){e.preventDefault();row.classList.remove('drag-over');showToast('Appointment list reordered.','black');});
 row.appendChild(info);row.appendChild(c);w.appendChild(row);});}
 function showErr(id,msg){var e=$(id);e.textContent=msg;e.classList.toggle('show',!!msg);}
 $('bkDept').addEventListener('change',function(){fillDoctors(this.value);renderSlots();});
 $('bkDoctor').addEventListener('change',renderSlots);
 $('bkDate').addEventListener('change',renderSlots);
 $('bookingForm').addEventListener('submit',function(e){e.preventDefault();
-if(honeypotFilled(this))return;
+if(honeypotFilled(this))return;var form=this;submitWithLoading(form,function(){
 var name=clean($('bkName').value),phone=clean($('bkPhone').value),dept=$('bkDept').value,
 doc=doctorById($('bkDoctor').value),date=$('bkDate').value,note=clean($('bkNote').value);
 var max=new Date();max.setDate(max.getDate()+30);
 var maxStr=max.getFullYear()+'-'+String(max.getMonth()+1).padStart(2,'0')+'-'+String(max.getDate()).padStart(2,'0');
 var err='';
-if(!validName(name))err='Sahi patient naam likhein (sirf haroof, kam az kam 3).';
-else if(!validPhone(phone))err='Sahi Pakistani mobile number likhein (e.g. 0300-1234567).';
-else if(!doc||doc.dept!==dept)err='Department ke mutabiq doctor choose karein.';
-else if(!date||date<todayStr()||date>maxStr)err='Date aaj se aglay 30 din ke andar choose karein.';
-else if(!selectedSlot)err='Koi khaali time slot choose karein.';
-else if(slotTaken(date,doc.id,selectedSlot))err='Ye slot abhi book ho gaya hai — doosra slot choose karein.';
-else if(note.length>300)err='Note 300 haroof se zyada nahi ho sakta.';
-showErr('bkError',err);if(err)return;
+if(!validName(name))err='Please enter a valid patient name (letters only, at least 3 characters).';
+else if(!validPhone(phone))err='Please enter a valid Pakistani mobile number (e.g. 0300-1234567).';
+else if(!doc||doc.dept!==dept)err='Please choose a doctor for the selected department.';
+else if(!date||date<todayStr()||date>maxStr)err='Please choose a date within the next 30 days.';
+else if(!selectedSlot)err='Please choose an available time slot.';
+else if(slotTaken(date,doc.id,selectedSlot))err='This slot has just been booked — please choose another slot.';
+else if(note.length>300)err='Your note must be 300 characters or fewer.';
+showErr('bkError',err);if(err){showToast(err,'red');return;}
 var list=loadList(APPT_KEY);
-list.push({id:Date.now()+'-'+Math.random().toString(36).slice(2,7),name:name,phone:phone,dept:dept,doctorId:doc.id,doctorName:doc.name,date:date,slot:selectedSlot,note:note});
+list.push({id:Date.now()+'-'+Math.random().toString(36).slice(2,7),name:name,phone:phone,dept:dept,doctorId:doc.id,doctorName:doc.name,date:date,slot:selectedSlot,note:note,reminder:$('bkReminder').checked});
 saveList(APPT_KEY,list);
-var ok=$('bkSuccess');ok.textContent='Shukriya '+name+'! '+doc.name+' ke saath '+prettyDate(date)+', '+selectedSlot+' ki appointment save ho gayi (demo — asal website par clinic ko foran mil jayegi).';
-ok.classList.add('show');this.reset();initBookingDefaults();renderMyAppts();});
+var ok=$('bkSuccess');ok.textContent='Thank you, '+name+'! Your appointment with '+doc.name+' on '+prettyDate(date)+' at '+selectedSlot+' has been saved (demo — on the live website it reaches the clinic instantly).';
+ok.classList.add('show');showToast('Appointment booked with '+doc.name+' on '+prettyDate(date)+' at '+selectedSlot+'.');if($('bkReminder').checked)showToast('WhatsApp reminder is on for this appointment.','black');form.reset();initBookingDefaults();renderMyAppts();});});
 function initBookingDefaults(){var d=$('bkDate');d.min=todayStr();
 var max=new Date();max.setDate(max.getDate()+30);
 d.max=max.getFullYear()+'-'+String(max.getMonth()+1).padStart(2,'0')+'-'+String(max.getDate()).padStart(2,'0');
@@ -783,23 +1090,24 @@ fillDoctors($('bkDept').value);renderSlots();}
 
 /* contact + newsletter */
 $('contactForm').addEventListener('submit',function(e){e.preventDefault();
-if(honeypotFilled(this))return;
+if(honeypotFilled(this))return;var form=this;submitWithLoading(form,function(){
 var name=clean($('cName').value),phone=clean($('cPhone').value),sub=$('cSubject').value,msg=clean($('cMsg').value);
-var allowed=['Appointment ki maloomat','Fees ki maloomat','Lab report','Shikayat / mashwara','Doosra sawal'];
+var allowed=['Appointment information','Fee information','Lab report','Complaint / suggestion','Another question'];
 var err='';
-if(!validName(name))err='Sahi naam likhein (kam az kam 3 haroof).';
-else if(!validPhone(phone))err='Sahi Pakistani mobile number likhein (e.g. 0300-1234567).';
-else if(allowed.indexOf(sub)<0)err='Subject choose karein.';
-else if(msg.length<5||msg.length>600)err='Message 5 se 600 haroof ke darmiyan likhein.';
-showErr('cError',err);if(err)return;
+if(!validName(name))err='Please enter a valid name (at least 3 characters).';
+else if(!validPhone(phone))err='Please enter a valid Pakistani mobile number (e.g. 0300-1234567).';
+else if(allowed.indexOf(sub)<0)err='Please choose a subject.';
+else if(msg.length<5||msg.length>600)err='Please write a message between 5 and 600 characters.';
+else if(!$('cConsent').checked)err='Please tick the consent box so we may contact you about this message.';
+showErr('cError',err);if(err){showToast(err,'red');return;}
 var list=loadList(MSG_KEY);list.push({name:name,phone:phone,subject:sub,message:msg,at:new Date().toISOString()});saveList(MSG_KEY,list);
-var ok=$('cSuccess');ok.textContent='Message mil gaya, '+name+'! Demo mein ye isi device par save hua hai — asal website par clinic ko jayega.';
-ok.classList.add('show');this.reset();});
+var ok=$('cSuccess');ok.textContent='Message received, '+name+'! In this demo it is saved on this device — on the live website it goes straight to the clinic.';
+ok.classList.add('show');showToast('Message sent — thank you, '+name+'. We will reply soon.');form.reset();});});
 $('nlForm').addEventListener('submit',function(e){e.preventDefault();
-if(honeypotFilled(this))return;
+if(honeypotFilled(this))return;var form=this;submitWithLoading(form,function(){
 var email=clean($('nlEmail').value),m=$('nlMsg');
-if(!validEmail(email)){m.textContent='Sahi email likhein.';m.style.color='#ffb4a8';return;}
-m.textContent='Shukriya! Health tips ke liye subscribe ho gaye (demo).';m.style.color='#a6f4c5';this.reset();});
+if(!validEmail(email)){m.textContent='Please enter a valid email address.';m.style.color='#eab09e';return;}
+m.textContent='Thank you! You are subscribed to our health tips (demo).';m.style.color='#bfd8c2';showToast('Subscribed to monthly health tips (demo).');form.reset();});});
 
 /* cookie banner */
 (function(){var choice=null;try{choice=localStorage.getItem(COOKIE_KEY);}catch(e){}
@@ -813,7 +1121,9 @@ var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var io=('IntersectionObserver' in window&&!reduced)?new IntersectionObserver(function(entries){
 entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},
 {threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
-function observeReveals(){document.querySelectorAll('.reveal:not(.in)').forEach(function(n){
+function observeReveals(){var variants=['left','zoom','right'];
+document.querySelectorAll('.reveal:not(.in)').forEach(function(n,i){
+if(!n.getAttribute('data-reveal')&&n.closest('.grid'))n.setAttribute('data-reveal',variants[i%3]);
 if(io)io.observe(n);else n.classList.add('in');});}
 (function counters(){var done=false;
 function run(){if(done)return;done=true;
@@ -841,11 +1151,97 @@ if(y<900)hi.style.objectPosition='50% '+(50+y*.02)+'%';ticking=false;});},{passi
 window.addEventListener('scroll',function(){$('toTop').classList.toggle('show',window.scrollY>600);},{passive:true});
 $('toTop').addEventListener('click',function(){window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});});
 
+
+/* theme toggle (light/dark, saved on this device) */
+var THEME_KEY='citycare_theme_v1';
+function applyTheme(t){document.documentElement.setAttribute('data-theme',t);
+var b=$('themeToggle');if(b){b.setAttribute('aria-pressed',String(t==='dark'));
+b.setAttribute('aria-label',t==='dark'?'Switch to light mode':'Switch to dark mode');}}
+applyTheme(document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light');
+$('themeToggle').addEventListener('click',function(){
+var next=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';
+applyTheme(next);try{localStorage.setItem(THEME_KEY,next);}catch(e){}});
+
+/* mega menu: click, hover (fine pointers), Esc, outside click */
+(function(){var btn=$('megaBtn'),menu=$('megaMenu'),wrap=btn.parentNode;
+function setMega(open){menu.classList.toggle('open',open);btn.setAttribute('aria-expanded',String(open));}
+btn.addEventListener('click',function(e){e.stopPropagation();setMega(!menu.classList.contains('open'));});
+menu.addEventListener('click',function(e){if(e.target.closest('a'))setMega(false);});
+document.addEventListener('click',function(e){if(!wrap.contains(e.target))setMega(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open')){setMega(false);btn.focus();}});
+if(window.matchMedia('(pointer:fine)').matches){
+wrap.addEventListener('pointerenter',function(){if(window.innerWidth>860)setMega(true);});
+wrap.addEventListener('pointerleave',function(){if(window.innerWidth>860)setMega(false);});}
+})();
+
+/* skeleton placeholders while card sections load */
+function skeletonCards(id,count,label){var g=$(id);if(!g)return;g.textContent='';g.setAttribute('aria-busy','true');
+var lab=el('p','skel-label',label);lab.setAttribute('role','status');g.appendChild(lab);
+for(var i=0;i<count;i++){var c=el('div','skel-card');c.setAttribute('aria-hidden','true');
+c.appendChild(el('div','skel skel-ph'));
+var bd=el('div','skel-bd');bd.appendChild(el('div','skel skel-line w60'));
+bd.appendChild(el('div','skel skel-line w85'));bd.appendChild(el('div','skel skel-line w85'));
+bd.appendChild(el('div','skel skel-line w40'));c.appendChild(bd);g.appendChild(c);}}
+function clearBusy(id){var g=$(id);if(g)g.removeAttribute('aria-busy');}
+
+/* loading state for form submits (spinner + disabled, then real logic runs) */
+function submitWithLoading(form,work){if(form.dataset.loading)return;
+var btn=form.querySelector('button[type="submit"]');form.dataset.loading='1';
+if(btn){btn.disabled=true;btn.setAttribute('aria-busy','true');btn.dataset.label=btn.textContent;
+btn.innerHTML='<span class="spinner" aria-hidden="true"></span> Please wait…';}
+setTimeout(function(){try{work();}finally{delete form.dataset.loading;
+if(btn){btn.disabled=false;btn.removeAttribute('aria-busy');btn.textContent=btn.dataset.label;}}},650);}
+
+/* scroll-driven: progress bar, header shadow, parallax layers */
+(function(){var bar=$('scrollProgress'),hdr=document.querySelector('header'),ticking=false;
+function update(){ticking=false;var y=window.scrollY;
+var max=document.documentElement.scrollHeight-window.innerHeight;
+bar.style.width=(max>0?Math.min(y/max*100,100):0)+'%';
+hdr.classList.toggle('scrolled',y>10);
+if(!reduced){document.querySelectorAll('[data-parallax]').forEach(function(n){
+var r=n.parentNode.getBoundingClientRect();
+if(r.bottom<0||r.top>window.innerHeight)return;
+var off=(r.top+r.height/2-window.innerHeight/2)*parseFloat(n.getAttribute('data-parallax'));
+n.style.setProperty('--py',(-off).toFixed(1)+'px');});}}
+window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+window.addEventListener('resize',update);update();})();
+
+/* swipe gallery/testimonials/lightbox + drag-scroll rails */
+function addSwipe(elm,onLeft,onRight){if(!elm)return;var sx=0,sy=0,tracking=false;
+elm.addEventListener('touchstart',function(e){var t=e.changedTouches[0];sx=t.clientX;sy=t.clientY;tracking=true;},{passive:true});
+elm.addEventListener('touchend',function(e){if(!tracking)return;tracking=false;var t=e.changedTouches[0];
+var dx=t.clientX-sx,dy=t.clientY-sy;if(Math.abs(dx)<42||Math.abs(dx)<Math.abs(dy)*1.4)return;
+if(dx<0)onLeft();else onRight();},{passive:true});}
+addSwipe($('testiBox'),function(){showTesti(tIndex+1);restartTesti();},function(){showTesti(tIndex-1);restartTesti();});
+addSwipe($('lightbox'),function(){openLb(lbIndex+1);},function(){openLb(lbIndex-1);});
+function makeDragScroll(elm){if(!elm)return;elm.classList.add('drag-scroll');
+var down=false,startX=0,startScroll=0,moved=false;
+elm.addEventListener('pointerdown',function(e){if(e.pointerType==='touch')return;
+down=true;moved=false;startX=e.clientX;startScroll=elm.scrollLeft;});
+elm.addEventListener('pointermove',function(e){if(!down)return;var dx=e.clientX-startX;
+if(Math.abs(dx)>6){moved=true;elm.classList.add('dragging');}
+if(moved)elm.scrollLeft=startScroll-dx;});
+function endDrag(){if(!down)return;down=false;elm.classList.remove('dragging');
+if(moved)setTimeout(function(){moved=false;},0);}
+elm.addEventListener('pointerup',endDrag);elm.addEventListener('pointercancel',endDrag);
+elm.addEventListener('pointerleave',endDrag);
+elm.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);
+elm.addEventListener('dragstart',function(e){e.preventDefault();});}
+makeDragScroll($('deptGrid'));makeDragScroll($('galleryGrid'));
+
 /* init */
-fillDeptSelect($('svcDept'),'Tamam Departments');
+fillDeptSelect($('svcDept'),'All Departments');
 fillDeptSelect($('bkDept'),null);
-renderDepts();renderHomeServices();renderSvcChips();renderServices();
-renderDocChips();renderDoctors();renderGallery();renderFaq();
+renderSvcChips();renderDocChips();renderFaq();
+skeletonCards('deptGrid',4,'Loading departments…');
+skeletonCards('homeServices',3,'Loading popular services…');
+skeletonCards('svcGrid',6,'Loading services…');
+skeletonCards('doctorGrid',3,'Loading doctors…');
+skeletonCards('galleryGrid',3,'Loading gallery…');
+setTimeout(function(){renderDepts();renderHomeServices();renderServices();
+renderDoctors();renderGallery();
+['deptGrid','homeServices','svcGrid','doctorGrid','galleryGrid'].forEach(clearBusy);
+observeReveals();},reduced?200:750);
 showTesti(0);restartTesti();initBookingDefaults();renderMyAppts();
 $('year').textContent=new Date().getFullYear();
 showPage();
