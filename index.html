@@ -508,6 +508,34 @@ header.scrolled{box-shadow:0 16px 38px -18px rgba(18,24,20,.5)}
 [data-theme="dark"] .check .box{background:#101713;border-color:#334239;box-shadow:0 3px 0 rgba(0,0,0,.45)}
 [data-theme="dark"] .appt{background:#101713}
 @media(prefers-reduced-motion:reduce){.toast{animation:none}.dept-card .fan i{transition:none}}
+
+/* ===== Live-check fixes: above-the-fold hero, compact cookie, dark doctor cards ===== */
+.topbar .wrap{padding-top:.32rem;padding-bottom:.32rem}
+.nav{padding:.45rem 22px}
+.logo img{width:42px;height:42px}
+.hero-grid{min-height:calc(100svh - 96px);padding:clamp(1.3rem,4vh,2.6rem) var(--gutter) clamp(2.8rem,6vh,4.2rem);gap:2.2rem}
+.hero h1{font-size:clamp(2.2rem,min(5.2vw,10vh),4rem);margin:.8rem 0 .7rem}
+.hero .lead{font-size:clamp(1rem,1.5vw,1.1rem)}
+.hero-ctas{margin:1.3rem 0 1.1rem}
+.hero-ctas .btn{min-height:48px;padding:.8rem 1.5rem}
+.hero-photo{height:min(60svh,540px);max-height:none;aspect-ratio:auto}
+@media(min-width:861px) and (max-width:1020px){
+  .hero-grid{grid-template-columns:1.02fr .98fr;gap:1.6rem}
+  .hero-visual{max-width:none;margin:0}
+}
+@media(max-width:860px){.hero-grid{min-height:0}.hero-photo{height:min(52svh,460px)}}
+#cookieBanner{width:min(300px,calc(100% - 24px));padding:.7rem .85rem}
+#cookieBanner p{font-size:.82rem;line-height:1.45}
+#cookieBanner .acts{margin-top:.5rem}
+#cookieBanner .btn.small{padding:.42rem .85rem;min-height:38px;font-size:.85rem}
+/* doctor photos: crop tighter so studio-white margins do not dominate, match card in dark mode */
+.doc .ph{background:linear-gradient(150deg,#2e8563,#14402f)}
+.doc .ph img{object-position:50% 16%;transform:scale(1.16)}
+.doc:hover .ph img{transform:scale(1.24)}
+[data-theme="dark"] .doc{background:var(--surface);border-color:var(--line)}
+[data-theme="dark"] .doc .ph{background:#101713}
+[data-theme="dark"] .doc .avatar{border-color:var(--surface)}
+[data-theme="dark"] .doc .bd{background:var(--surface)}
 </style>
 </head>
 <body>
@@ -1111,7 +1139,7 @@ m.textContent='Thank you! You are subscribed to our health tips (demo).';m.style
 
 /* cookie banner */
 (function(){var choice=null;try{choice=localStorage.getItem(COOKIE_KEY);}catch(e){}
-if(!choice)setTimeout(function(){$('cookieBanner').classList.add('show');},900);
+if(!choice)setTimeout(function(){$('cookieBanner').classList.add('show');},2600);
 function setChoice(v){try{localStorage.setItem(COOKIE_KEY,v);}catch(e){}$('cookieBanner').classList.remove('show');}
 $('cookieAccept').addEventListener('click',function(){setChoice('accepted');});
 $('cookieDecline').addEventListener('click',function(){setChoice('declined');});})();
