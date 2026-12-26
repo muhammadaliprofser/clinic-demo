@@ -536,6 +536,37 @@ header.scrolled{box-shadow:0 16px 38px -18px rgba(18,24,20,.5)}
 [data-theme="dark"] .doc .ph{background:#101713}
 [data-theme="dark"] .doc .avatar{border-color:var(--surface)}
 [data-theme="dark"] .doc .bd{background:var(--surface)}
+
+/* ===== Live-check fix 2: compact hero (570px fold) + slim cookie strip ===== */
+#cookieBanner{left:0;right:0;bottom:0;width:auto;max-width:none;border-radius:0;border-left:0;border-right:0;border-bottom:0;display:flex;align-items:center;gap:.9rem;padding:.45rem 1.1rem}
+#cookieBanner p{flex:1;font-size:.82rem;line-height:1.35}
+#cookieBanner .acts{flex:none;margin-top:0}
+#cookieBanner .btn.small{padding:.42rem 1rem;min-height:36px;font-size:.85rem}
+@media(max-height:760px){
+  .topbar{font-size:.78rem}
+  .topbar .wrap{padding-top:.2rem;padding-bottom:.2rem}
+  .nav{padding:.32rem 22px}
+  .logo{font-size:1.1rem}
+  .logo img{width:38px;height:38px}
+  .hero-grid{min-height:calc(100svh - 74px);padding:1rem var(--gutter) 1.6rem;gap:1.6rem}
+  .eyebrow{padding:.3rem .75rem;font-size:.72rem}
+  .hero h1{font-size:clamp(2rem,min(4.6vw,8vh),3.2rem);line-height:1.05;margin:.55rem 0 .45rem}
+  .hero .lead{font-size:.98rem;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .hero-ctas{margin:.9rem 0 .7rem;gap:.7rem}
+  .hero-ctas .btn{min-height:44px;padding:.65rem 1.25rem;font-size:.95rem}
+  .trust{gap:.45rem .9rem;font-size:.85rem}
+  .hero-photo{height:clamp(250px,54svh,420px)}
+  .glass{padding:.55rem .8rem;border-radius:15px}
+  .g-appt{top:1.4rem}
+  .g-appt img{width:40px;height:40px}
+  .g-timings{bottom:4.1rem}
+  .g-timings .row{font-size:.82rem}
+  .g-rating{bottom:.7rem}
+}
+@media(max-width:860px){
+  #cookieBanner{bottom:74px;flex-wrap:wrap;gap:.45rem .7rem;padding:.5rem .8rem}
+  #cookieBanner p{flex:1 1 100%;font-size:.78rem}
+}
 </style>
 </head>
 <body>
