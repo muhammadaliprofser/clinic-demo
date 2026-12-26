@@ -567,6 +567,117 @@ header.scrolled{box-shadow:0 16px 38px -18px rgba(18,24,20,.5)}
   #cookieBanner{bottom:74px;flex-wrap:wrap;gap:.45rem .7rem;padding:.5rem .8rem}
   #cookieBanner p{flex:1 1 100%;font-size:.78rem}
 }
+
+/* ===== UI micro-interactions layer: magnetic, squash, pill glide, hold, progress,
+   search expand, skeleton handoff, radial menu, tilt, liquid heart ===== */
+/* 1 magnetic CTA */
+.magnetic{will-change:transform}
+.magnetic:hover{transform:translate(var(--mx,0px),var(--my,0px))}
+.magnetic:active{transform:translate(var(--mx,0px),calc(var(--my,0px) + 3px))}
+/* 2 theme toggle squash-and-stretch */
+@keyframes toggleSquash{0%{transform:scale(1,1)}30%{transform:scale(1.22,.72)}55%{transform:scale(.86,1.16)}75%{transform:scale(1.06,.94)}100%{transform:scale(1,1)}}
+#themeToggle.squash{animation:toggleSquash .55s var(--ease)}
+#themeToggle.squash svg{animation:toggleSquash .55s var(--ease)}
+/* 3 tab pill glide (services + doctors filter chips) */
+.chips{position:relative;isolation:isolate}
+.chip{position:relative;background:transparent;border-color:transparent;box-shadow:none}
+.chip::before{content:"";position:absolute;inset:0;z-index:-2;border-radius:999px;background:var(--surface);border:1.5px solid var(--line);box-shadow:0 3px 0 #d0d9cf;transition:border-color .2s}
+.chip:hover::before{border-color:var(--green2)}
+.chip.on{background:transparent;border-color:transparent;box-shadow:none;color:#fff}
+.chip.on::before{border-color:transparent;box-shadow:none;background:transparent}
+.chip-pill{position:absolute;z-index:-1;left:0;top:0;width:0;height:0;border-radius:999px;background:linear-gradient(180deg,#247354,var(--green));box-shadow:0 4px 0 #0f3d2b,0 14px 24px -12px rgba(27,107,79,.65);pointer-events:none;transition:left .5s cubic-bezier(.34,1.4,.4,1),top .5s cubic-bezier(.34,1.4,.4,1),width .5s cubic-bezier(.34,1.4,.4,1),height .5s cubic-bezier(.34,1.4,.4,1)}
+.chip-pill.no-anim{transition:none}
+[data-theme="dark"] .chip{background:transparent;box-shadow:none}
+[data-theme="dark"] .chip::before{background:var(--surface);box-shadow:0 3px 0 rgba(0,0,0,.45)}
+[data-theme="dark"] .chip.on{color:#fff}
+[data-theme="dark"] .chip.on::before{background:transparent;box-shadow:none}
+/* 4 hold to confirm (cancel appointment) */
+.cancel.hold-cancel{position:relative;overflow:hidden;isolation:isolate;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.cancel .hold-fill{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#b03a2c,var(--red-d));transform:scaleX(var(--hold,0));transform-origin:left center}
+.cancel .hold-label{position:relative;transition:color .15s}
+.cancel.holding{color:#fff;border-color:var(--red-d)}
+.cancel.hold-done{background:var(--red-d);color:#fff}
+/* 5 button to progress + success tick */
+button.btn-progress{position:relative;overflow:hidden;isolation:isolate}
+button.btn-progress .btn-fill{position:absolute;left:0;bottom:0;height:5px;width:0;background:rgba(255,255,255,.9);border-radius:0 99px 99px 0;z-index:1}
+button.btn-progress .btn-face{position:relative;z-index:2;display:inline-flex;align-items:center;gap:.55rem}
+.tick-svg{width:22px;height:22px;flex:none}
+.tick-svg circle{fill:none;stroke:#fff;stroke-width:2.4;stroke-dasharray:63;stroke-dashoffset:63}
+.tick-svg path{fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:20;stroke-dashoffset:20}
+button.btn-success .tick-svg circle{animation:tickDraw .45s var(--ease) forwards}
+button.btn-success .tick-svg path{animation:tickDraw .35s var(--ease) .3s forwards}
+@keyframes tickDraw{to{stroke-dashoffset:0}}
+/* 6 search expand */
+.search-expand{display:flex;align-items:center;gap:0;flex:0 0 auto}
+#svcSearchToggle{flex:none;width:52px;height:52px;border-radius:13px;border:1.5px solid var(--line);background:var(--surface);color:var(--heading);display:grid;place-items:center;box-shadow:0 3px 0 #d0d9cf;transition:transform .2s var(--ease),background .2s,color .2s;position:relative;z-index:2}
+#svcSearchToggle:hover{transform:translateY(-2px)}
+.search-expand.open #svcSearchToggle{background:linear-gradient(180deg,#247354,var(--green));color:#fff;border-color:transparent;box-shadow:0 4px 0 #0f3d2b}
+.search-field{width:0;opacity:0;overflow:hidden;transition:width .55s var(--ease),opacity .35s var(--ease),margin .55s var(--ease);margin-left:0}
+.search-expand.open{flex:1 1 230px;min-width:min(230px,100%)}
+.search-expand.open .search-field{width:100%;flex:1 1 auto;min-width:0;opacity:1;margin-left:.6rem}
+.search-field input{width:100%}
+[data-theme="dark"] #svcSearchToggle{box-shadow:0 3px 0 rgba(0,0,0,.45)}
+@media(max-width:560px){.search-expand.open{flex-basis:100%}}
+/* 7 skeleton handoff */
+.skel-overlay{position:absolute!important;left:0;right:0;top:0;z-index:5;pointer-events:none;opacity:1;transition:opacity .5s var(--ease)}
+.skel-overlay.out{opacity:0}
+.handoff-in>.in{animation:contentIn .6s var(--ease) both}
+.handoff-in>.skel-overlay{animation:none}
+.handoff-in>.in:nth-child(2){animation-delay:.06s}.handoff-in>.in:nth-child(3){animation-delay:.12s}
+.handoff-in>.in:nth-child(4){animation-delay:.18s}.handoff-in>.in:nth-child(5){animation-delay:.24s}
+.handoff-in>.in:nth-child(6){animation-delay:.3s}
+@keyframes contentIn{from{opacity:0;transform:translateY(16px) scale(.985)}to{opacity:1;transform:none}}
+/* 8 radial / orbit quick-action menu */
+.floaters{width:58px;height:58px;flex-direction:initial;gap:0}
+#orbitToggle{position:absolute;right:0;bottom:0;z-index:3;width:58px;height:58px;border-radius:50%;border:0;color:#fff;display:grid;place-items:center;background:linear-gradient(160deg,#247354,var(--deep) 65%,var(--deep2));box-shadow:0 6px 0 #0b2a1f,var(--sh2);transition:transform .35s var(--ease)}
+#orbitToggle:hover{transform:translateY(-3px) scale(1.05)}
+#orbitToggle .orbit-plus{font-size:1.7rem;font-weight:400;line-height:1;transition:transform .4s var(--ease)}
+.floaters.open #orbitToggle{background:linear-gradient(160deg,#b03a2c,var(--red-d));box-shadow:0 6px 0 #7e271c,var(--sh2)}
+.floaters.open #orbitToggle .orbit-plus{transform:rotate(135deg)}
+#orbitToggle::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid rgba(46,133,99,.55);animation:pulse 2.2s infinite;pointer-events:none}
+.floaters.open #orbitToggle::after{animation:none;opacity:0}
+.floaters .fab{position:absolute;right:3px;bottom:3px;width:52px;height:52px;z-index:2;opacity:0;visibility:hidden;pointer-events:none;transform:translate(0,0) scale(.4);transition:transform .5s cubic-bezier(.34,1.45,.4,1),opacity .3s,visibility .3s}
+.floaters .fab.book{background:linear-gradient(160deg,#2b3236,var(--deep2))}
+.floaters.open .fab{opacity:1;visibility:visible;pointer-events:auto}
+.floaters.open .fab.call{transform:translate(0,-90px) scale(1);transition-delay:.02s}
+.floaters.open .fab.wa{transform:translate(-64px,-64px) scale(1);transition-delay:.09s}
+.floaters.open .fab.book{transform:translate(-90px,0) scale(1);transition-delay:.16s}
+.floaters .fab:hover{filter:brightness(1.12)}
+.orbit-label{position:absolute;right:calc(100% + 10px);top:50%;transform:translateY(-50%);background:rgba(20,24,26,.92);color:#fff;font-size:.78rem;font-weight:800;padding:.28rem .65rem;border-radius:999px;white-space:nowrap;pointer-events:none;box-shadow:var(--sh1)}
+/* 9 consistent 3D tilt on service / doctor cards */
+.grid{perspective:1150px}
+.card{transform-style:preserve-3d}
+.card.tilting{transition:transform .14s ease-out,box-shadow .3s var(--ease);box-shadow:var(--sh3);will-change:transform}
+.card.tilt-reset{transition:transform .5s var(--ease),box-shadow .35s var(--ease)}
+/* 10 liquid heart favourite */
+.fav-btn{position:absolute;z-index:4;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.75);background:rgba(253,252,248,.92);display:grid;place-items:center;box-shadow:var(--sh1);transition:transform .25s var(--ease),background .25s;padding:0}
+.fav-btn:hover{transform:scale(1.12)}
+.fav-btn:active{transform:scale(.92)}
+.doc .fav-btn{top:auto;bottom:14px;right:14px}
+.fav-btn svg{width:24px;height:24px;overflow:visible}
+.fav-btn .heart-liquid{transform:translateY(19px);transition:transform .85s cubic-bezier(.34,1.2,.4,1)}
+.fav-btn.on .heart-liquid{transform:translateY(-3px)}
+.fav-btn .heart-wave{fill:#c0392b}
+.fav-btn.liquid-anim .heart-wave{animation:waveMove .8s linear infinite}
+@keyframes waveMove{from{transform:translateX(0)}to{transform:translateX(-24px)}}
+.fav-btn .heart-outline{fill:none;stroke:#a93226;stroke-width:1.9;stroke-linejoin:round}
+.fav-btn.on{background:#fff}
+[data-theme="dark"] .fav-btn{background:rgba(20,29,24,.92);border-color:var(--line)}
+[data-theme="dark"] .fav-btn .heart-outline{stroke:#ff9a86}
+/* reduced motion: micro-interactions off */
+@media(prefers-reduced-motion:reduce){
+.magnetic:hover,.magnetic:active{transform:none}
+#themeToggle.squash,#themeToggle.squash svg{animation:none}
+.chip-pill{transition:none}
+.handoff-in>.in{animation:none}
+#orbitToggle::after{animation:none}
+.floaters .fab,#orbitToggle .orbit-plus{transition:none}
+.fav-btn .heart-liquid{transition:none}
+.fav-btn.liquid-anim .heart-wave{animation:none}
+.search-field{transition:none}
+button.btn-success .tick-svg circle,button.btn-success .tick-svg path{animation:none;stroke-dashoffset:0}
+.card.tilting,.card.tilt-reset{transition:none}
+}
 </style>
 </head>
 <body>
@@ -702,7 +813,7 @@ header.scrolled{box-shadow:0 16px 38px -18px rgba(18,24,20,.5)}
 <p>Search, filter by department and sort by fee — all fees shown are sample fees; the real clinic’s fees will appear here.</p></div></section>
 <section class="block"><div class="wrap">
 <div class="toolbar">
-<input type="search" id="svcSearch" placeholder="Search services… (e.g. dental, diabetes, vaccination)" aria-label="Search services">
+<div class="search-expand" id="svcSearchWrap"><button id="svcSearchToggle" type="button" aria-label="Open service search" aria-expanded="false" aria-controls="svcSearch"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></button><div class="search-field"><input type="search" id="svcSearch" placeholder="Search services… (e.g. dental, diabetes, vaccination)" aria-label="Search services" tabindex="-1"></div></div>
 <select id="svcDept" aria-label="Department filter"></select>
 <select id="svcSort" aria-label="Sort services"><option value="pop">Sort: Most popular first</option><option value="low">Fee: Low to high</option><option value="high">Fee: High to low</option><option value="name">Name: A–Z</option></select>
 <button class="btn green small" id="svcReset" type="button">Reset</button>
@@ -772,7 +883,7 @@ header.scrolled{box-shadow:0 16px 38px -18px rgba(18,24,20,.5)}
 <div class="panel" style="margin-bottom:1.4rem">
 <h3>My Appointments</h3>
 <p style="color:var(--muted);font-size:.92rem;margin-bottom:1rem">Demo bookings saved on this device. Cancelling a booking frees that slot again.</p>
-<p class="dnd-hint">Drag an appointment up or down to reorder your list. Cancel frees that slot again.</p><div id="myAppts"></div>
+<p class="dnd-hint">Drag an appointment up or down to reorder your list. To cancel, press and hold the Cancel button — this prevents accidental cancellations.</p><div id="myAppts"></div>
 <div class="empty" id="noAppts"><span class="empty-ic" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><h3>No appointments yet</h3><p>Your booked slots will appear here. Complete the form to make your first booking.</p><a class="btn ghost small" href="#contact" onclick="document.getElementById('bookingForm').scrollIntoView({behavior:'smooth'})">Book an Appointment</a></div>
 </div>
 <div class="panel" style="margin-bottom:1.4rem">
@@ -840,9 +951,11 @@ header.scrolled{box-shadow:0 16px 38px -18px rgba(18,24,20,.5)}
 </div>
 </div></footer>
 
-<div class="floaters">
-<a class="fab wa" href="https://wa.me/923001234567?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20CityCare%20Clinic." target="_blank" rel="noopener" aria-label="Message us on WhatsApp (sample number)"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
-<a class="fab call" href="tel:+923001234567" aria-label="Call the clinic (sample number)"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></a>
+<div class="floaters" id="orbitMenu">
+<a class="fab call" href="tel:+923001234567" aria-label="Call the clinic (sample number)"><span class="orbit-label" aria-hidden="true">Call</span><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z"/></svg></a>
+<a class="fab wa" href="https://wa.me/923001234567?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment%20at%20CityCare%20Clinic." target="_blank" rel="noopener" aria-label="Message us on WhatsApp (sample number)"><span class="orbit-label" aria-hidden="true">WhatsApp</span><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg></a>
+<a class="fab book" href="#contact" aria-label="Book an appointment"><span class="orbit-label" aria-hidden="true">Book</span><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></a>
+<button id="orbitToggle" type="button" aria-label="Quick actions: call, WhatsApp or book an appointment" aria-expanded="false" aria-haspopup="true"><span class="orbit-plus" aria-hidden="true">+</span></button>
 </div>
 <button id="toTop" type="button" aria-label="Back to top">↑</button>
 <div class="mobile-cta"><a class="btn" href="#contact">Book Appointment</a><a class="btn green" href="tel:+923001234567">Call Now</a></div>
@@ -944,7 +1057,7 @@ function showPage(){var p=currentPage();
 PAGES.forEach(function(n){$('page-'+n).classList.toggle('active',n===p);});
 document.querySelectorAll('#menu a[data-page]').forEach(function(a){var on=a.getAttribute('data-page')===p;a.classList.toggle('active',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
 document.title=TITLES[p];$('menu').classList.remove('open');$('burger').setAttribute('aria-expanded','false');
-window.scrollTo({top:0,behavior:'instant'});observeReveals();}
+window.scrollTo({top:0,behavior:'instant'});observeReveals();requestAnimationFrame(function(){positionChipPill($('svcChips'));positionChipPill($('docChips'));});}
 window.addEventListener('hashchange',showPage);
 $('burger').addEventListener('click',function(){var m=$('menu');var open=m.classList.toggle('open');$('burger').setAttribute('aria-expanded',String(open));});
 
@@ -965,7 +1078,7 @@ if(location.hash!=='#contact')location.hash='contact';else showPage();
 setTimeout(function(){$('bookingForm').scrollIntoView({behavior:'smooth',block:'start'});},60);}
 function serviceCard(s){var c=el('article','card reveal');
 var ph=el('div','ph');ph.appendChild(photo(U(s.img,800),s.alt,800,500));
-ph.appendChild(el('span','dept-chip',s.dept));ph.appendChild(el('span','fee-chip',money(s.fee)+' (sample)'));
+ph.appendChild(el('span','dept-chip',s.dept));ph.appendChild(el('span','fee-chip',money(s.fee)+' (sample)'));ph.appendChild(favButton('svc:'+s.name,s.name));
 var bd=el('div','bd');bd.appendChild(el('h3',null,s.name));bd.appendChild(el('p',null,s.desc));
 var foot=el('div','foot');foot.appendChild(el('span','meta','Clear fee, upfront'));
 var b=el('button','btn small','Book Now');b.type='button';
@@ -973,7 +1086,7 @@ b.addEventListener('click',function(){var d=DOCTORS.filter(function(x){return x.
 foot.appendChild(b);bd.appendChild(foot);c.appendChild(ph);c.appendChild(bd);return c;}
 function doctorCard(d){var c=el('article','card doc reveal');
 var ph=el('div','ph');ph.appendChild(photo(U(d.img,800),d.alt,800,620));
-ph.appendChild(el('span','dept-chip',d.dept));ph.appendChild(el('span','fee-chip',money(d.fee)+' (sample)'));var av=avatar(d.name);av.setAttribute('aria-hidden','true');ph.appendChild(av);
+ph.appendChild(el('span','dept-chip',d.dept));ph.appendChild(el('span','fee-chip',money(d.fee)+' (sample)'));var av=avatar(d.name);av.setAttribute('aria-hidden','true');ph.appendChild(av);ph.appendChild(favButton('doc:'+d.id,d.name));
 var bd=el('div','bd');bd.appendChild(el('h3',null,d.name));
 bd.appendChild(el('p','qual',d.qual));bd.appendChild(el('p',null,d.focus));
 var t=el('div','times');t.appendChild(el('span',null,d.days));t.appendChild(el('span',null,d.time));bd.appendChild(t);
@@ -996,8 +1109,8 @@ var svcDept='All';
 function setSvcDept(name){svcDept=name;$('svcDept').value=name;renderSvcChips();renderServices();}
 function renderSvcChips(){var w=$('svcChips');w.textContent='';
 ['All'].concat(DEPTS.map(function(d){return d.name;})).forEach(function(name){
-var b=el('button','chip'+(name===svcDept?' on':''),name==='All'?'All':name);b.type='button';
-b.addEventListener('click',function(){setSvcDept(name);});w.appendChild(b);});}
+var b=el('button','chip'+(name===svcDept?' on':''),name==='All'?'All':name);b.type='button';b.setAttribute('aria-pressed',String(name===svcDept));
+b.addEventListener('click',function(){setSvcDept(name);});w.appendChild(b);});positionChipPill(w);}
 function renderServices(){var q=clean($('svcSearch').value).toLowerCase(),sort=$('svcSort').value;
 var list=SERVICES.filter(function(s){return (svcDept==='All'||s.dept===svcDept)&&(!q||(s.name+' '+s.dept+' '+s.desc).toLowerCase().indexOf(q)>=0);});
 if(sort==='low')list.sort(function(a,b){return a.fee-b.fee;});
@@ -1007,7 +1120,7 @@ var g=$('svcGrid');g.textContent='';list.forEach(function(s){g.appendChild(servi
 $('svcEmpty').style.display=list.length?'none':'flex';
 $('svcCount').textContent=list.length+' service(s) found'+(svcDept!=='All'?' — '+svcDept:'')+' (sample fees)';
 observeReveals();}
-function resetServices(){$('svcSearch').value='';$('svcSort').value='pop';setSvcDept('All');}
+function resetServices(){$('svcSearch').value='';$('svcSort').value='pop';collapseSearch();setSvcDept('All');}
 $('svcSearch').addEventListener('input',renderServices);
 $('svcSort').addEventListener('change',renderServices);
 $('svcDept').addEventListener('change',function(){setSvcDept(this.value);});
@@ -1019,8 +1132,8 @@ document.querySelectorAll('[data-dept-link]').forEach(function(a){a.addEventList
 var docDept='All';
 function renderDocChips(){var w=$('docChips');w.textContent='';
 ['All'].concat(DEPTS.map(function(d){return d.name;})).forEach(function(name){
-var b=el('button','chip'+(name===docDept?' on':''),name==='All'?'All Doctors':name);b.type='button';
-b.addEventListener('click',function(){docDept=name;renderDocChips();renderDoctors();});w.appendChild(b);});}
+var b=el('button','chip'+(name===docDept?' on':''),name==='All'?'All Doctors':name);b.type='button';b.setAttribute('aria-pressed',String(name===docDept));
+b.addEventListener('click',function(){docDept=name;renderDocChips();renderDoctors();});w.appendChild(b);});positionChipPill(w);}
 function renderDoctors(){var g=$('doctorGrid');g.textContent='';
 var list=DOCTORS.filter(function(d){return docDept==='All'||d.dept===docDept;});
 list.forEach(function(d){g.appendChild(doctorCard(d));});
@@ -1099,10 +1212,12 @@ var handle=el('span','drag-handle','⠿');handle.setAttribute('aria-hidden','tru
 var info=el('div','appt-main');info.appendChild(el('b',null,a.doctorName));
 info.appendChild(el('small',null,prettyDate(a.date)+' · '+a.slot+' · '+a.dept));
 info.appendChild(el('small',null,'Patient: '+a.name+' · '+a.phone+(a.reminder?' · WhatsApp reminder on':'')));
-var c=el('button','cancel','Cancel');c.type='button';c.setAttribute('aria-label','Cancel appointment with '+a.doctorName+' on '+prettyDate(a.date));
-c.addEventListener('click',function(){saveList(APPT_KEY,loadList(APPT_KEY).filter(function(x){return x.id!==a.id;}));
+var c=el('button','cancel hold-cancel');c.type='button';c.title='Press and hold to confirm cancellation';
+c.setAttribute('aria-label','Cancel appointment with '+a.doctorName+' on '+prettyDate(a.date)+'. Press and hold to confirm.');
+c.appendChild(el('span','hold-fill'));var holdLab=el('span','hold-label','Hold to Cancel');c.appendChild(holdLab);
+attachHoldConfirm(c,function(){saveList(APPT_KEY,loadList(APPT_KEY).filter(function(x){return x.id!==a.id;}));
 renderMyAppts();renderSlots();showToast('Appointment cancelled — that slot is free again.','red');});
-row.addEventListener('dragstart',function(e){row.classList.add('dragging');if(e.dataTransfer){e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',a.id);}catch(err){}}});
+row.addEventListener('dragstart',function(e){if(e.target.closest&&e.target.closest('.hold-cancel')){e.preventDefault();return;}row.classList.add('dragging');if(e.dataTransfer){e.dataTransfer.effectAllowed='move';try{e.dataTransfer.setData('text/plain',a.id);}catch(err){}}});
 row.addEventListener('dragend',function(){row.classList.remove('dragging');
 w.querySelectorAll('.appt').forEach(function(r){r.classList.remove('drag-over');});
 var ids=Array.prototype.map.call(w.querySelectorAll('.appt'),function(r){return r.dataset.apptId;});
@@ -1134,12 +1249,12 @@ else if(!date||date<todayStr()||date>maxStr)err='Please choose a date within the
 else if(!selectedSlot)err='Please choose an available time slot.';
 else if(slotTaken(date,doc.id,selectedSlot))err='This slot has just been booked — please choose another slot.';
 else if(note.length>300)err='Your note must be 300 characters or fewer.';
-showErr('bkError',err);if(err){showToast(err,'red');return;}
+showErr('bkError',err);if(err){showToast(err,'red');return false;}
 var list=loadList(APPT_KEY);
 list.push({id:Date.now()+'-'+Math.random().toString(36).slice(2,7),name:name,phone:phone,dept:dept,doctorId:doc.id,doctorName:doc.name,date:date,slot:selectedSlot,note:note,reminder:$('bkReminder').checked});
 saveList(APPT_KEY,list);
 var ok=$('bkSuccess');ok.textContent='Thank you, '+name+'! Your appointment with '+doc.name+' on '+prettyDate(date)+' at '+selectedSlot+' has been saved (demo — on the live website it reaches the clinic instantly).';
-ok.classList.add('show');showToast('Appointment booked with '+doc.name+' on '+prettyDate(date)+' at '+selectedSlot+'.');if($('bkReminder').checked)showToast('WhatsApp reminder is on for this appointment.','black');form.reset();initBookingDefaults();renderMyAppts();});});
+ok.classList.add('show');showToast('Appointment booked with '+doc.name+' on '+prettyDate(date)+' at '+selectedSlot+'.');if($('bkReminder').checked)showToast('WhatsApp reminder is on for this appointment.','black');form.reset();initBookingDefaults();renderMyAppts();return true;});});
 function initBookingDefaults(){var d=$('bkDate');d.min=todayStr();
 var max=new Date();max.setDate(max.getDate()+30);
 d.max=max.getFullYear()+'-'+String(max.getMonth()+1).padStart(2,'0')+'-'+String(max.getDate()).padStart(2,'0');
@@ -1158,15 +1273,15 @@ else if(!validPhone(phone))err='Please enter a valid Pakistani mobile number (e.
 else if(allowed.indexOf(sub)<0)err='Please choose a subject.';
 else if(msg.length<5||msg.length>600)err='Please write a message between 5 and 600 characters.';
 else if(!$('cConsent').checked)err='Please tick the consent box so we may contact you about this message.';
-showErr('cError',err);if(err){showToast(err,'red');return;}
+showErr('cError',err);if(err){showToast(err,'red');return false;}
 var list=loadList(MSG_KEY);list.push({name:name,phone:phone,subject:sub,message:msg,at:new Date().toISOString()});saveList(MSG_KEY,list);
 var ok=$('cSuccess');ok.textContent='Message received, '+name+'! In this demo it is saved on this device — on the live website it goes straight to the clinic.';
-ok.classList.add('show');showToast('Message sent — thank you, '+name+'. We will reply soon.');form.reset();});});
+ok.classList.add('show');showToast('Message sent — thank you, '+name+'. We will reply soon.');form.reset();return true;});});
 $('nlForm').addEventListener('submit',function(e){e.preventDefault();
 if(honeypotFilled(this))return;var form=this;submitWithLoading(form,function(){
 var email=clean($('nlEmail').value),m=$('nlMsg');
-if(!validEmail(email)){m.textContent='Please enter a valid email address.';m.style.color='#eab09e';return;}
-m.textContent='Thank you! You are subscribed to our health tips (demo).';m.style.color='#bfd8c2';showToast('Subscribed to monthly health tips (demo).');form.reset();});});
+if(!validEmail(email)){m.textContent='Please enter a valid email address.';m.style.color='#eab09e';return false;}
+m.textContent='Thank you! You are subscribed to our health tips (demo).';m.style.color='#bfd8c2';showToast('Subscribed to monthly health tips (demo).');form.reset();return true;});});
 
 /* cookie banner */
 (function(){var choice=null;try{choice=localStorage.getItem(COOKIE_KEY);}catch(e){}
@@ -1246,10 +1361,22 @@ function clearBusy(id){var g=$(id);if(g)g.removeAttribute('aria-busy');}
 /* loading state for form submits (spinner + disabled, then real logic runs) */
 function submitWithLoading(form,work){if(form.dataset.loading)return;
 var btn=form.querySelector('button[type="submit"]');form.dataset.loading='1';
+var fill=null,raf=null,startTs=null;
 if(btn){btn.disabled=true;btn.setAttribute('aria-busy','true');btn.dataset.label=btn.textContent;
-btn.innerHTML='<span class="spinner" aria-hidden="true"></span> Please wait…';}
-setTimeout(function(){try{work();}finally{delete form.dataset.loading;
-if(btn){btn.disabled=false;btn.removeAttribute('aria-busy');btn.textContent=btn.dataset.label;}}},650);}
+btn.classList.add('btn-progress');
+btn.innerHTML='<span class="btn-face"><span class="spinner" aria-hidden="true"></span> Please wait…</span><span class="btn-fill" aria-hidden="true"></span>';
+fill=btn.querySelector('.btn-fill');
+if(fill&&!reduced){var step=function(ts){if(!startTs)startTs=ts;var p=Math.min((ts-startTs)/650,1);
+fill.style.width=(p*90)+'%';if(p<1)raf=requestAnimationFrame(step);};raf=requestAnimationFrame(step);}
+else if(fill)fill.style.width='90%';}
+setTimeout(function(){var ok=false;try{ok=work()!==false;}catch(e){ok=false;}
+if(raf)cancelAnimationFrame(raf);
+function restore(){delete form.dataset.loading;
+if(btn){btn.disabled=false;btn.removeAttribute('aria-busy');btn.classList.remove('btn-progress','btn-success');btn.textContent=btn.dataset.label;}}
+if(btn&&ok){if(fill)fill.style.width='100%';btn.classList.add('btn-success');
+btn.innerHTML='<span class="btn-face"><svg class="tick-svg" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 12.5l2.6 2.6L16 9.5"/></svg> Done</span>'+(fill?'<span class="btn-fill" style="width:100%" aria-hidden="true"></span>':'');
+setTimeout(restore,reduced?500:1100);}
+else restore();},650);}
 
 /* scroll-driven: progress bar, header shadow, parallax layers */
 (function(){var bar=$('scrollProgress'),hdr=document.querySelector('header'),ticking=false;
@@ -1288,6 +1415,118 @@ elm.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopProp
 elm.addEventListener('dragstart',function(e){e.preventDefault();});}
 makeDragScroll($('deptGrid'));makeDragScroll($('galleryGrid'));
 
+
+/* ===== UI micro-interactions ===== */
+var finePointer=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+/* 1 magnetic main CTA (desktop pointer only) */
+(function(){if(reduced||!finePointer)return;
+document.querySelectorAll('.nav-cta,.hero-ctas .btn').forEach(function(btn,i){
+if(i>1)return;btn.classList.add('magnetic');
+btn.addEventListener('pointermove',function(e){var r=btn.getBoundingClientRect();
+var dx=(e.clientX-(r.left+r.width/2))*.28,dy=(e.clientY-(r.top+r.height/2))*.38;
+dx=Math.max(-9,Math.min(9,dx));dy=Math.max(-7,Math.min(7,dy));
+btn.style.setProperty('--mx',dx.toFixed(1)+'px');btn.style.setProperty('--my',(dy-2).toFixed(1)+'px');});
+btn.addEventListener('pointerleave',function(){btn.style.setProperty('--mx','0px');btn.style.setProperty('--my','0px');});});})();
+/* 2 theme toggle squash */
+(function(){var b=$('themeToggle');if(!b||reduced)return;
+b.addEventListener('click',function(){b.classList.remove('squash');void b.offsetWidth;b.classList.add('squash');});
+b.addEventListener('animationend',function(){b.classList.remove('squash');});})();
+/* 3 tab pill glide */
+function positionChipPill(w){if(!w)return;var active=w.querySelector('.chip.on');if(!active)return;
+var pill=w.querySelector('.chip-pill');
+if(!pill){pill=el('span','chip-pill');pill.setAttribute('aria-hidden','true');w.insertBefore(pill,w.firstChild);
+if(w.dataset.pillLeft!=null&&!reduced){pill.style.left=w.dataset.pillLeft+'px';pill.style.top=w.dataset.pillTop+'px';
+pill.style.width=w.dataset.pillWidth+'px';pill.style.height=w.dataset.pillHeight+'px';void pill.offsetWidth;}}
+if(!active.offsetWidth){pill.classList.add('no-anim');return;}
+pill.classList.toggle('no-anim',reduced||w.dataset.pillLeft==null);
+pill.style.left=active.offsetLeft+'px';pill.style.top=active.offsetTop+'px';
+pill.style.width=active.offsetWidth+'px';pill.style.height=active.offsetHeight+'px';
+w.dataset.pillLeft=active.offsetLeft;w.dataset.pillTop=active.offsetTop;
+w.dataset.pillWidth=active.offsetWidth;w.dataset.pillHeight=active.offsetHeight;}
+window.addEventListener('resize',function(){positionChipPill($('svcChips'));positionChipPill($('docChips'));});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){positionChipPill($('svcChips'));positionChipPill($('docChips'));});
+/* 4 hold to confirm */
+function attachHoldConfirm(btn,onConfirm){var HOLD_MS=900,raf=null,startTs=null,done=false,holding=false;
+var label=btn.querySelector('.hold-label');
+function setProgress(p){btn.style.setProperty('--hold',p.toFixed(3));}
+function reset(){holding=false;if(raf)cancelAnimationFrame(raf);raf=null;startTs=null;
+btn.classList.remove('holding');setProgress(0);if(label&&!done)label.textContent='Hold to Cancel';}
+function finish(){done=true;holding=false;btn.classList.remove('holding');btn.classList.add('hold-done');
+setProgress(1);if(label)label.textContent='Cancelled';onConfirm();}
+function step(ts){if(!holding)return;if(!startTs)startTs=ts;
+var p=Math.min((ts-startTs)/HOLD_MS,1);setProgress(p);
+if(label)label.textContent=p<1?'Keep holding…':'Cancelled';
+if(p>=1){finish();return;}raf=requestAnimationFrame(step);}
+function begin(e){if(done||holding)return;if(e&&e.button!=null&&e.button!==0)return;
+holding=true;startTs=null;btn.classList.add('holding');raf=requestAnimationFrame(step);}
+btn.addEventListener('pointerdown',function(e){e.preventDefault();e.stopPropagation();begin(e);});
+['pointerup','pointerleave','pointercancel'].forEach(function(ev){
+btn.addEventListener(ev,function(){if(!done)reset();});});
+btn.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();});
+btn.addEventListener('contextmenu',function(e){e.preventDefault();});
+btn.addEventListener('keydown',function(e){if((e.key===' '||e.key==='Enter')&&!e.repeat){e.preventDefault();begin(null);}});
+btn.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();if(!done)reset();}});
+btn.addEventListener('blur',function(){if(!done)reset();});}
+/* 6 search expand */
+function collapseSearch(){var w=$('svcSearchWrap');if(!w)return;w.classList.remove('open');
+var t=$('svcSearchToggle');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open service search');
+$('svcSearch').tabIndex=-1;}
+(function(){var w=$('svcSearchWrap'),t=$('svcSearchToggle'),input=$('svcSearch');if(!w||!t)return;
+t.addEventListener('click',function(){
+if(w.classList.contains('open')){if(input.value){input.value='';renderServices();}collapseSearch();t.focus();}
+else{w.classList.add('open');t.setAttribute('aria-expanded','true');t.setAttribute('aria-label','Close service search');
+input.tabIndex=0;setTimeout(function(){input.focus();},reduced?0:320);}});
+input.addEventListener('keydown',function(e){if(e.key==='Escape'){if(input.value){input.value='';renderServices();}collapseSearch();t.focus();}});})();
+/* 7 skeleton handoff */
+function skeletonHandoff(id,renderFn){var g=$(id);if(!g){renderFn();return;}
+if(reduced||!g.querySelector('.skel-card')){renderFn();return;}
+var overlay=g.cloneNode(true);overlay.removeAttribute('id');overlay.removeAttribute('aria-busy');
+overlay.className=g.className+' skel-overlay';overlay.setAttribute('aria-hidden','true');
+renderFn();g.style.position='relative';g.classList.add('handoff-in');g.appendChild(overlay);
+requestAnimationFrame(function(){requestAnimationFrame(function(){overlay.classList.add('out');});});
+setTimeout(function(){if(overlay.parentNode)overlay.parentNode.removeChild(overlay);
+g.classList.remove('handoff-in');g.style.position='';},560);}
+/* 8 radial / orbit quick-action menu */
+(function(){var menu=$('orbitMenu'),toggle=$('orbitToggle');if(!menu||!toggle)return;
+function setOrbit(open){menu.classList.toggle('open',open);toggle.setAttribute('aria-expanded',String(open));
+toggle.setAttribute('aria-label',open?'Close quick actions':'Quick actions: call, WhatsApp or book an appointment');}
+toggle.addEventListener('click',function(e){e.stopPropagation();setOrbit(!menu.classList.contains('open'));});
+menu.querySelectorAll('.fab').forEach(function(a){a.addEventListener('click',function(){setOrbit(false);});});
+document.addEventListener('click',function(e){if(!menu.contains(e.target))setOrbit(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open')){setOrbit(false);toggle.focus();}});})();
+/* 9 consistent 3D tilt on service / doctor cards */
+(function(){if(reduced||!finePointer)return;var current=null;
+function resetCard(c){if(!c)return;c.classList.remove('tilting');c.classList.add('tilt-reset');c.style.transform='';
+setTimeout(function(){c.classList.remove('tilt-reset');},520);}
+document.addEventListener('pointermove',function(e){
+var card=e.target.closest?e.target.closest('.card'):null;
+if(card!==current){resetCard(current);current=card;if(current)current.classList.add('tilting');}
+if(!current)return;var r=current.getBoundingClientRect();if(!r.width)return;
+var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+current.style.transform='translateY(-8px) rotateX('+(-y*7).toFixed(2)+'deg) rotateY('+(x*9).toFixed(2)+'deg) scale(1.012)';});
+document.addEventListener('pointerleave',function(){resetCard(current);current=null;});})();
+/* 10 liquid heart favourites (saved on this device) */
+var FAV_KEY='citycare_favourites_v1',favSeq=0;
+function favList(){return loadList(FAV_KEY);}
+function favButton(id,label){var b=el('button','fav-btn');b.type='button';b.dataset.favId=id;
+var on=favList().indexOf(id)>=0;if(on)b.classList.add('on');
+b.setAttribute('aria-pressed',String(on));
+b.setAttribute('aria-label',(on?'Remove ':'Save ')+label+(on?' from':' to')+' favourites');
+b.title=on?'Saved to favourites':'Save to favourites';
+var cid='heartClip'+(++favSeq);
+b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><defs><clipPath id="'+cid+'"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></clipPath></defs><g clip-path="url(#'+cid+')"><g class="heart-liquid"><path class="heart-wave" d="M-24 6 Q-18 2.5 -12 6 T0 6 T12 6 T24 6 T36 6 T48 6 V26 H-24 Z"/></g></g><path class="heart-outline" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>';
+b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();
+var list=favList(),i=list.indexOf(id),nowOn;
+if(i>=0){list.splice(i,1);nowOn=false;}else{list.push(id);nowOn=true;}
+saveList(FAV_KEY,list);
+document.querySelectorAll('[data-fav-id="'+id.replace(/"/g,'')+'"]').forEach(function(x){
+x.classList.toggle('on',nowOn);x.setAttribute('aria-pressed',String(nowOn));
+x.title=nowOn?'Saved to favourites':'Save to favourites';
+if(nowOn&&!reduced){x.classList.add('liquid-anim');setTimeout(function(){x.classList.remove('liquid-anim');},950);}});
+b.setAttribute('aria-label',(nowOn?'Remove ':'Save ')+label+(nowOn?' from':' to')+' favourites');
+showToast(nowOn?label+' saved to favourites.':label+' removed from favourites.',nowOn?null:'black');});
+return b;}
+
 /* init */
 fillDeptSelect($('svcDept'),'All Departments');
 fillDeptSelect($('bkDept'),null);
@@ -1297,8 +1536,8 @@ skeletonCards('homeServices',3,'Loading popular services…');
 skeletonCards('svcGrid',6,'Loading services…');
 skeletonCards('doctorGrid',3,'Loading doctors…');
 skeletonCards('galleryGrid',3,'Loading gallery…');
-setTimeout(function(){renderDepts();renderHomeServices();renderServices();
-renderDoctors();renderGallery();
+setTimeout(function(){skeletonHandoff('deptGrid',renderDepts);skeletonHandoff('homeServices',renderHomeServices);
+skeletonHandoff('svcGrid',renderServices);skeletonHandoff('doctorGrid',renderDoctors);skeletonHandoff('galleryGrid',renderGallery);
 ['deptGrid','homeServices','svcGrid','doctorGrid','galleryGrid'].forEach(clearBusy);
 observeReveals();},reduced?200:750);
 showTesti(0);restartTesti();initBookingDefaults();renderMyAppts();
